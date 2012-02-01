@@ -1,4 +1,6 @@
-# Former Design
+# Image Design
+
+## Former Design
 
 In the former version of Bob, images were represented using the so called Image class. This class basically consists in a 3D array of unsigned char, the size of the first dimension being 1 for grayscale images and 3 for color images.
 There are some drawbacks with such an approach:
@@ -7,9 +9,9 @@ There are some drawbacks with such an approach:
 * Run-time checks need to be performed, to determine if this is a "2D" grayscale or a real 3D RGB image
 * Unsigned char (8 bits, i.e. `uint8_t`) may not be enough precise, when several image filters/processes are used in chain.
 
-# Use Cases
+## Use Cases
 
-## Filter
+### Filter
  
 User has an image and wants to filter it to produce another Image. Example: re-scaling, rotation, TanTriggs, Grayscale/RGB conversion.
 
@@ -17,7 +19,7 @@ ImageInput => Filter => ImageOutput
 
 Special case: Some of the filters may return ImageOutput's with different ElementType, e.g. re-scaling with bi-linear interpolation.
 
-## Process, pixel-based
+### Process, pixel-based
 
 User has an image and wants to filter it to produce a 2-D array, with possibly different element types than in the original image. Example: IntegralImage, LBPs
 
@@ -25,13 +27,13 @@ ImageInput => PixelProcess => ArrayOutput
 
 The boundary between case 1) and 2) is not obvious. For instance, rescaling a uint8_t image using bilinear interpolation leads to a floating point image, in case we don't want to loose precision.
 
-## Process, block-based
+### Process, block-based
 
 User has an image and wants to transform it to a a different representation. Example: DCT by block with compression
 
 ImageInput => BlockProcess => ArrayOutput
 
-# Input
+## Input
 
 ElementType (number of bits to represent 1 pixel) and Color (c.f. Color spaces, RGB, YUV...) can vary.
 
@@ -40,13 +42,13 @@ When the user loads the DB, gets the image with a certain representation that is
 1. Color: Grayscale (for PGM and PBM), RGB for the rest of formats supported => number of planes the image has.
 2. Depth: For JPEG and PPM/PGM/PBM, header indicates ElementType => changes the ElementType.
 
-# Filter/Process considerations
+## Filter/Process considerations
 
-## Case 1) Input ElementType and output ElementType are known
+### Case 1) Input ElementType and output ElementType are known
 
 e.g.: `blitz::Array<float, 2> do_something(blitz::Array<uint8_t, 2>& image);`
 
-## Case 2) Input ElementType does not fit into do_something(), output ElementType is know
+### Case 2) Input ElementType does not fit into do_something(), output ElementType is know
 
 E.g.:
 
@@ -56,7 +58,7 @@ blitz::<uint8_t, 2> resultInUint8 = Torch::ip::convert<uint8_t>(resultFromSomewh
 blitz::<float, 2> finalResult = do_something(resultInUint8);
 ```
 
-## Case 3) Input ElementType fits, but output ElementType does not to next stage
+### Case 3) Input ElementType fits, but output ElementType does not to next stage
 
 E.g.: Same as Case 2), but the "convert" operates on the output of do_something() instead
 
@@ -68,7 +70,7 @@ blitz::<uint64_t, 2> finalResult = do_something<uint64_t>(resultInUint8);
 
 > N.B.: This is equivalent to write runtime switchable specializations of do_something() that will be called depending on the runtime type of the output ElementType.
 
-## Case 5) Computation output depends on the input type
+### Case 5) Computation output depends on the input type
 
 ```c++
 blitz::<uint16_t, 2> finalResult = do_something1(resultInUint8);
@@ -81,7 +83,7 @@ In this case, there are 2 variants:
 
 2. `do_something1()` works differently because of the input type. In this case the code as to be split in two functions (or objects) and treated separately.
 
-# Considerations
+## Considerations
 
 This "block"-based approach works nicely if the user wants something functional quickly.
 
