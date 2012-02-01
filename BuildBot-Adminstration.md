@@ -67,7 +67,7 @@ If you need to add a new client to the build infrastructure, here are the steps 
     $ mkdir <slave-name>-release
     
     $ chmod g+w <slave-name>-*
-```
+    ```
 
 5. Running the buildbot slave: You have to make sure that your slave is running at all times, **or**, at the times agreed with the buildbot master administrator. Choose one of the options bellow:
 
