@@ -1,4 +1,4 @@
-![Bob Logo](http://www.idiap.ch/software/bob/chrome/site/bob.png)
+# Welcome to Bob!
 
 Bob is a signal-processing and machine learning toolbox for vision and speech processing developed at [Idiap](http://www.idiap.ch), in Switzerland.
 
