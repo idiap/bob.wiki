@@ -71,7 +71,7 @@ If you need to add a new client to the build infrastructure, here are the steps 
 
 5. Running the buildbot slave: You have to make sure that your slave is running at all times, **or**, at the times agreed with the buildbot master administrator. Choose one of the options bellow:
 
-    a. On a Linux machine: setup a cronjob (with `crontab -e`). A possible solution is a shell script wrapper:
+    1. On a Linux machine: setup a cronjob (with `crontab -e`). A possible solution is a shell script wrapper:
       
         ```sh
         running=$(ps awwwux | grep twistd | grep python | wc -l)
@@ -91,8 +91,8 @@ If you need to add a new client to the build infrastructure, here are the steps 
         MAILTO=""
         00-59/5 * * * * <path to your shell script>
         ```
-
-   b. On a Mac OSX machine you need to setup launchd as defined here: http://trac.buildbot.net/wiki/UsingLaunchd
+        
+   2. On a Mac OSX machine you need to setup launchd as defined here: http://trac.buildbot.net/wiki/UsingLaunchd
 
 6. If you plan to install the results of the build, make sure you have the permissions to do so. At Idiap, this normally means belonging to the group `torch5spro`.
 
