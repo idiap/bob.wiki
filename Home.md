@@ -6,7 +6,7 @@ Bob is a signal-processing and machine learning toolbox for vision and speech pr
 
 * The [Bob User Guide](https://www.idiap.ch/software/bob/chrome/site/docs/nightlies/last/sphinx/html/doc/) is the authoritative source for information about Bob. Contains compilation instructions and other goodies.
 * The [Bob C++ Documentation](<https://www.idiap.ch/software/bob/chrome/site/docs/nightlies/last/doxygen/html>) contains specific information if you want to develop C++ code based on Bob's low-level APIs
-* [Working with Bob at Idiap](Working with Bob at Idiap): contains special hints on using or developing Bob from within Idiap.
+* [Using Bob at Idiap](Using Bob at Idiap): contains special hints on using or developing Bob from within Idiap.
 * BobBuildBot -- admin details for Bob's BuildBot infrastructure at Idiap
 
 Old Pages (waiting for migration)
