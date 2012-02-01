@@ -62,7 +62,7 @@ blitz::<float, 2> finalResult = do_something(resultInUint8);
 
 E.g.: Same as Case 2), but the "convert" operates on the output of do_something() instead
 
-## Case 4) Computation needs to be executed on specific type T instead of generically => do_something() is templated with respect to T
+### Case 4) Computation needs to be executed on specific type T instead of generically => do_something() is templated with respect to T
 
 ```c++
 blitz::<uint64_t, 2> finalResult = do_something<uint64_t>(resultInUint8);
