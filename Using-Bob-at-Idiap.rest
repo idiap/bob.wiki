@@ -34,3 +34,13 @@ To always compile against the latest nightly release, use the symbolic link call
 .. note::
 
   If you are compiling and working against nightly builds, please remember these builds "shift" on a weekly basis. If you don't refresh your environment for too long, you may find inconsistencies on the generated cmake builds. If you use the "last" link, you can reset cmake by erasing the file `build/<architecure>/CMakeCache.txt`. Otherwise, just leave the current shell, start a new one and re-launch your build.
+
+Proceed and read other detailed information in our BobUserGuide. (Of course, you may skip the installation steps!) You will also find interesting variations of `shell.py` usage at BobInstallation.
+
+Latest stable and developement releases
+---------------------------------------
+
+A few internal releases are available internally at Idiap.
+
+* `v0.1-pre-numpy <https://www.idiap.ch/software/bob/chrome/site/docs/releases/v0.1-pre-numpy/sphinx/html/doc/`_: Modifications done up to move to pure NumPy ndarray support
+* `v0.2-pre-bob <https://www.idiap.ch/software/bob/chrome/site/docs/releases/v0.2-pre-bob/sphinx/html/doc/`_: Modifications done up to the change in name to Bob
