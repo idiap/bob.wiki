@@ -1,4 +1,6 @@
-<img href="http://www.idiap.ch/software/bob/chrome/site/bob.png" height="120" alt="Bob Logo"/>
+<img src="https://www.idiap.ch/software/bob/chrome/site/bob.png" height="120" alt="Bob Logo"/>
+
+***
 
 Bob is a signal-processing and machine learning toolbox for vision and speech processing developed at [Idiap](http://www.idiap.ch), in Switzerland.
 
