@@ -13,4 +13,4 @@ Bob is a signal-processing and machine learning toolbox for vision and speech pr
 Old Pages (waiting for migration)
 ---------------------------------
 
-* BobImageDesign
+* [Image Design Discussion](wiki/Image-Design-(old))
