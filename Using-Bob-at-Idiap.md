@@ -1,6 +1,6 @@
 # Working with Bob in Idiap
 
-> Note: Consult the status of nightly builds visiting the [BuildBot status](https://www.idiap.ch/software/bob/buildbot/waterfall/) page.
+> Note: Consult the status of nightly builds visiting the [BuildBot status](https://www.idiap.ch/software/bob/buildbot/waterfall) page.
 
 First of all: Welcome to the team!
 
