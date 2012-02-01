@@ -8,7 +8,7 @@ Bob is a signal-processing and machine learning toolbox for vision and speech pr
 * The [Bob C++ Documentation](<https://www.idiap.ch/software/bob/chrome/site/docs/nightlies/last/doxygen/html>) contains specific information if you want to develop C++ code based on Bob's low-level APIs
 * The [Nightly Build](https://www.idiap.ch/software/bob/buildbot/waterfall) status page contains the status of recent builds on different supported platforms
 * [Using Bob at Idiap](wiki/Using-Bob-at-Idiap): contains special hints on using or developing Bob from within Idiap.
-* BobBuildBot -- admin details for Bob's BuildBot infrastructure at Idiap
+* [Setting up a BuildBot Client](wiki/BuildBot-Adminstration) explains admin details for Bob's BuildBot infrastructure at Idiap
 
 Old Pages (waiting for migration)
 ---------------------------------
