@@ -42,5 +42,5 @@ Latest stable and developement releases
 
 A few internal releases are available internally at Idiap.
 
-* `v0.1-pre-numpy <https://www.idiap.ch/software/bob/chrome/site/docs/releases/v0.1-pre-numpy/sphinx/html/doc/`_: Modifications done up to move to pure NumPy ndarray support
-* `v0.2-pre-bob <https://www.idiap.ch/software/bob/chrome/site/docs/releases/v0.2-pre-bob/sphinx/html/doc/`_: Modifications done up to the change in name to Bob
+* `v0.1-pre-numpy <https://www.idiap.ch/software/bob/chrome/site/docs/releases/v0.1-pre-numpy/sphinx/html/doc/>`_: Modifications done up to move to pure NumPy ndarray support
+* `v0.2-pre-bob <https://www.idiap.ch/software/bob/chrome/site/docs/releases/v0.2-pre-bob/sphinx/html/doc/>`_: Modifications done up to the change in name to Bob
