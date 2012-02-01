@@ -1,0 +1,15 @@
+= Welcome to Bob =
+
+Bob is a signal-processing and machine learning toolbox for vision and speech processing developed at [http://www.idiap.ch Idiap], in Switzerland.
+
+== Starting Points ==
+
+ * Documentation (nightly builds):
+   * [/chrome/site/docs/nightlies/last/sphinx/html/doc/ Bob User Guide]
+   * [/chrome/site/docs/nightlies/last/doxygen/html/ Doxygen C++ Documentation]
+ * BobIdiapGuide -- contains special hints on using or developing Torch from within Idiap.
+ * BobBuildBot -- admin details for Bob's BuildBot infrastructure at Idiap
+
+== Old Pages (waiting for migration) ==
+
+  * BobImageDesign
