@@ -133,7 +133,9 @@ If you need to add a new client to the build infrastructure, here are the steps 
         </plist>
         ```
 
-        You can setup `launchd` using graphical applications (e.g. [Lingon](http://www.peterborgapps.com/lingon/)) or by hand. The account under which the buildbot slave runs should be able to pull the project sources from the github repository.
+        You can setup `launchd` using graphical applications (e.g. [Lingon](http://www.peterborgapps.com/lingon/)) or by hand. To do it by hand, just copy the above XML snippet to the directory `/Library/LaunchDaemons` with the name `net.buildbot.slave.plist`. Edit it to make sure you get your settings correct (username or directories) and restart the machine. 
+
+        > Note that the account under which the buildbot slave runs should be able to pull the project sources from the github repository.
 
 6. If you plan to install the results of the build, make sure you have the permissions to do so. At Idiap, this normally means belonging to the group `torch5spro`.
 
