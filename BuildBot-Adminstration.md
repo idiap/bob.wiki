@@ -92,7 +92,48 @@ If you need to add a new client to the build infrastructure, here are the steps 
         00-59/5 * * * * <path to your shell script>
         ```
         
-   2. On a Mac OSX machine you need to setup launchd as defined here: http://trac.buildbot.net/wiki/UsingLaunchd
+    2. On a Mac OSX machine you need to setup launchd as defined here: http://trac.buildbot.net/wiki/UsingLaunchd. This is an example plist file for `launchd` we use at Idiap (based on MacPort standard directories):
+
+        ```xml
+        <?xml version="1.0" encoding="UTF-8"?>
+        <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+        <plist version="1.0">
+        <dict>
+	        <key>EnvironmentVariables</key>
+        	<dict>
+	        	<key>PATH</key>
+		        <string>/opt/local/bin:/sbin:/usr/sbin:/bin:/usr/bin</string>
+        	</dict>
+	        <key>GroupName</key>
+        	<string>daemon</string>
+	        <key>Label</key>
+        	<string>net.buildbot.slave</string>
+        	<key>ProgramArguments</key>
+        	<array>
+        		<string>twistd-2.7</string>
+        		<string>--nodaemon</string>
+        		<string>-y</string>
+        		<string>./buildbot.tac</string>
+        	</array>
+        	<key>QueueDirectories</key>
+        	<array/>
+        	<key>RunAtLoad</key>
+        	<true/>
+        	<key>StandardErrorPath</key>
+        	<string>twistd-err.log</string>
+        	<key>StandardOutPath</key>
+        	<string>twistd.log</string>
+        	<key>UserName</key>
+        	<string>admin</string>
+        	<key>WatchPaths</key>
+        	<array/>
+        	<key>WorkingDirectory</key>
+        	<string>/Users/admin/work/buildbot</string>
+        </dict>
+        </plist>
+        ```
+
+        You can setup `launchd` using graphical applications (e.g. [Lingon](http://www.peterborgapps.com/lingon/)) or by hand. The account under which the buildbot slave runs should be able to pull the project sources from the github repository.
 
 6. If you plan to install the results of the build, make sure you have the permissions to do so. At Idiap, this normally means belonging to the group `torch5spro`.
 
