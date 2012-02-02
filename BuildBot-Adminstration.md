@@ -63,10 +63,10 @@ If you need to add a new client to the build infrastructure, here are the steps 
     ```sh
     $ vim twistd.hostname #change hostname to appropriate value
     $ vim buildbot.tac #modify values to appropriate values
-    $ mkdir <slave-name>-debug
-    $ mkdir <slave-name>-release
+    $ mkdir <architecture>-debug
+    $ mkdir <architecture>-release
     
-    $ chmod g+w <slave-name>-*
+    $ chmod g+w <architecture>-*
     ```
 
 5. Running the buildbot slave: You have to make sure that your slave is running at all times, **or**, at the times agreed with the buildbot master administrator. Choose one of the options bellow:
@@ -135,7 +135,17 @@ If you need to add a new client to the build infrastructure, here are the steps 
 
         You can setup `launchd` using graphical applications (e.g. [Lingon](http://www.peterborgapps.com/lingon/)) or by hand. To do it by hand, just copy the above XML snippet to the directory `/Library/LaunchDaemons` with the name `net.buildbot.slave.plist`. Edit it to make sure you get your settings correct (username or directories) and restart the machine. 
 
-        > Note that the account under which the buildbot slave runs should be able to pull the project sources from the github repository.
+        > Note that the account under which the buildbot slave runs should be able to pull the project sources from the github repository. To test you have pull access do the following on your prompt:
+
+        ```sh
+        $ ssh -T git@github.com
+        ```
+
+        > You will eventually get a prompt to accept the key from github. Just say `yes` to that question. If you are allowed login, github will give you a positive replay and will terminate the session right away:
+
+        ```sh
+        Hi <login>! You've successfully authenticated, but GitHub does not provide shell access.
+        ```
 
 6. If you plan to install the results of the build, make sure you have the permissions to do so. At Idiap, this normally means belonging to the group `torch5spro`.
 
