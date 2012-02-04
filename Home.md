@@ -2,7 +2,7 @@ Bob is a signal-processing and machine learning toolbox for vision and speech pr
 
 ## Starting Points
 
-* [Bob Homepage](http://idiap.github.com/bob) is the central place for information
+* The [Bob Website](http://idiap.github.com/bob) is the central place for information
 * [Using Bob at Idiap](wiki/Using-Bob-at-Idiap) contains special hints on using or developing Bob from within Idiap.
 * [Setting up a BuildBot Client](wiki/BuildBot-Adminstration) explains admin details for Bob's BuildBot infrastructure at Idiap
 
