@@ -149,70 +149,29 @@ If you need to add a new client to the build infrastructure, here are the steps 
 
 6. If you plan to install the results of the build, make sure you have the permissions to do so. At Idiap, this normally means belonging to the group `torch5spro`.
 
-## Job Properties
+## Special github SSH keys
 
-You can set these manually if you decide to relaunch a build by yourself using the web GUI (current default values are in parenthesis):
-
-* **verbose**: activate all verbosity options for all build phases (`False`). Note all tests are already executed in "verbose" mode. If you activate this flag you will increase verbosity, effectively, only for other build phases.
-* **install_build**: installs this build at "install_dir" (`False`).
-* **install_dir**: the installation directory (iff `install_build == True`) (`/idiap/group/torch5spro/nightlies/%(weekday)s/install/%(platform)s`)
-* **create_databases**: creates the databases (only works at Idiap) (`False`)
-* **database_dir**: installs the database in a downloadable directory (``)
-* **mrproper_before**: cleans the build before starting (`True`, for nightlies, `False` for the incremental builds)
-* **cleanup_after**: cleans the build after installation and testing (`True`, for nightlies, `False` for the incremental builds)
-* **no_externals**: do not setup the Idiap external's area (`False`)
-* **version**: determines what is the build version (`%(weekday)s-nightly-%(date)s`)
-* **git_mode**: determines a fresh start (`clobber`) or an `update` for the checked-out data (defaults to `clobber`)
-
-The meaning of the default values of the variables translate like this (note: you may use these strings for your forced builds as well):
-
-* **name**: the project name
-* **version**: currently set version
-* **date**: current date in the following format `%d.%m.%Y`
-* **weekday**: current week day as a result of `time.strftime("%A").lower()`
-* **platform**: current platform name
-* **install-prefix**: the installation prefix
-* **build-prefix**: the build prefix
-* **doc-prefix**: the documentation prefix
-
-### Practical Example 1: Re-launch the incremental build to create databases
-
-Just set:
-
-* **create_databases**: `True`
-* **database_dir**: `/idiap/group/torch5spro/databases/nightlies/%(weekday)s`
-
-### Practical Example 2: Install a particular build
-
-To install a particular build, just set:
-
-* **install_build**: `True`
-
-### Practical Example 3: Install a particular build in a particular location
-
-Just set:
-
-* **install_build**: `True`
-* **version**: `bob-1.0-rc1`
-* **install_dir**: `/idiap/group/torch5spro/releases/%(version)s`
-
-### Practical Example 4: Re-launch a failed nightly
-
-Just set:
-
-* **mrproper_before**: `False` (to avoid cleaning-up before redoing the build)
-* **git_mode**: `update` (only update the tree and don't erase it)
-
-## Extra operational details
-
-At Idiap, somebody that belongs to the 'torch5spro' group should have a cronjob that goes like the following:
+If you need to have special identity keys when checking out of github, you need to create a script that overwrites the default ssh behaviour used by `git`. Something like this will do:
 
 ```sh
-MAILTO=""
-00 * * * * /idiap/group/torch5spro/nightlies/bin/last.py
+#!/bin/sh
+exec ssh -i "${HOME}/.ssh/pull_key_to_github" -o "StrictHostKeyChecking no" "$@"
 ```
 
-This will reset the 'last' links properly once an hour.
+Make sure that git, through buildbot, will use the above program when ssh'ing github through the `GIT_SSH` environment variable. One possible way is to edit the cronjob script above to include the variable:
+
+```sh
+running=$(ps awwwux | grep twistd | grep python | wc -l)
+if (( ${running} == 0 )); then
+  echo "Starting buildbot slave (was not running)..."
+  cd $(dirname $0)
+  export GIT_SSH=the_above_script.sh
+  twistd --no_save -y <path to your buildbot.tac file>
+  echo "I hope the bot was re-started... Not checking ;-)"
+else
+  echo "Buildbot slave is running (not restarting)!"
+fi
+```
 
 ## Start and stop a virtual machine
 
