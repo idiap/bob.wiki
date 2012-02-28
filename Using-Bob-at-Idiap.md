@@ -4,24 +4,22 @@
 
 First of all: Welcome to the team!
 
-If you are at Idiap as an user or as developer of Bob, you don't need to download packages and setup things locally as for outside users. We conveniently organize things in the internal filesystems so it is easy to access from any intranet computer. To get started using Bob do the following:
+If you are at Idiap as an user or as developer of Bob, you don't need to download packages and setup things locally as for outside users. We conveniently organize things in the internal filesystems so it is easy to access from any intranet computer. To get started using Bob:
 
 1. Choose the release you want to work with by selecting available builds in `/idiap/group/torch5spro/nightlies/` or `/idiap/group/torch5spro/releases`.
 
-2. Setup your shell to pick up libraries and extensions from that area:
+2. Call a program or library from that area:
 
 ```sh
-$ <path-to-the-area>/<release>/install/linux-x86_64-release/bin/shell.py
+$ <path-to-the-area>/<release>/install/linux-x86_64-release/bin/bob_config.py
 # or
-$ <path-to-the-area>/<release>/install/linux-x86_64-debug/bin/shell.py #debug binaries
+$ <path-to-the-area>/<release>/install/linux-x86_64-debug/bin/bob_config.py #debug binaries
 ```
-
-3. Now you can start using and compiling against the Bob release of your choice.
 
 To always compile against the latest nightly release, use the symbolic link called `last` in the the above mentioned directories:
 
 ```sh
-$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/shell.py
+$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/binb/bob_config.py
 ```
 
 > Note: If you are compiling and working against nightly builds, please remember these builds "shift" on a weekly basis.
