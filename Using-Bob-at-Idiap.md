@@ -19,7 +19,7 @@ $ <path-to-the-area>/<release>/install/linux-x86_64-debug/bin/bob_config.py #deb
 To always compile against the latest nightly release, use the symbolic link called `last` in the the above mentioned directories:
 
 ```sh
-$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/binb/bob_config.py
+$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/bob_config.py
 ```
 
 > Note: If you are compiling and working against nightly builds, please remember these builds "shift" on a weekly basis.
