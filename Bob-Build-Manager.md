@@ -26,5 +26,5 @@ Here are some instructions on how to go about the job (not exhaustive, if you fi
 * If you only find green tabs, you continue to be the "watcher", but your work is not yet done. Observe, in each build, if warnings were generated in each of the tabs. Inspect if this warnings can be easily removed and if so, it is your task to contact the relevant person so that happens.
 * Occasionally visit the following links and make sure they are working:
   * [Our homepage](http://idiap.github.com/bob/)
-  * [Our manual](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/doc/index.html)
-  * [Our buildbot portal](https://www.idiap.ch/software/bob/buildbot/)
+  * [Our manual](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/doc/index.html): make sure that the date on the top of the page indicates a build from the current day;
+  * [Our buildbot status](https://www.idiap.ch/software/bob/buildbot/)
