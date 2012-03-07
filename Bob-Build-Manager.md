@@ -1,0 +1,30 @@
+The project's Build Manager or "watcher" is the person responsible by managing the project's health. He or she is **not** responsible for correcting all possible problems that may occur, but to contact the parties that caused the error and veil that such errors get fixed *as soon as possible*.
+
+The rule:
+
+> If you break any of the nightly builds (not the incremental one), you become the "watcher" until somebody 
+> else breaks it again.
+
+Here is the work description:
+
+* Make sure all builds are green
+* Make sure we have the smaller possible number of warnings in the build
+* Contact people and manage changes in case they are needed
+* Make sure our website is reachable and all infrastructure is in good state
+
+This job makes you acquainted with our builds, the infrastructure and an integral part of the development team!
+
+Here are some instructions on how to go about the job (not exhaustive, if you find more tips, just add them here):
+
+* In the morning, when you arrive at work, open the [Buildbot Waterfall page](https://www.idiap.ch/software/bob/buildbot/waterfall)
+* Look for any red tabs at the top of the waterfall. If you find one:
+  * Scroll down and follow the link to the "stdio" of the build that failed (highlighted in red)
+  * Find the errors in the stdio output of the build (also highlighted in red), e.g. 
+   > "...cxx/math/src/eig.cc:90: error: no matching function..."
+  * Find the faulty line by inspecting [recent commits](https://github.com/idiap/bob/commits/master)
+  * Introduce a commit comment (the author automatically gets an email when you do that). If any of the tabs was red, the faulty person becomes the new "watcher".
+* If you only find green tabs, you continue to be the "watcher", but your work is not yet done. Observe, in each build, if warnings were generated in each of the tabs. Inspect if this warnings can be easily removed and if so, it is your task to contact the relevant person so that happens.
+* Occasionally visit the following links and make sure they are working:
+  * [Our homepage](http://idiap.github.com/bob/)
+  * [Our manual](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/doc/index.html)
+  * [Our buildbot portal](https://www.idiap.ch/software/bob/buildbot/)
