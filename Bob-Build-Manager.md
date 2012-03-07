@@ -22,7 +22,7 @@ Here are some instructions on how to go about the job (not exhaustive, if you fi
   * Find the errors in the stdio output of the build (also highlighted in red), e.g. 
    > "...cxx/math/src/eig.cc:90: error: no matching function..."
   * Find the faulty line by inspecting [recent commits](https://github.com/idiap/bob/commits/master)
-  * Introduce a commit comment (the author automatically gets an email when you do that). If any of the tabs was red, the faulty person becomes the new "watcher". Go to [our start wiki page](https://github.com/idiap/bob/wiki), change your name by that person's and inform him/her that they are the new watchers and show them this page;
+  * Introduce a commit comment (the author automatically gets an email when you do that). If any of the tabs was red, the faulty person becomes the new "watcher". Go to [our start wiki page](https://github.com/idiap/bob/wiki), change your name by that person's and inform him/her that he/she is the new watcher and show them this page.
 * If you only find green tabs, you *continue* to be the "watcher", but your work is not yet done. Observe, in each build, if warnings were generated in each of the tabs by scrolling down until you find the most recent build. Inspect if these warnings can be easily removed and if so, it is your task to contact the relevant person so that happens, possibly by introducing a [bug report](https://github.com/idiap/bob/issues) or identifying the offending lines of code in the repository and writing a comment there (the author gets an e-mail automatically)
 * Occasionally visit the following links and make sure they are working:
   * [Our homepage](http://idiap.github.com/bob/): check all links work as expected.
