@@ -7,7 +7,7 @@ Bob is a signal-processing and machine learning toolbox for vision and speech pr
 
 ## Developer Resources
 
-**Current watcher: André (start date: March 7th, 2012)**
+**Current watcher: Manuel (start date: March 8th, 2012)**
 
 * [Becoming a Build "Watcher"](wiki/Bob-Build-Manager) explains the duties of the "watcher", and the conditions you become one
 * [Setting up a BuildBot Client](wiki/BuildBot-Adminstration) explains admin details for Bob's BuildBot infrastructure at Idiap
