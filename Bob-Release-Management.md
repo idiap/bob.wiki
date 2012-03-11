@@ -9,6 +9,7 @@ For building a bob release, one has to go through the following tasks:
      Ubuntu
    * Build the source package with `debuild -S` as explained at the howto
    * Upload the package to launchpad
+   * Note: Remember to remove the directory `cxx/visioner/project` before building the debian packages, or it will be shipped as well with the distribution and it should not be released until we settle some licensing issues.
 4. Modify the Portfile build instructions accordingly.
 5. Modify our homepage to include a link to the new release.
 6. Modify our wiki page home to include a link to the new release.
