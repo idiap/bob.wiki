@@ -30,7 +30,7 @@ $ sudo apt-get install bob-dev
 
 # Mac OSX
 
-We provide a Portfile repository that contains the description of Bob. To use it, you first have to install (MacPorts)[http://www.macports.org/install.php] as explained on their home page. Then, edit your `<prefix>/etc/macports/sources.conf` (`<prefix>` is normally `/opt/local`) file to contain our ports repository: `rsync://www.idiap.ch/software/bob/ports` by inserting an entry **before** the last entry in that file like this:
+We provide a Portfile repository that contains the description of Bob. To use it, you first have to install [MacPorts](http://www.macports.org/install.php) as explained on their home page. Then, edit your `<prefix>/etc/macports/sources.conf` (`<prefix>` is normally `/opt/local`) file to contain our ports repository: `rsync://www.idiap.ch/software/bob/ports` by inserting an entry **before** the last entry in that file like this:
 
 ```sh
 rsync://www.idiap.ch/software/bob/ports/
