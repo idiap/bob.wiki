@@ -1,16 +1,82 @@
-For building a bob release, one has to go through the following tasks:
+For managing and building a bob release, please read on.
 
-1. If the release does break the API (i.e., changes an API that has already been published), open a new branch for developing fixes for this release; Otherwise, you are building a bug-correcting release in which case you should skip this step.
-2. After building the release, create a copy of the databases in a web-accessible location
-3. Upload new packages to the Ubuntu Biometrics PPA (https://launchpad.net/~biometrics/+archive/bob/) using the `dput` command as explained at `<source>/debian/howto-build.txt` file. To do this, follow these instructions:
-   * Update the version number at the `<source>/debian/rules` file.
-   * Change the BOB_DATABASE_VERSION at the `<source>/debin/rules` file.
-   * Summarize the build changes at `<source>/debian/changelog` file. Always publish your package for the latest version of 
-     Ubuntu
-   * Build the source package with `debuild -S` as explained at the howto
-   * Upload the package to launchpad
-   * Note: Remember to remove the directory `cxx/visioner/project` before building the debian packages, or it will be shipped as well with the distribution and it should not be released until we settle some licensing issues.
-4. Modify the Portfile build instructions accordingly.
-5. Modify our homepage to include a link to the new release.
-6. Modify our wiki page home to include a link to the new release.
-7. Announce the new release through appropriate channels (mailing lists, twitter, etc).
+# A Note on Version Numbers
+
+Version numbers in Bob are composed of 3-tier string: `M.m.p`. The value of `M` is a number starting at 1. This number is changed in case of a major release that brings new APIs and concepts to the table. The value of `m` is a number starting at 0 (zero). Everytime a new API is available (but no conceptual modifications are done to the platform) that number is increased. Finally, the value of `p` represents the patch level, starting at 0 (zero). Every time we need to post a new version of Bob that does not bring API modifications, that number is increased. For example, version `1.0.0` is the first release of Bob. Version `1.0.1` would be the first patch release.
+
+When building a release, you must first defined what kind of changes this release will contain and issues it will fix. You should then go through [our currently opened issues list](../issues) and define which of those problems will be fixed and the time schedule for the release. Create a new `milestone` with the release number that will contain the fixes.
+
+# Steps for building a new release
+
+After you have defined the contents of the release and the release date has come, you should follow the instructions bellow
+
+## Branching and Tagging
+
+If there is an API change, first create a branch at github to accomodate fixes for this release. The branch name should be `M.m` where `M` and `m` represent the major and minor release numbers as explained above. Once you are happy with the branched code, tag it with the final release number. The tag names should be `vM.m.p` (notice the prefix `v`) as where `M`, `m` and `p` represent the major, minor and patch-level version numbers. There should be no exceptions to this rule.
+
+To create a new branch, make sure you are at the `master` branch:
+
+```sh
+$ git branch -l
+```
+
+If not, it out.
+
+```sh
+$ git checkout master
+```
+
+Branch from that point. For example:
+
+```sh
+$ git branch 1.1
+```
+
+Push your new branch back to github:
+
+```sh
+$ git checkout 1.1
+$ git push origin 1.1
+```
+
+Now tag your branch and push that as well:
+
+```sh
+$ git tag v1.1.0
+$ git push --tags v1.1.0
+```
+
+## Packaging
+
+Once you have tagged the repository, you must create the packages (from the tagged version) and place them at our webserver. The correct place to upload the packages at Idiap is `/idiap/group/torch5spro/packages`. This directory is visible through our webserver at `http://www.idiap.ch/software/bob/packages`. Here is a simple script that will do everything for you:
+
+```sh
+$ /idiap/group/torch5spro/packages/make_package.sh 1.0.0
+```
+
+## Build the release for Idiap users
+
+After creating the packages, you should do a local build for Idiap users of the package. This build will be used internally and will serve as well as the document root exposed on the web for the documentation of the respective release. Releases are placed in the directory `/idiap/group/torch5spro/releases`. Before you start, it is probably prudent to remove any other old release that is _too_ old. Make sure with your colleagues before doing so. Somebody may still be using that! So, hands to work:
+
+```sh
+$ /idiap/group/torch5spro/releases/build_release.sh /idiap/group/torch5spro/packages/bob-1.0.0.tar.gz
+```
+
+That command should get you done with the building. You may tweak it if you need to.
+
+## Create our webpage links
+
+Once you have built and installed everything, you need to go back to the web and place links where required so people can find the new release. Just go to our [wiki page on releases](https://github.com/idiap/bob/wiki/Releases) and follow the structure to add a new release.
+
+## Create the binary packages
+
+Currently, there are two sub-systems we support:
+
+1. Linux with an Ubuntu PPA
+2. MacOSX with MacPorts
+
+Make sure that our (Packages)[Packages] wiki is still up-to-date with instructions. Upload the new packages to the respective systems. More instructions may be found on (our Debian packaging software)[https://github.com/idiap/bob.debian] and on (our OSX packaging software)[https://github.com/idiap/bob.mac].
+
+## Announce the new release
+
+That is it! You have made it! The time has come to announce the release. Just inform the appropriate channels (mailing lists, twitter, etc).
