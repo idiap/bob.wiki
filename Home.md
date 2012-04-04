@@ -11,9 +11,11 @@ Bob is a signal-processing and machine learning toolbox for vision and speech pr
 
 **Current watcher: Laurent (start date: March 28th, 2012)**
 
+* [Our Nightly Build Pages](https://www.idiap.ch/software/bob/buildbot/waterfall?reload=600) contains the latest status of builds in several platforms
 * [How to Build and Manage a Release](wiki/Bob-Release-Management) explains what a release manager should do
 * [Becoming a Build "Watcher"](wiki/Bob-Build-Manager) explains the duties of the "watcher", and the conditions you become one
 * [Setting up a BuildBot Client](wiki/BuildBot-Adminstration) explains admin details for Bob's BuildBot infrastructure at Idiap
+* [Latest Doxygen C++ API](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/doxygen/html) describes the inner C++ API in case you would like to develop add-ons to Bob
 
 Old Pages (waiting for migration)
 ---------------------------------
