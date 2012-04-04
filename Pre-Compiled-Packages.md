@@ -1,5 +1,7 @@
 The easiest way to start using Bob in your scripts, is to find a pre-packaged binary version ready that is ready to install for your platform. Packaging is constantly being revised and updated - even for a given release of Bob. We may add new installation methods or update/outdate packages and dependencies as we sediment deployment of a release. Keep an eye on this wiki page for updates.
 
+On the other hand, if the supported binary installation methods are not appropriate or you would like to become a developer of Bob, you should compile it yourself as explained at our Compilation `wiki`.
+
 # Ubuntu
 
 We provide [Ubuntu packages](https://launchpad.net/~biometrics/+archive/bob) through its launchpad platform. To install the
