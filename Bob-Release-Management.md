@@ -12,7 +12,7 @@ After you have defined the contents of the release and the release date has come
 
 ## Branching and Tagging
 
-If there is an API change, first create a branch at github to accomodate fixes for this release. The branch name should be `M.m` where `M` and `m` represent the major and minor release numbers as explained above. Once you are happy with the branched code, tag it with the final release number. The tag names should be `vM.m.p` (notice the prefix `v`) as where `M`, `m` and `p` represent the major, minor and patch-level version numbers. There should be no exceptions to this rule.
+If there is an API change, first create a branch at github to accomodate fixes for this release. The branch name should be `M.m` where `M` and `m` represent the major and minor release numbers as explained above. Once you are happy with the branched code, tag it with the final release number. The tag names should be `vM.m.p` (notice the prefix `v`) as where `M`, `m` and `p` represent the major, minor and patch-level version numbers. **There should be no exceptions to this rule**.
 
 To create a new branch, make sure you are at the `master` branch:
 
@@ -75,7 +75,7 @@ Currently, there are two sub-systems we support:
 1. Linux with an Ubuntu PPA
 2. MacOSX with MacPorts
 
-Make sure that our (Packages)[Packages] wiki is still up-to-date with instructions. Upload the new packages to the respective systems. More instructions may be found on (our Debian packaging software)[https://github.com/idiap/bob.debian] and on (our OSX packaging software)[https://github.com/idiap/bob.mac].
+Make sure that our [Packages](Packages) wiki is still up-to-date with instructions. Upload the new packages to the respective systems. More instructions may be found on [our Debian packaging software](https://github.com/idiap/bob.debian) and on [our OSX packaging software](https://github.com/idiap/bob.mac).
 
 ## Announce the new release
 
