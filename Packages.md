@@ -1,3 +1,5 @@
+** Instructions contained in this page are not operational yet - keep an eye for updates **
+
 The easiest way to start using Bob in your scripts, is to find a pre-packaged binary version ready that is ready to install for your platform. Packaging is constantly being revised and updated - even for a given release of Bob. We may add new installation methods or update/outdate packages and dependencies as we sediment deployment of a release. Keep an eye on this wiki page for updates.
 
 On the other hand, if the supported binary installation methods are not appropriate or you would like to become a developer of Bob, you should compile it yourself as explained at [the documentation](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/doc/Compilation.html). Platform agnostic installation instructions are available at the [INSTALL.md](../blob/master/INSTALL.md) document at the root of any Bob tarball or checkout.  If you have problems or would like to report a success, please use our [mailing list](https://groups.google.com/forum/?fromgroups#!forum/bob-devel) for discussions.
