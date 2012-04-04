@@ -40,9 +40,12 @@ Once that is done, installing Bob should be straight forward:
 
 ```sh
 $ sudo port selfupdate
-$ sudo port install bob +python26 +qt4 +opencv +doc
+$ py=python26 #choose the most adequate version of python you need
+$ sudo port install boost +${py} opencv +${py} bob +${py} +qt4 +opencv +doc
 ```
 
 ## Caveats with OSX
 
-None at the time being.
+### Always make sure you have the latest XCode
+
+Sometimes, some ports will not compiler with earlier versions of XCode. Just download the latest version before submitting an new issue to the bug tracker.
