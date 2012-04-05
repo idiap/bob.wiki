@@ -29,7 +29,7 @@ $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/bob_co
 To run a python script from a certain release:
 
 ```sh
-$ PYTHONPATH=/idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/lib/python2.6 /idiap/group/torch5spro/nightlies/externals/v2/linux-x86_64/bin/python2.6
+$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
 Python 2.6.5 (r265:79063, Apr 16 2010, 13:57:41) 
 [GCC 4.4.3] on linux2
 Type "help", "copyright", "credits" or "license" for more information.
@@ -41,20 +41,11 @@ sunday-nightly-01.04.2012
 You can create self configured python scripts with this simple recipe:
 
 ```python
-#!/usr/bin/env /idiap/group/torch5spro/nightlies/externals/v2/linux-x86_64/bin/python2.6
+#!/usr/bin/env /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
 
 import sys
-sys.path.insert(0, '/idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/lib/python2.6')
-
 import bob
 print bob.build.version
 ```
 
 Proceed and read other detailed information in our [user guide](http://www.idiap.ch/software/bob/) from our website.
-
-## Latest stable and developement releases
-
-A few internal releases are available at Idiap.
-
-* [v0.1-pre-numpy](https://www.idiap.ch/software/bob/chrome/site/docs/releases/v0.1-pre-numpy/sphinx/html/doc/): Modifications done up to move to pure NumPy ndarray support
-* [v0.2-pre-bob](https://www.idiap.ch/software/bob/chrome/site/docs/releases/v0.2-pre-bob/sphinx/html/doc/): Modifications done up to the change in name to Bob
