@@ -43,7 +43,6 @@ You can create self configured python scripts with this simple recipe:
 ```python
 #!/usr/bin/env /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
 
-import sys
 import bob
 print bob.build.version
 ```
