@@ -38,7 +38,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 sunday-nightly-01.04.2012
 ```
 
-You can create self configured python scripts with this simple recipe:
+You can create self configured python scripts with this simple framework:
 
 ```python
 #!/usr/bin/env /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
@@ -46,5 +46,7 @@ You can create self configured python scripts with this simple recipe:
 import bob
 print bob.build.version
 ```
+
+Don't forget to make your new script executable (`chmod a+x myscript.py`) and you should be set to go.
 
 Proceed and read other detailed information in our [user guide](http://www.idiap.ch/software/bob/) from our website.
