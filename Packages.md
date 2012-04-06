@@ -48,4 +48,4 @@ $ sudo port install boost +${py} opencv +${py} bob +${py} +qt4 +opencv +doc
 
 ### Always make sure you have the latest XCode
 
-Sometimes, some ports will not compiler with earlier versions of XCode. Just download the latest version before submitting an new issue to the bug tracker. You may want to look at details at [this MacPorts page](http://guide.macports.org/chunked/installing.xcode.html).
+Sometimes, some ports will not compiler with earlier versions of XCode. Just download the latest version before submitting an new issue to the bug tracker. You may want to look at details at [this MacPorts page](http://guide.macports.org/chunked/installing.xcode.html). If you upgrade your version of XCode and things stop working, you may need to do a full MacPorts reset [as described at this page](https://trac.macports.org/wiki/Migration).
