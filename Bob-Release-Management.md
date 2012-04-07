@@ -58,7 +58,7 @@ Otherwise, if the databases are not coming from the nightlies, you must create t
 
 ```sh
 $ mkdir /idiap/group/torch5spro/databases/releases/v1.0.2
-$ bin/bob_dbmanage.py all copy /idiap/group/torch5spro/databases/releases/v1.0.2
+$ bob_dbmanage.py all copy /idiap/group/torch5spro/databases/releases/v1.0.2
 ```
 
 ## Packaging
