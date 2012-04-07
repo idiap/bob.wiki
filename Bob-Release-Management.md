@@ -46,6 +46,21 @@ $ git tag v1.1.0
 $ git push --tags v1.1.0
 ```
 
+## Tag the databases
+
+You need to freeze a version of the databases that will go with the release. Those are, normally, the latest nightlies. If that *is* the case, then just:
+
+```sh
+$ /idiap/group/torch5spro/databases/freeze_databases.sh 1.0.0
+```
+
+Otherwise, if the databases are not coming from the nightlies, you must create them with your branched version of Bob and upload the created databases to the directory `/idiap/group/torch5spro/databases/releases/vM.m.p`. If you are at Idiap, Bob itself can help you copying the databases with, for example:
+
+```sh
+$ mkdir /idiap/group/torch5spro/databases/releases/v1.0.2
+$ bin/bob_dbmanage.py all copy /idiap/group/torch5spro/databases/releases/v1.0.2
+```
+
 ## Packaging
 
 Once you have tagged the repository, you must create the packages (from the tagged version) and place them at our webserver. The correct place to upload the packages at Idiap is `/idiap/group/torch5spro/packages`. This directory is visible through our webserver at `http://www.idiap.ch/software/bob/packages`. Here is a simple script that will do everything for you:
