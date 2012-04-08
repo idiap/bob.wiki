@@ -10,7 +10,7 @@ This page contains links to current and past releases of Bob.
 * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/latex/bobman.pdf)
 * **Sources**: [bob-1.0.1.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.1.tar.gz) | [bob-1.0.1.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.1.zip)
 * **Installation**: Read our [installation instructions](Packages)
-* **Changelog**: 
+* [Changelog](https://github.com/idiap/bob/compare/v1.0.0...v1.0.1)
 
 # Older Releases
 
