@@ -1,5 +1,9 @@
 This page contains links to current and past releases of Bob.
 
+> Note: Release numbers are formatted as "major.minor.patch". Patch-level updates are API compatible - for example, v1.0.1 can > be used as a drop-in replacement of v1.0.0 (no need to re-compile your code base). Minor version numbers refer to upgrades
+> that do not change the current design of Bob. In Major versions it is possible one introduces fundamental conceptual changes 
+> to code.
+
 # Latest
 
 * **Version**: 1.0.1
