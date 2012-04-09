@@ -6,7 +6,7 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.0.1
+* **Version**: 1.0.1 (a.k.a. "Easter Bob")
 * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/latex/bobman.pdf)
 * **Sources**: [bob-1.0.1.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.1.tar.gz) | [bob-1.0.1.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.1.zip)
 * **Installation**: Read our [installation instructions](Packages)
@@ -14,7 +14,7 @@ This page contains links to current and past releases of Bob.
 
 # Older Releases
 
-* **Version**: 1.0.0
+* **Version**: 1.0.0 (a.k.a. "It's finaly here!")
 * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.0/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.0/sphinx/latex/bobman.pdf)
 * **Sources**: [bob-1.0.0.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.0.tar.gz) | [bob-1.0.0.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.0.zip)
 * **Installation**: Read our [installation instructions](Packages)
