@@ -8,7 +8,8 @@ We provide [Ubuntu packages](https://launchpad.net/~biometrics/+archive/bob) thr
 packages you will **need administration rights** to your machine. Then:
 
 ```sh
-$ sudo add-apt-repository ppa:biometrics/vlfeat ppa:biometrics/bob
+$ sudo add-apt-repository ppa:biometrics/vlfeat 
+$ sudo add-apt-repository ppa:biometrics/bob
 $ sudo apt-get update
 $ sudo apt-get install libvl-dev bob
 ```
