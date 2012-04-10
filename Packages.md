@@ -28,24 +28,8 @@ $ sudo apt-get install bob-dev
 
 # Mac OSX
 
-> **WARNING: Instructions contained in this section are not operational yet - keep an eye for updates**
+Follow instructions for [installing Bob at a Mac here](https://github.com/idiap/bob.mac/blob/master/ports/README.md).
 
-We provide a Portfile repository that contains the description of Bob. To use it, you first have to install [MacPorts](http://www.macports.org/install.php) as explained on their home page. Then, edit your `<prefix>/etc/macports/sources.conf` (`<prefix>` is normally `/opt/local`) file to contain our ports repository: `rsync://www.idiap.ch/software/bob/ports` by inserting an entry **before** the last entry in that file like this:
+## Issues with OSX
 
-```sh
-rsync://www.idiap.ch/software/bob/ports/
-```
-
-Once that is done, installing Bob should be straightforward:
-
-```sh
-$ sudo port selfupdate
-$ py=python26 #choose the most adequate version of python you need
-$ sudo port install boost +${py} opencv +${py} bob +${py} +qt4 +opencv +doc
-```
-
-## Caveats with OSX
-
-### Always make sure you have the latest XCode
-
-Sometimes, some ports will not compile with earlier versions of XCode. Just download the latest version before submitting a new issue to the bug tracker. You may want to look at details at [this MacPorts page](http://guide.macports.org/chunked/installing.xcode.html). If you upgrade your version of XCode and things stop working, you may need to do a full MacPorts reset [as described at this page](https://trac.macports.org/wiki/Migration).
+1. Sometimes, some ports will not compile with earlier versions of XCode. Just download the latest version before submitting a new issue to the bug tracker. You may want to look at details at [this MacPorts page](http://guide.macports.org/chunked/installing.xcode.html). If you upgrade your version of XCode and things stop working, you may need to do a full MacPorts reset [as described at this page](https://trac.macports.org/wiki/Migration).
