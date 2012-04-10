@@ -8,9 +8,9 @@ We provide [Ubuntu packages](https://launchpad.net/~biometrics/+archive/bob) thr
 packages you will **need administration rights** to your machine. Then:
 
 ```sh
-$ sudo add-apt-repository ppa:biometrics/bob
+$ sudo add-apt-repository ppa:biometrics/vlfeat ppa:biometrics/bob
 $ sudo apt-get update
-$ sudo apt-get install bob
+$ sudo apt-get install libvl-dev bob
 ```
 
 We recommend you keep accessing [our website](http://idiap.github.com/bob/) for the manuals, but if you
@@ -25,6 +25,11 @@ If you intend to develop your own extensions that are based on Bob, you should a
 ```sh
 $ sudo apt-get install bob-dev
 ```
+
+## Issues with Ubuntu builds
+
+1. We support all versions of Ubuntu starting at 10.04 (Lucid Lynx) and going up to 12.04 (Precise Pangolin). Versions 10.10 (Maverick Meerkat) and 11.04 (Natty Narwhal) though, ship with a buggy version of ImageMagick that does not like reading PPMs (see [issue #21](../issues/21). We are currently working on a work-around.
+2. The current PPA of Bob depends on the development files of the package `VLFeat` (see [issue #49](../issues/49)). We are also working on a work-around for this issue that may ship with our next patch-level correction (1.0.2).
 
 # Mac OSX
 
