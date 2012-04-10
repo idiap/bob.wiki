@@ -26,22 +26,22 @@ $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/bob_co
 > This may impact grid jobs or external C/C++ modules compiled against Bob. Make sure you reconfigure often if you use the
 > nightly builds as the basis of your development.
 
-To run a python script from a certain release:
+To run a python script from a certain release or nightly:
 
 ```sh
-$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
+$ /idiap/group/torch5spro/releases/bob-1.0.1/install/linux-x86_64-release/bin/python
 Python 2.6.5 (r265:79063, Apr 16 2010, 13:57:41) 
 [GCC 4.4.3] on linux2
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import bob
 >>> print bob.build.version
-sunday-nightly-01.04.2012
+1.0.1
 ```
 
 You can create self configured python scripts with this simple framework:
 
 ```python
-#!/usr/bin/env /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
+#!/usr/bin/env /idiap/group/torch5spro/releases/bob-1.0.1/install/linux-x86_64-release/bin/python
 
 import bob
 print bob.build.version
