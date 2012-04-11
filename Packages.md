@@ -29,7 +29,7 @@ $ sudo apt-get install bob-dev
 
 ## Issues with Ubuntu builds
 
-1. We support all versions of Ubuntu starting at 10.04 (Lucid Lynx) and going up to 12.04 (Precise Pangolin). Versions 10.10 (Maverick Meerkat) and 11.04 (Natty Narwhal) though, ship with a buggy version of ImageMagick that does not like reading PPMs (see [issue #21](../issues/21). We are currently working on a work-around.
+1. We support all versions of Ubuntu starting at 10.04 (Lucid Lynx) and going up to 12.04 (Precise Pangolin). Versions 10.10 (Maverick Meerkat) and 11.04 (Natty Narwhal) though, ship with a buggy version of ImageMagick that does not like reading PPMs (see [issue #21](../issues/21)). We are currently working on a work-around.
 
 # Mac OSX
 
