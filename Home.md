@@ -1,4 +1,4 @@
-Bob is a signal-processing and machine learning toolbox for vision and speech processing developed at [Idiap](http://www.idiap.ch), in Switzerland.
+Bob is a free signal-processing and machine learning toolbox originally developed by the Biometrics group at [Idiap Research Institute](http://www.idiap.ch), in Switzerland.
 
 ## Starting Points
 
