@@ -74,7 +74,7 @@ $ /idiap/group/torch5spro/packages/make_package.sh 1.0.0
 After creating the packages, you should do a local build for Idiap users of the package. This build will be used internally and will serve as well as the document root exposed on the web for the documentation of the respective release. Releases are placed in the directory `/idiap/group/torch5spro/releases`. Before you start, it is probably prudent to remove any other old release that is _too_ old. Make sure with your colleagues before doing so. Somebody may still be using that! So, hands to work:
 
 ```sh
-$ /idiap/group/torch5spro/releases/build_release.sh /idiap/group/torch5spro/packages/bob-1.0.0.tar.gz
+$ /idiap/group/torch5spro/releases/build_release.sh 1.0.0
 ```
 
 That command should get you done with the building. You may tweak it if you need to.
