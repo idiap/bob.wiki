@@ -7,7 +7,7 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.0.2 (a.k.a. "Chocolate Break")
+* **Version**: 1.0.2 (a.k.a. "Chocolate Break"), 16.04.2012
   * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.2/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.2/sphinx/latex/bobman.pdf)
   * **Sources**: [bob-1.0.2.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.2.tar.gz) | [bob-1.0.2.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.2.zip)
   * **Installation**: Read our [installation instructions](Packages)
