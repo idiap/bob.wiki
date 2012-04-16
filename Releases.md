@@ -7,16 +7,37 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.0.1 (a.k.a. "Easter Bob")
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/latex/bobman.pdf)
-  * **Sources**: [bob-1.0.1.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.1.tar.gz) | [bob-1.0.1.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.1.zip)
+* **Version**: 1.0.2 (a.k.a. "Chocolate Break")
+  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.2/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.2/sphinx/latex/bobman.pdf)
+  * **Sources**: [bob-1.0.2.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.2.tar.gz) | [bob-1.0.2.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.2.zip)
   * **Installation**: Read our [installation instructions](Packages)
-  * [Changelog to v1.0.0](https://github.com/idiap/bob/compare/v1.0.0...v1.0.1)
+  * Changelog: [v1.0.1 &rarr; v1.0.2](https://github.com/idiap/bob/compare/v1.0.1...v1.0.2) 
 
 # Older Releases
 
-* **Version**: 1.0.0 (a.k.a. "It's finaly here!")
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.0/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.0/sphinx/latex/bobman.pdf)
-  * **Sources**: [bob-1.0.0.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.0.tar.gz) | [bob-1.0.0.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.0.zip)
-  * **Installation**: Read our [installation instructions](Packages)
-  * **Changelog**: First official release of Bob
+<table>
+  <tr>
+    <th>Version</th>
+    <th>Name</th>
+    <th>Date</th>
+    <th>Documentation</th>
+    <th>Sources</th>
+    <th>Changelog</th>
+  </tr>
+  <tr>
+    <td>1.0.1</td>
+    <td><i>Easter Bob</i></td>
+    <td>07.04.2012</td>
+    <td><a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/html/doc/">html</a> | <a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/latex/bobman.pdf">pdf</a></td>
+    <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.1.tar.gz">tar.gz</a> | <a href="http://www.idiap.ch/software/bob/packages/bob-1.0.1.zip">zip</a></td>
+    <td><a href="https://github.com/idiap/bob/compare/v1.0.0...v1.0.1">v1.0.0 &rarr; v1.0.1</a></td>
+  </tr>
+  <tr>
+    <td>1.0.0</td>
+    <td><i>It's finally here!</i></td>
+    <td>04.04.2012</td>
+    <td><a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.0/sphinx/html/doc/">html</a> | <a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.0/sphinx/latex/bobman.pdf">pdf</a></td>
+    <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.0.tar.gz">tar.gz</a> | <a href="http://www.idiap.ch/software/bob/packages/bob-1.0.0.zip">zip</a></td>
+    <td>First official release</td>
+  </tr>
+</table>
