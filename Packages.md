@@ -24,6 +24,8 @@ $ sudo apt-get install bob-doc
 If you intend to develop your own extensions that are based on Bob, you should also install the development files:
 
 ```sh
+$ sudo add-apt-repository ppa:biometrics/blitz
+$ sudo apt-get update
 $ sudo apt-get install bob-dev
 ```
 
