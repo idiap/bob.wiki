@@ -82,11 +82,11 @@ Everything is now setup for you to continue the development of this package. Mod
 
 This is the typical case when you compile Bob from scratch, yourself, and decided not to install it formally in some automatically scanned location (like `/usr`). For example, you may want to test a new version of Bob with your setup or check which API changes will affect your released code. In such cases, you will need to tell `buildout` what is the base build directory **or** installation prefix for Bob.
 
-The example package you downloaded contains an alternative buildout configuration file called `localbob.cfg`. Edit this file by locating the section named `bob` inside it and editing the value of the variable `install-directory` to point to the root of your build or installation directory for Bob. Any of the two will work ok. That modification should do all the magic. Proceed normally with the boostrap and `buildout` phases:
+The example package you downloaded contains an alternative buildout configuration file called `localbob.cfg`. Edit this file by locating the section named `bob` inside it and editing the value of the variable `install-directory` to point to the root of your build or installation directory for Bob. Any of the two will work ok. That modification should do all the magic. Proceed normally with the boostrap and `buildout` phases using the `localbob.cfg` configuration:
 
 ```sh
 $ python bootstrap.py
-$ ./bin/buildout
+$ ./bin/buildout -c localbob.cfg
 ```
 
 After buildout has run, you should be able to execute `bin/test.py` again.
