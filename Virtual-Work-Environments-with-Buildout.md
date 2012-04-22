@@ -29,8 +29,8 @@ The anatomy of a minimal package should look like the following:
 |-- bootstrap.py     # stock script downloaded from http://svn.zope.org/*checkout*/zc.buildout/trunk/bootstrap/bootstrap.py
 |-- buildout.cfg     # buildout configuration to create a local working environment for this package
 |-- foo              # the package 'foo'
-|   |-- __init__.py  # every package should have __init__.py file on its root
-|   |-- bar.py       # a module inside the package 'foo'
+|   |-- __init__.py  # every package should have __init__.py file on its root
+|   |-- bar.py       # a module inside the package 'foo'
 |-- setup.py         # installation + requirements for this particular package
 ```
 
