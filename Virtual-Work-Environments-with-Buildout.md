@@ -23,15 +23,15 @@ The anatomy of a minimal package should look like the following:
 
 ```
 .
-├── LICENSE.txt      # a text file with licensing information
-├── MANIFEST.in      # describes which files should be installed, besides the python ones
-├── README.txt       # a descriptive explanation of the package contents, in restructured-text format
-├── bootstrap.py     # stock script downloaded from http://svn.zope.org/*checkout*/zc.buildout/trunk/bootstrap/bootstrap.py
-├── buildout.cfg     # buildout configuration to create a local working environment for this package
-├── foo              # the package 'foo'
-│   ├── __init__.py  # every package should have __init__.py file on its root
-│   └── bar.py       # a module inside the package 'foo'
-└── setup.py         # installation + requirements for this particular package
+|-- LICENSE.txt      # a text file with licensing information
+|-- MANIFEST.in      # describes which files should be installed, besides the python ones
+|-- README.txt       # a descriptive explanation of the package contents, in restructured-text format
+|-- bootstrap.py     # stock script downloaded from http://svn.zope.org/*checkout*/zc.buildout/trunk/bootstrap/bootstrap.py
+|-- buildout.cfg     # buildout configuration to create a local working environment for this package
+|-- foo              # the package 'foo'
+|   |-- __init__.py  # every package should have __init__.py file on its root
+|   |-- bar.py       # a module inside the package 'foo'
+|-- setup.py         # installation + requirements for this particular package
 ```
 
 Our example that you just downloaded contains these files and a few extra ones useful for this tutorial. Inspect the package so you are aware of its contents. All files are in text format and should be heavily commented. The most important file that requires your attention is `setup.py`. This file contains the basic information for the Python package you will be creating and defines scripts it creates and dependencies it requires for execution. To customize the package to your needs, you will need to edit this file and modify it accordingly. Before doing so, it is suggested you go through all of this tutorial so you are familiar with the whole environment. The example package, as it is distributed, contains a fully working example.
