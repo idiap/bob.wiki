@@ -24,6 +24,10 @@ Many classes (or functions) of the library process some input and return and som
 
 *Example*: cf. LinearMachine
 
+*Option 2*: Add an optional parameter "enable_checks=False" to the python bindings of the __call__ function. In the bindings, use either the forward_() or the forward() method depending on the value of "enable_checks".
+
+
+
 # Issue 3
 A consequence of the above methods is that the Python bindings require the same kind of operations twice (e.g. to call forward() on one hand, and operator() on the other hand). Is there a way to factorize the code for the binding, and hence respect the DRY rule?
 
