@@ -20,7 +20,7 @@ To create a new branch, make sure you are at the `master` branch:
 $ git branch -l
 ```
 
-If not, it out.
+If not, check it out.
 
 ```sh
 $ git checkout master
