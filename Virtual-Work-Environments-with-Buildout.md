@@ -25,7 +25,7 @@ The anatomy of a minimal package should look like the following:
 .
 |-- LICENSE.txt      # a text file with licensing information
 |-- MANIFEST.in      # describes which files should be installed, besides the python ones
-|-- README.txt       # a descriptive explanation of the package contents, in restructured-text format
+|-- README.rst       # a descriptive explanation of the package contents, in restructured-text format
 |-- bootstrap.py     # stock script downloaded from http://svn.zope.org/*checkout*/zc.buildout/trunk/bootstrap/bootstrap.py
 |-- buildout.cfg     # buildout configuration to create a local working environment for this package
 |-- foo              # the package 'foo'
