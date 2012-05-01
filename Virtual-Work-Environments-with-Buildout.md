@@ -96,3 +96,4 @@ After buildout has run, you should be able to execute `bin/test.py` again.
 A growing list of examples to get you started coding your own:
 
 * [Basic example project + local-bob variant](https://github.com/idiap/bob.project.example)
+* [Motion-Based Anti-Spoofing for Face Recognition](https://github.com/bioidiap/antispoofing.motion)
