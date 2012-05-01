@@ -2,7 +2,7 @@ For managing and building a bob release, please read on.
 
 # A Note on Version Numbers
 
-Version numbers in Bob are composed of 3-tier string: `M.m.p`. The value of `M` is a number starting at 1. This number is changed in case of a major release that brings new APIs and concepts to the table. The value of `m` is a number starting at 0 (zero). Everytime a new API is available (but no conceptual modifications are done to the platform) that number is increased. Finally, the value of `p` represents the patch level, starting at 0 (zero). Every time we need to post a new version of Bob that does not bring API modifications, that number is increased. For example, version `1.0.0` is the first release of Bob. Version `1.0.1` would be the first patch release.
+Version numbers in Bob are composed of 3-tier string: `M.m.p`. The value of `M` is a number starting at 1. This number is changed in case of a major release that brings new APIs and concepts to the table. The value of `m` is a number starting at 0 (zero). Every time a new API is available (but no conceptual modifications are done to the platform) that number is increased. Finally, the value of `p` represents the patch level, starting at 0 (zero). Every time we need to post a new version of Bob that does not bring incompatible API modifications, that number is increased. For example, version `1.0.0` is the first release of Bob. Version `1.0.1` would be the first patch release.
 
 When building a release, you must first defined what kind of changes this release will contain and issues it will fix. You should then go through [our currently opened issues list](../issues) and define which of those problems will be fixed and the time schedule for the release. Create a new `milestone` with the release number that will contain the fixes.
 
@@ -12,7 +12,7 @@ After you have defined the contents of the release and the release date has come
 
 ## Branching and Tagging
 
-If there is an API change, first create a branch at github to accomodate fixes for this release. The branch name should be `M.m` where `M` and `m` represent the major and minor release numbers as explained above. Once you are happy with the branched code, tag it with the final release number. The tag names should be `vM.m.p` (notice the prefix `v`) as where `M`, `m` and `p` represent the major, minor and patch-level version numbers. **There should be no exceptions to this rule**.
+If there is an API change, first create a branch at github to accommodate fixes for this release. The branch name should be `M.m` where `M` and `m` represent the major and minor release numbers as explained above. Once you are happy with the branched code, tag it with the final release number. The tag names should be `vM.m.p` (notice the prefix `v`) as where `M`, `m` and `p` represent the major, minor and patch-level version numbers. **There should be no exceptions to this rule**.
 
 To create a new branch, make sure you are at the `master` branch:
 
@@ -63,7 +63,7 @@ $ bob_dbmanage.py all copy /idiap/group/torch5spro/databases/releases/v1.0.2
 
 ## Packaging
 
-Once you have tagged the repository, you must create the packages (from the tagged version) and place them at our webserver. The correct place to upload the packages at Idiap is `/idiap/group/torch5spro/packages`. This directory is visible through our webserver at `http://www.idiap.ch/software/bob/packages`. Here is a simple script that will do everything for you:
+Once you have tagged the repository, you must create the packages (from the tagged version) and place them at our web server. The correct place to upload the packages at Idiap is `/idiap/group/torch5spro/packages`. This directory is visible through our web server at `http://www.idiap.ch/software/bob/packages`. Here is a simple script that will do everything for you:
 
 ```sh
 $ /idiap/group/torch5spro/packages/make_package.sh 1.0.0
@@ -79,7 +79,7 @@ $ /idiap/group/torch5spro/releases/build_release.sh 1.0.0
 
 That command should get you done with the building. You may tweak it if you need to.
 
-## Create our webpage links
+## Create our web page links
 
 Once you have built and installed everything, you need to go back to the web and place links where required so people can find the new release. Just go to our [wiki page on releases](https://github.com/idiap/bob/wiki/Releases) and follow the structure to add a new release.
 
