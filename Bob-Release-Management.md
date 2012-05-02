@@ -43,7 +43,7 @@ Now tag your branch and push that as well:
 
 ```sh
 $ git tag v1.1.0
-$ git push --tags v1.1.0
+$ git push --tags
 ```
 
 ## Tag the databases
