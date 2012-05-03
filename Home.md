@@ -8,6 +8,10 @@ Bob is a free signal-processing and machine learning toolbox originally develope
 * [Using Bob at Idiap](wiki/Using-Bob-at-Idiap) contains special hints on using or developing Bob from within Idiap.
 * [Setting up virtual work environments](wiki/Virtual-Work-Environments-with-Buildout) with buildout
 
+## Satellite Packages Available
+
+* Look here for [Satellite Packages](wiki/Satellite-Packages)
+
 ## Developer Resources
 
 **Current watcher: Laurent (start date: March 28th, 2012)**
