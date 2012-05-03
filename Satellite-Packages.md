@@ -1,5 +1,3 @@
-## Example of satellite packages available
-
 A growing list of examples to get you started coding your own:
 
 * [Basic example project + local-bob variant](https://github.com/idiap/bob.project.example)
