@@ -12,7 +12,7 @@ This page contains links to current and past releases of Bob.
   * **Sources**: [bob-1.0.3.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.3.tar.gz) | [bob-1.0.3.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.3.zip)
   * **Installation**: Read our [installation instructions](Packages)
   * **Changelog**: [v1.0.2 &rarr; v1.0.3](https://github.com/idiap/bob/compare/v1.0.2...v1.0.3)
-  * **Known Problems**: [Issue #53 (closed)](../../issues/53)
+  * **Known Problems**: [Issue #53 (closed)](../issues/53)
 
 # Older Releases
 
