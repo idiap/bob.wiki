@@ -23,6 +23,7 @@ This page contains links to current and past releases of Bob.
     <th>Documentation</th>
     <th>Sources</th>
     <th>Changelog</th>
+    <th>Notes</th>
   </tr>
   <tr>
     <td>1.0.3</td>
@@ -31,6 +32,7 @@ This page contains links to current and past releases of Bob.
     <td><a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.3/sphinx/html/doc/">html</a> | <a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.3/sphinx/latex/bobman.pdf">pdf</a></td>
     <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.3.tar.gz">tar.gz</a> | <a href="http://www.idiap.ch/software/bob/packages/bob-1.0.3.zip">zip</a></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.2...v1.0.3">v1.0.2 &rarr; v1.0.3</a></td>
+    <td>See <a href="https://github.com/idiap/bob/issues/53">Issue #53</a></td>
   </tr>
   <tr>
     <td>1.0.2</td>
@@ -39,6 +41,7 @@ This page contains links to current and past releases of Bob.
     <td><a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.2/sphinx/html/doc/">html</a> | <a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.2/sphinx/latex/bobman.pdf">pdf</a></td>
     <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.2.tar.gz">tar.gz</a> | <a href="http://www.idiap.ch/software/bob/packages/bob-1.0.2.zip">zip</a></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.1...v1.0.2">v1.0.1 &rarr; v1.0.2</a></td>
+    <td></td>
   </tr>
   <tr>
   <tr>
@@ -48,6 +51,7 @@ This page contains links to current and past releases of Bob.
     <td><a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/html/doc/">html</a> | <a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/latex/bobman.pdf">pdf</a></td>
     <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.1.tar.gz">tar.gz</a> | <a href="http://www.idiap.ch/software/bob/packages/bob-1.0.1.zip">zip</a></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.0...v1.0.1">v1.0.0 &rarr; v1.0.1</a></td>
+    <td></td>
   </tr>
   <tr>
     <td>1.0.0</td>
@@ -56,5 +60,6 @@ This page contains links to current and past releases of Bob.
     <td><a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.0/sphinx/html/doc/">html</a> | <a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.0/sphinx/latex/bobman.pdf">pdf</a></td>
     <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.0.tar.gz">tar.gz</a> | <a href="http://www.idiap.ch/software/bob/packages/bob-1.0.0.zip">zip</a></td>
     <td>First official release</td>
+    <td></td>
   </tr>
 </table>
