@@ -7,12 +7,11 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.0.3 (a.k.a. "May Flower"), 02.05.2012
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.3/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.3/sphinx/latex/bobman.pdf)
-  * **Sources**: [bob-1.0.3.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.3.tar.gz) | [bob-1.0.3.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.3.zip)
+* **Version**: 1.0.4 (a.k.a. "We need more tests!"), 04.05.2012
+  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.4/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.4/sphinx/latex/bobman.pdf)
+  * **Sources**: [bob-1.0.4.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.4.tar.gz) | [bob-1.0.4.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.4.zip)
   * **Installation**: Read our [installation instructions](Packages)
-  * **Changelog**: [v1.0.2 &rarr; v1.0.3](https://github.com/idiap/bob/compare/v1.0.2...v1.0.3)
-  * **Known Problems**: [Issue #53 (closed)](../issues/53)
+  * **Changelog**: [v1.0.3 &rarr; v1.0.4](https://github.com/idiap/bob/compare/v1.0.3...v1.0.4)
 
 # Older Releases
 
@@ -26,6 +25,14 @@ This page contains links to current and past releases of Bob.
     <th>Changelog</th>
   </tr>
   <tr>
+    <td>1.0.3</td>
+    <td><i>May Flower</i></td>
+    <td>02.05.2012</td>
+    <td><a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.3/sphinx/html/doc/">html</a> | <a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.3/sphinx/latex/bobman.pdf">pdf</a></td>
+    <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.3.tar.gz">tar.gz</a> | <a href="http://www.idiap.ch/software/bob/packages/bob-1.0.3.zip">zip</a></td>
+    <td><a href="https://github.com/idiap/bob/compare/v1.0.2...v1.0.3">v1.0.2 &rarr; v1.0.3</a></td>
+  </tr>
+  <tr>
     <td>1.0.2</td>
     <td><i>Chocolate Break</i></td>
     <td>16.04.2012</td>
@@ -33,6 +40,7 @@ This page contains links to current and past releases of Bob.
     <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.2.tar.gz">tar.gz</a> | <a href="http://www.idiap.ch/software/bob/packages/bob-1.0.2.zip">zip</a></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.1...v1.0.2">v1.0.1 &rarr; v1.0.2</a></td>
   </tr>
+  <tr>
   <tr>
     <td>1.0.1</td>
     <td><i>Easter Bob</i></td>
