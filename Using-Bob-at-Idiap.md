@@ -40,7 +40,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 Similarly, you can use `ipython` if you prefer (only available with builds starting at Friday July 22nd, 2012):
 
-````
+````sh
 $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/ipython
 ...
 ```
