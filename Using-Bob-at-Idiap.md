@@ -38,7 +38,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 1.0.1
 ```
 
-Starting with builds on 22/July/2012, you can use `ipython` if you prefer. [IPython](http://ipython.org) offers automatic TAB completion and an interactive plotting environment (thanks to Matplotlib) when started with the `-pylab` option: 
+Starting with builds on 22/July/2012, you can use `ipython` if you prefer. [IPython](http://ipython.org) offers automatic TAB completion and an interactive plotting environment (thanks to [Matplotlib](http://matplotlib.sourceforge.net/)) when started with the `-pylab` option: 
 
 ```sh
 $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/ipython
