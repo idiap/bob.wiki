@@ -26,7 +26,7 @@ $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/bob_co
 > This may impact grid jobs or external C/C++ modules compiled against Bob. Make sure you reconfigure often if you use the
 > nightly builds as the basis of your development.
 
-To run a python script from a certain release or nightly:
+To run a `python` script from a certain release or nightly:
 
 ```sh
 $ /idiap/group/torch5spro/releases/bob-1.0.1/install/linux-x86_64-release/bin/python
@@ -36,6 +36,13 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> import bob
 >>> print bob.build.version
 1.0.1
+```
+
+Similarly, you can use `ipython` if you prefer (only available with builds starting at Friday July 22nd, 2012):
+
+````
+$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/ipython
+...
 ```
 
 You can create self configured python scripts with this simple framework:
@@ -49,4 +56,4 @@ print bob.build.version
 
 Don't forget to make your new script executable (`chmod a+x myscript.py`) and you should be set to go.
 
-Proceed and read other detailed information in our [user guide](http://www.idiap.ch/software/bob/) from our website.
+Proceed and read other detailed information in our [user guide](http://www.idiap.ch/software/bob/) from our website. In particular, you may find interesting to learn [how to package and distribute your own Bob extensions into "satellite packages"](Virtual-Work-Environments-with-Buildout).
