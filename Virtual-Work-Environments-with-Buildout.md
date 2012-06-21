@@ -5,7 +5,8 @@
 This page explains how to use [zc.buildout](http://www.buildout.org/) to build complete _python_-based working environments (a.k.a _packages_) which are isolated from your current python installation. By following this recipe you will be able to:
 
 * Create a basic working environment using either a stock Bob installation or your own compiled (and possibly uninstalled) version of Bob;
-* Install additional python packages to augment your virtual work environment capabilities - e.g., to include a new python package for a specific purpose covering functionality that does not necessarily exists in Bob.
+* Install additional python packages to augment your virtual work environment capabilities - e.g., to include a new python package for a specific purpose covering functionality that does not necessarily exists in Bob;
+* Distribute your work to others in a clean and organized manner.
 
 The advantaged of using `zc.buildout` is that it does **not** require administrator privileges for setting up all of the above. Furthermore, you will be able to create **isolated** environments for each project you have, individually. This is a great way, for example, to release code for laboratory exercises or for a particular publication that depends on Bob. 
 
