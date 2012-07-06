@@ -1,4 +1,4 @@
-Bob is a free signal-processing and machine learning toolbox originally developed by the Biometrics group at [Idiap Research Institute](http://www.idiap.ch), in Switzerland. If you make use of Bob or any [satellite packages](Satellite-Packages), we would appreciate [if you referred to our publication](Publications):
+Bob is a free signal-processing and machine learning toolbox originally developed by the Biometrics group at [Idiap Research Institute](http://www.idiap.ch), in Switzerland. If you make use of Bob or any [satellite packages](Satellite-Packages), we would appreciate [if you referred to our publication](Publications).
 
 ## Starting Points
 
