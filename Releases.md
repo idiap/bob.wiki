@@ -12,7 +12,7 @@ This page contains links to current and past releases of Bob.
   * **Sources**: [bob-1.0.4.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.4.tar.gz) | [bob-1.0.4.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.4.zip)
   * **Installation**: Read our [installation instructions](Packages)
   * **Changelog**: [v1.0.3 &rarr; v1.0.4](https://github.com/idiap/bob/compare/v1.0.3...v1.0.4)
-  * **Issues**: [#64](https://github.com/idiap/bob/issues/64)
+  * **Issues**: (ImageMagick-6.7.8 on OSX [#64](https://github.com/idiap/bob/issues/64))
 
 # Older Releases
 
