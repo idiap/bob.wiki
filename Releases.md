@@ -7,11 +7,11 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.0.4 (a.k.a. "We need more tests!"), 04.05.2012
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.4/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.4/sphinx/latex/bobman.pdf)
-  * **Sources**: [bob-1.0.4.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.4.tar.gz) | [bob-1.0.4.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.4.zip)
+* **Version**: 1.0.5 (a.k.a. "Summer set"), 11.07.2012
+  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.5/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.5/sphinx/latex/bobman.pdf)
+  * **Sources**: [bob-1.0.5.tar.gz](http://www.idiap.ch/software/bob/packages/bob-1.0.5.tar.gz) | [bob-1.0.5.zip](http://www.idiap.ch/software/bob/packages/bob-1.0.5.zip)
   * **Installation**: Read our [installation instructions](Packages)
-  * **Changelog**: [v1.0.3 &rarr; v1.0.4](https://github.com/idiap/bob/compare/v1.0.3...v1.0.4)
+  * **Changelog**: [v1.0.4 &rarr; v1.0.5](https://github.com/idiap/bob/compare/v1.0.4...v1.0.5)
   * **Issues**: (ImageMagick-6.7.8 on OSX: [#64](https://github.com/idiap/bob/issues/64))
 
 # Older Releases
@@ -25,6 +25,15 @@ This page contains links to current and past releases of Bob.
     <th>Sources</th>
     <th>Changelog</th>
     <th>Notes</th>
+  </tr>
+  <tr>
+    <td>1.0.4</td>
+    <td><i>We need more tests!</i></td>
+    <td>04.05.2012</td>
+    <td><a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.4/sphinx/html/doc/">html</a> | <a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.4/sphinx/latex/bobman.pdf">pdf</a></td>
+    <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.4.tar.gz">tar.gz</a> | <a href="http://www.idiap.ch/software/bob/packages/bob-1.0.4.zip">zip</a></td>
+    <td><a href="https://github.com/idiap/bob/compare/v1.0.3...v1.0.4">v1.0.3 &rarr; v1.0.4</a></td>
+    <td></td>
   </tr>
   <tr>
     <td>1.0.3</td>
