@@ -1,4 +1,4 @@
-If you use Bob, we would appreciate if you referred to this publication:
+If you use Bob, we would appreciate if you cited to this publication:
 
 ```bibtex
 @inproceedings{bob2012,
