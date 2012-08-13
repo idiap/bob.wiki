@@ -7,3 +7,10 @@ A growing list of satellite packages built on Bob:
 * [Parts-Based Gaussian-Mixture Model Face Verification applied to the Replay-Attack Anti-Spoofing Database](https://github.com/bioidiap/antispoofing.verification.gmm)
 
 To create your own, you should follow [the instructions here](Virtual-Work-Environments-with-Buildout).
+
+## Database (satellite packages)
+
+* [Replay Attack Database Access API for Bob](https://github.com/bioidiap/bob.db.replay)
+* [NUAA Face Spoofing Attack Database Access API for Bob](https://github.com/bioidiap/bob.db.nuaa)
+* [CASIA Face Anti-Spoofing Database Access API for Bob](https://github.com/bioidiap/bob.db.casia_fasd)
+* [Aggregation of Face Anti-Spoofing Database Access API for Bob](https://github.com/bioidiap/bob.db.face.antispoofing)
