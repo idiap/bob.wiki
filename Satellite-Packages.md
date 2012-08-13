@@ -10,6 +10,8 @@ To create your own, you should follow [the instructions here](Virtual-Work-Envir
 
 ### Database (satellite) packages
 
+Here is a list of existing external database satellite packages for Bob. You normally don't need to directly use any of the satellite packages below, unless you are creating a new satellite package or modifying an existing one. Packages maintained directly by Idiap are tested nightly and may be optionally installed alongside pre-compiled versions of Bob.
+
 * [Replay Attack Database Access API for Bob](https://github.com/bioidiap/bob.db.replay)
 * [NUAA Face Spoofing Attack Database Access API for Bob](https://github.com/bioidiap/bob.db.nuaa)
 * [CASIA Face Anti-Spoofing Database Access API for Bob](https://github.com/bioidiap/bob.db.casia_fasd)
