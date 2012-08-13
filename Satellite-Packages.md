@@ -8,7 +8,7 @@ A growing list of satellite packages built on Bob:
 
 To create your own, you should follow [the instructions here](Virtual-Work-Environments-with-Buildout).
 
-## Database (satellite packages)
+### Database (satellite) packages
 
 * [Replay Attack Database Access API for Bob](https://github.com/bioidiap/bob.db.replay)
 * [NUAA Face Spoofing Attack Database Access API for Bob](https://github.com/bioidiap/bob.db.nuaa)
