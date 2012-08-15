@@ -94,4 +94,4 @@ After buildout has run, you should be able to execute `bin/test.py` again.
 
 ## Satellite Packages Available
 
-Look here for [Satellite Packages](wiki/Satellite-Packages).
+Look here for [Satellite Packages](Satellite-Packages).
