@@ -8,7 +8,7 @@ A growing list of satellite packages built on Bob:
 
 To create your own, you should follow [the instructions here](Virtual-Work-Environments-with-Buildout).
 
-### Database (satellite) packages
+## Database (satellite) packages
 
 Here is a list of existing external database satellite packages for Bob. You normally don't need to directly use any of the satellite packages below, unless you are creating a new satellite package or modifying an existing one. Packages maintained directly by Idiap are tested nightly and may be optionally installed alongside pre-compiled versions of Bob.
 
