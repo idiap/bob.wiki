@@ -1,5 +1,11 @@
 For managing and building a bob release, please read on.
 
+> Notes for later editing (concerning database and setuptool changes):
+>
+> * One must set bob's bin/version.py script to automatically produce increased release numbers for
+>   setuptools. Have a look at that file for an explanation. The strategy should be applied after tagging
+>   and branching so as to mark the begin of a new development cycle.
+
 # A Note on Version Numbers
 
 Version numbers in Bob are composed of 3-tier string: `M.m.p`. The value of `M` is a number starting at 1. This number is changed in case of a major release that brings new APIs and concepts to the table. The value of `m` is a number starting at 0 (zero). Every time a new API is available (but no conceptual modifications are done to the platform) that number is increased. Finally, the value of `p` represents the patch level, starting at 0 (zero). Every time we need to post a new version of Bob that does not bring incompatible API modifications, that number is increased. For example, version `1.0.0` is the first release of Bob. Version `1.0.1` would be the first patch release.
