@@ -12,8 +12,18 @@ To create your own, you should follow [the instructions here](Virtual-Work-Envir
 
 Here is a list of existing external database satellite packages for Bob. You normally don't need to directly use any of the satellite packages below, unless you are creating a new satellite package or modifying an existing one. Packages maintained directly by Idiap are tested nightly and may be optionally installed alongside pre-compiled versions of Bob.
 
-* [Replay Attack Database Access API for Bob](https://github.com/bioidiap/xbob.db.replay)
-* [NUAA Face Spoofing Attack Database Access API for Bob](https://github.com/bioidiap/xbob.db.nuaa)
+* [AR Face Database Access API for Bob](https://github.com/bioidiap/xbob.db.arface)
+* [AT&T/ORL Face Database Access API for Bob](https://github.com/bioidiap/xbob.db.atnt)
+* [BANCA Database Access API for Bob](https://github.com/bioidiap/xbob.db.banca)
+* [Biosecure Database Access API for Bob](https://github.com/bioidiap/xbob.db.biosecure)
 * [CASIA Face Anti-Spoofing Database Access API for Bob](https://github.com/bioidiap/xbob.db.casia_fasd)
+* [Face Verification File Lists Database Access API for Bob](https://github.com/bioidiap/xbob.db.faceverif_fl)
+* [Labeled Faces in the Wild Database Access API for Bob](https://github.com/bioidiap/xbob.db.lfw)
+* [MOBIO Database Access API for Bob](https://github.com/bioidiap/xbob.db.mobio)
+* [Multi-PIE Database Access API for Bob](https://github.com/bioidiap/xbob.db.multipie)
+* [NUAA Face Spoofing Attack Database Access API for Bob](https://github.com/bioidiap/xbob.db.nuaa)
+* [Replay Attack Database Access API for Bob](https://github.com/bioidiap/xbob.db.replay)
+* [SCface Database Access API for Bob](https://github.com/bioidiap/xbob.db.scface)
+* [XM2VTS Database Access API for Bob](https://github.com/bioidiap/xbob.db.xm2vts)
 
 We currently lack specific instructions on to build database packages. We recommend you take one of the examples above as a starting point. The [Replay Attack Database](https://github.com/bioidiap/xbob.db.replay) has an SQLite backend. The [NUAA Database](https://github.com/bioidiap/xbob.db.nuaa) has a Text backend.
