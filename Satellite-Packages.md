@@ -15,6 +15,5 @@ Here is a list of existing external database satellite packages for Bob. You nor
 * [Replay Attack Database Access API for Bob](https://github.com/bioidiap/bob.db.replay)
 * [NUAA Face Spoofing Attack Database Access API for Bob](https://github.com/bioidiap/bob.db.nuaa)
 * [CASIA Face Anti-Spoofing Database Access API for Bob](https://github.com/bioidiap/bob.db.casia_fasd)
-* [Aggregation of Face Anti-Spoofing Database Access API for Bob](https://github.com/bioidiap/bob.db.face.antispoofing)
 
 We currently lack specific instructions on to build database packages. We recommend you take one of the examples above as a starting point. The [Replay Attack Database](https://github.com/bioidiap/bob.db.replay) ha s an SQLite backend. The [NUAA Database](https://github.com/bioidiap/bob.db.nuaa) has a Text backend.
