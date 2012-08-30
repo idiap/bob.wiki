@@ -4,9 +4,7 @@
 
 First of all: Welcome to the team!
 
-If you are at Idiap as an user or as developer of Bob, you don't need to download packages and setup things locally as for outside users. We conveniently organize things in the internal filesystems so it is easy to access from any intranet computer. To get started using Bob:
-
-1. Choose the release you want to work with by selecting available builds in `/idiap/group/torch5spro/nightlies/` or `/idiap/group/torch5spro/releases`.
+If you are at Idiap as an user or as developer of Bob, you don't need to download packages and setup things locally as for outside users. We conveniently organize things in the internal filesystems so it is easy to access from any intranet computer. To get started using Bob, first choose the release you want to work with by selecting available builds in `/idiap/group/torch5spro/nightlies/` or `/idiap/group/torch5spro/releases`.
 
 To always use the latest nightly release, use the symbolic link called `last` in the the above mentioned directories:
 
