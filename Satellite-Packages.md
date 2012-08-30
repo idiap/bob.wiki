@@ -6,7 +6,7 @@ A growing list of satellite packages built on Bob:
 * [Face Verification examples using the AT&T database of faces](https://github.com/bioidiap/bob.example.faceverify)
 * [Parts-Based Gaussian-Mixture Model Face Verification applied to the Replay-Attack Anti-Spoofing Database](https://github.com/bioidiap/antispoofing.verification.gmm)
 
-To create your own, you should follow [the instructions here](Virtual-Work-Environments-with-Buildout).
+To create your own, you should follow [the instructions here](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/doc/OrganizeYourCode.html).
 
 ## Database (satellite) packages
 
