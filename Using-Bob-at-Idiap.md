@@ -16,7 +16,7 @@ $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
 > This may impact grid jobs or external C/C++ modules compiled against Bob. Make sure you reconfigure often if you use the
 > nightly builds as the basis of your development.
 
-To run a `python` script from a certain release or nightly:
+To run a `python` script using a certain release or nightly of Bob:
 
 ```sh
 $ /idiap/group/torch5spro/releases/bob-1.0.1/install/linux-x86_64-release/bin/python
