@@ -1,7 +1,7 @@
 A growing list of satellite packages built on Bob:
 
 * [Basic satellite project **example**](https://github.com/idiap/bob.project.example)
-* [Face Verification examples using the AT&T database of faces](https://github.com/bioidiap/bob.example.faceverify)
+* [Face Verification examples using the AT&T database of faces](http://pypi.python.org/pypi/bob.example.faceverify)
 * [Motion-Based Anti-Spoofing for Face Recognition](http://pypi.python.org/pypi/antispoofing.motion)
 * [LBP-Based Anti-Spoofing for Face Recognition](http://pypi.python.org/pypi/antispoofing.lbp)
 * [Parts-Based Gaussian-Mixture Model Face Verification applied to the Replay-Attack Anti-Spoofing Database](http://pypi.python.org/pypi/antispoofing.verification.gmm)
