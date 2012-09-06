@@ -10,15 +10,17 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
 
 ## Database (satellite) packages
 
-Here is a list of existing external database satellite packages for Bob (**version 1.1.0 or superior**). You normally don't need to directly use any of the satellite packages below, unless you are creating a new satellite package or modifying an existing one. Packages maintained directly by Idiap are tested nightly and may be optionally installed alongside pre-compiled versions of Bob.
+Here is a list of existing external database satellite packages for Bob (**version 1.1.0 or superior**). You normally don't need to directly use any of the satellite packages below, unless you are creating a new satellite package or modifying an existing one. 
 
 * [AR Face Database Access API for Bob](https://github.com/bioidiap/xbob.db.arface)
 * [AT&T/ORL Face Database Access API for Bob](https://github.com/bioidiap/xbob.db.atnt)
 * [BANCA Database Access API for Bob](https://github.com/bioidiap/xbob.db.banca)
 * [Biosecure Database Access API for Bob](https://github.com/bioidiap/xbob.db.biosecure)
 * [CASIA Face Anti-Spoofing Database Access API for Bob](https://github.com/bioidiap/xbob.db.casia_fasd)
+* [The Face Recognition Grand Challenge ver2.0 Database Access API for Bob](https://github.com/bioidiap/xbob.db.frgc)
 * [Face Verification File Lists Database Access API for Bob](https://github.com/bioidiap/xbob.db.faceverif_fl)
 * [Labeled Faces in the Wild Database Access API for Bob](https://github.com/bioidiap/xbob.db.lfw)
+* [The Good, The Bad, and The Ugly Database Access API for Bob](https://github.com/bioidiap/xbob.db.gbu)
 * [MOBIO Database Access API for Bob](https://github.com/bioidiap/xbob.db.mobio)
 * [Multi-PIE Database Access API for Bob](https://github.com/bioidiap/xbob.db.multipie)
 * [NUAA Face Spoofing Attack Database Access API for Bob](https://github.com/bioidiap/xbob.db.nuaa)
@@ -26,4 +28,8 @@ Here is a list of existing external database satellite packages for Bob (**versi
 * [SCface Database Access API for Bob](https://github.com/bioidiap/xbob.db.scface)
 * [XM2VTS Database Access API for Bob](https://github.com/bioidiap/xbob.db.xm2vts)
 
-We currently lack specific instructions on to build database packages. We recommend you take one of the examples above as a starting point. The [Replay Attack Database](https://github.com/bioidiap/xbob.db.replay) has an SQLite backend. The [NUAA Database](https://github.com/bioidiap/xbob.db.nuaa) has a Text backend.
+Packages maintained directly by Idiap are tested nightly and may be optionally installed alongside pre-compiled versions of Bob. To add a new database into the nightly build system of Bob, please follow the instructions of:
+
+* [Aggregation of Database Access APIs for Bob](https://github.com/bioidiap/xbob.db.aggregator)
+
+We currently lack specific instructions on how to build database packages. We recommend you take one of the examples above as a starting point. The [Replay Attack Database](https://github.com/bioidiap/xbob.db.replay) has an SQLite backend. The [NUAA Database](https://github.com/bioidiap/xbob.db.nuaa) has a Text backend.
