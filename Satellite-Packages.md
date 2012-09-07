@@ -28,7 +28,9 @@ Here is a list of existing external database satellite packages for Bob (**versi
 * [SCface Database Access API for Bob](https://github.com/bioidiap/xbob.db.scface)
 * [XM2VTS Database Access API for Bob](https://github.com/bioidiap/xbob.db.xm2vts)
 
-Packages maintained directly by Idiap are tested nightly and may be optionally installed alongside pre-compiled versions of Bob. To add a new database into the nightly build system of Bob, please follow the instructions of:
+## Adding new database satellite packages
+
+The database satellite packages maintained directly by Idiap are tested nightly and may be optionally installed alongside pre-compiled versions of Bob. If you have written a new database interface and want to share it, you can add it into the nightly build system of Bob. To do this, please follow the instructions of:
 
 * [Aggregation of Database Access APIs for Bob](https://github.com/bioidiap/xbob.db.aggregator)
 
