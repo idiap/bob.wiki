@@ -26,5 +26,5 @@ Here are some instructions on how to go about the job. The list is not exhaustiv
 * If you only find green tabs, you *continue* to be the "watcher", but your work is not yet done. Observe, in each build, if warnings were generated in each of the tabs by scrolling down until you find the most recent build. Evaluate whether these warnings could be easily removed and if so, it is your task to contact the relevant person, and possibly also create a [bug report](https://github.com/idiap/bob/issues) or identify the offending lines of code made during the relevant commit and write a comment there (the author gets an e-mail automatically)
 * Occasionally visit the following links and make sure they are working:
   * [Our homepage](http://idiap.github.com/bob/): check all links work as expected.
-  * [Our manual](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/doc/index.html): make sure that the date on the top of the page indicates a build from the current day.
+  * [Our manual](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/): make sure that the date on the top of the page indicates a build from the current day.
   * [Our buildbot status](https://www.idiap.ch/software/bob/buildbot/): you already checked that, right?
