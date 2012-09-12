@@ -59,7 +59,7 @@ This page contains links to current and past releases of Bob.
     <td><i>Easter Bob</i></td>
     <td>07.04.2012</td>
     <td><a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/html/doc/">html</a> | <a href="http://www.idiap.ch/software/bob/docs/releases/v1.0.1/sphinx/latex/bobman.pdf">pdf</a></td>
-    <td><a href="http://www.idiap.ch/software/bob/packages/bob-1.0.1.tar.gz">tar.gz</a> | <a href="https://github.com/downloads/idiap/bob/bob-1.0.1.zip">zip</a></td>
+    <td><a href="https://github.com/downloads/idiap/bob/bob-1.0.1.zip">zip</a></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.0...v1.0.1">v1.0.0 &rarr; v1.0.1</a></td>
     <td></td>
   </tr>
