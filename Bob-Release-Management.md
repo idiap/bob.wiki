@@ -69,7 +69,7 @@ $ bob_dbmanage.py all copy /idiap/group/torch5spro/databases/releases/v1.0.2
 
 ## Packaging
 
-Once you have tagged the repository, you must create the packages (from the tagged version) and place them at our web server. The correct [place to upload the packages is here](https://github.com/idiap/bob/downloads). Here is a simple script that will create the packages and place a backup on `http://www.idiap.ch/software/bob/packages/`:
+Once you have tagged the repository, you must create the packages (from the tagged version) and place them at our web server. The correct [place to upload the packages is here](https://github.com/idiap/bob/downloads). Here is a simple script that will create the packages and place a backup on [our Idiap site](http://www.idiap.ch/software/bob/packages/):
 
 ```sh
 $ /idiap/group/torch5spro/packages/make_package.sh 1.0.0
