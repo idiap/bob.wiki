@@ -75,7 +75,7 @@ Once you have tagged the repository, you must create the packages (from the tagg
 $ /idiap/group/torch5spro/packages/make_package.sh 1.0.0
 ```
 
-After the zipball is created, upload it to the above URL.
+After the zipball is created, upload it to the above Github URL.
 
 ## Build the release for Idiap users
 
