@@ -26,10 +26,6 @@ If you intend to develop your own extensions that are based on Bob, you should a
 $ sudo apt-get install bob-dev
 ```
 
-## Issues with Ubuntu builds
-
-1. We support all versions of Ubuntu starting at 10.04 (Lucid Lynx) and going up to 12.10 (Quantal Quetzal). Versions 10.10 (Maverick Meerkat) and 11.04 (Natty Narwhal) though, ship with a buggy version of ImageMagick that does not like reading PPMs (see [issue #21](../issues/21)). We are currently working on a work-around.
-
 # Mac OSX
 
 Follow instructions for [installing Bob at a Mac here](https://github.com/idiap/bob.mac/blob/master/ports/README.md).
