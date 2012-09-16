@@ -6,7 +6,7 @@ A growing list of satellite packages built on Bob:
 * [LBP-Based Anti-Spoofing for Face Recognition](http://pypi.python.org/pypi/antispoofing.lbp)
 * [Parts-Based Gaussian-Mixture Model Face Verification applied to the Replay-Attack Anti-Spoofing Database](http://pypi.python.org/pypi/antispoofing.verification.gmm)
 
-To create your own, you should follow [the instructions here](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/doc/OrganizeYourCode.html).
+To create your own, you should follow [the instructions here](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/OrganizeYourCode.html).
 
 ## Database (satellite) packages
 
