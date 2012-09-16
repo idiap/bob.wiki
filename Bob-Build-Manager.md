@@ -1,4 +1,4 @@
-The project's Build Manager or "watcher" is the person responsible by managing the project's health. He or she is **not** responsible for correcting all possible problems that may occur, but to contact the parties that caused the error and try to ensure that such errors get fixed *as soon as possible*.
+The project's Build Manager or "watcher" is the person responsible for managing the project's health. He or she is **not** responsible for correcting all possible problems that may occur, but to contact the parties that caused the error and try to ensure that such errors get fixed **as soon as possible**.
 
 The rule:
 
