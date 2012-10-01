@@ -28,8 +28,27 @@ $ sudo apt-get install bob-dev
 
 # Mac OSX
 
-Follow instructions for [installing Bob at a Mac here](https://github.com/idiap/bob.mac/blob/master/ports/README.md).
+Bob is now an [official MacPorts port](http://www.macports.org/ports.php?by=name&substr=bob). After going through the [installation of MacPorts](), just do:
 
-## Issues with OSX
+```sh
+$ sudo port install bob +opencv +qt4 +python27
+```
 
-1. Sometimes, some ports will not compile with earlier versions of XCode. Just download the latest version before submitting a new issue to the bug tracker. You may want to look at details at [this MacPorts page](http://guide.macports.org/chunked/installing.xcode.html). If you upgrade your version of XCode and things stop working, you may need to do a full MacPorts reset [as described at this page](https://trac.macports.org/wiki/Migration).
+## Caveats
+
+Bob is dependent on `Boost.Python` and it needs to be compiled with the same Python variant as the one for the `Boost` port. If you find an error message saying something like:
+
+```
+Error: bob requires boost installed with variant +python26.
+Error: Please install boost as follows and try installing bob again:
+Error: sudo port install boost +python26
+...
+```
+
+It means you have (unknowingly) installed Boost with the `+python26` variant. To solve this issue, either change Bob's python variant to be same as Boost's or recompile Boost as indicated on the error instruction. You can check the explicit version of Boost and variants built-in with the following `port` command:
+
+```sh
+$ port installed boost
+The following ports are currently installed:
+  boost @1.51.0_0+python27 (active)
+```
