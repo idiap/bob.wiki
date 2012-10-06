@@ -8,7 +8,7 @@ This page contains links to current and past releases of Bob.
 # Latest
 
 * **Version**: 1.1.0 (a.k.a. "Coffee Drinker"), 06.10.2012
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.0/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.1.0/sphinx/latex/bobman.pdf)
+  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.0/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.1.0/sphinx/latex/bobman.pdf)
   * **Sources**: [bob-1.1.0.zip](https://github.com/downloads/idiap/bob/bob-1.1.0.zip)
   * **Installation**: Read our [installation instructions](https://github.com/idiap/bob/wiki/Packages)
   * **Changelog**: [v1.0.6 &rarr; v1.1.0](https://github.com/idiap/bob/compare/v1.0.6...v1.1.0)
