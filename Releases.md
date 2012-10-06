@@ -7,11 +7,11 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.0.6 (a.k.a. "Bug hunter"), 13.09.2012
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.0.6/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.0.6/sphinx/latex/bobman.pdf)
-  * **Sources**: [bob-1.0.6.zip](https://github.com/downloads/idiap/bob/bob-1.0.6.zip)
+* **Version**: 1.1.0 (a.k.a. "Coffee Drinker"), 06.10.2012
+  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.0/sphinx/html/doc/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.1.0/sphinx/latex/bobman.pdf)
+  * **Sources**: [bob-1.1.0.zip](https://github.com/downloads/idiap/bob/bob-1.1.0.zip)
   * **Installation**: Read our [installation instructions](https://github.com/idiap/bob/wiki/Packages)
-  * **Changelog**: [v1.0.5 &rarr; v1.0.6](https://github.com/idiap/bob/compare/v1.0.5...v1.0.6)
+  * **Changelog**: [v1.0.6 &rarr; v1.1.0](https://github.com/idiap/bob/compare/v1.0.6...v1.1.0)
 
 # Older Releases
 
@@ -23,6 +23,14 @@ This page contains links to current and past releases of Bob.
     <th>Sources</th>
     <th>Changelog</th>
     <th>Notes</th>
+  </tr>
+  <tr>
+    <td>1.0.6</td>
+    <td><i>Bug hunter</i></td>
+    <td>13.09.2012</td>
+    <td><a href="https://github.com/downloads/idiap/bob/bob-1.0.6.zip">zip</a></td>
+    <td><a href="https://github.com/idiap/bob/compare/v1.0.5...v1.0.6">v1.0.5 &rarr; v1.0.6</a></td>
+    <td></td>
   </tr>
   <tr>
     <td>1.0.5</td>
