@@ -5,6 +5,7 @@ A growing list of satellite packages built on Bob:
 * [Motion-Based Anti-Spoofing for Face Recognition](http://pypi.python.org/pypi/antispoofing.motion)
 * [LBP-Based Anti-Spoofing for Face Recognition](http://pypi.python.org/pypi/antispoofing.lbp)
 * [Parts-Based Gaussian-Mixture Model Face Verification applied to the Replay-Attack Anti-Spoofing Database](http://pypi.python.org/pypi/antispoofing.verification.gmm)
+* [Flandmark (facial keypoint localization framework) Bindings for Bob](http://pypi.python.org/pypi/xbob.flandmark): This is a good example of externally compiled C++/Python extensions that depend on Bob
 
 To create your own, you should follow [the instructions here](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/OrganizeYourCode.html).
 
