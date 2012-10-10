@@ -40,11 +40,11 @@ Usually we use the "external" plugin in order to use some facilities such as: us
 extensions = mr.developer
 auto-checkout = *
 ```
-##The database file
+## The database file
 
 You must to be sure that the *.sql3 files (if you have it) is in the package directory.
 
-##Registering the package
+## Registering the package
 
 Now you are ready to register the package. For this you must to have an account on PyPI.
 In the package directory type:
@@ -54,7 +54,7 @@ python setup.py sdist --format zip upload
 ```
 This two lines will register the package and will upload a zip file with the entire package.
 
-##The setup.py (again)
+## The setup.py (again)
 
 Now, you have already you database on PyPI, but you have to run one more step. The automatic build system is programmed to get the newest version of the database packages (now is on the PyPI). You must set a higher value in the **version** variable and push this modification in the aggregator (https://github.com/bioidiap/xbob.db.aggregator).
 
