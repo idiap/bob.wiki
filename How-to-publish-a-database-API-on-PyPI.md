@@ -40,6 +40,7 @@ Usually we use the "external" plugin in order to use some facilities such as: us
 extensions = mr.developer
 auto-checkout = *
 ```
+
 ## The database file
 
 You must to be sure that the *.sql3 files (if you have it) is in the package directory.
