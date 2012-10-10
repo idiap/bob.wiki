@@ -30,12 +30,12 @@ classifiers = [
 ```
 ## The buildout.cfg
 
-Usually we use the "external" plugin in order to use some facilities such as: use your own compiled version of bob, linking to some resource on file system or in a git repository and so on. If your package do not depend on this resources, it's recommended to remove the external plugin. For this you have to:
+Usually we use the "external" plugin in order to use some facilities such as: use your own compiled version of bob, link to some resources on file system or in a git repository and so on. If your package do not depend of this resources, it's recommended to remove the external plugin. For this you have to remove the:
 
-  - Remove the external keyword in the variable **parts**
-  - Remove the resources set in the **[external]** space
-  - Remove the resources set in the **[sources]** space
-  - Remove the mr.developer recipe
+  - External keyword in the variable **parts**
+  - Resources set in the **[external]** space
+  - Resources set in the **[sources]** space
+  - mr.developer recipe
 ```sh
 extensions = mr.developer
 auto-checkout = *
