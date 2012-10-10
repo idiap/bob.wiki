@@ -6,8 +6,8 @@ This tutorial describes the steps to make a database API public on PyPI. For tha
 
 You should check:
   - The **name** variable: This name will be the name of the package on PyPI
-  - The **version** variable: As the first version it's recommended to set equals to 1.0.0
-  - The **url** variable: You must put the "future" PyPI url, for example: http://pypi.python.org/pypi/xbob.db.YOUR_DB
+  - The **version** variable: As the first version, it's recommended to set equals to 1.0.0
+  - The **url** variable: You must set the "future" PyPI url, for example: http://pypi.python.org/pypi/xbob.db.YOUR_DB
 
   - To help the PyPI search engine it's recommended to put some keywords for your package. Just copy and paste this:
 
