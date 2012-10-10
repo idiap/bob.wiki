@@ -18,4 +18,4 @@ Bob is a free signal-processing and machine learning toolbox originally develope
 * [Becoming a Build "Watcher"](wiki/Bob-Build-Manager) explains the duties of the "watcher", and the conditions you become one
 * [Setting up a BuildBot Client](wiki/BuildBot-Adminstration) explains admin details for Bob's BuildBot infrastructure at Idiap
 * [Latest Doxygen C++ API](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/doxygen/html) describes the inner C++ API in case you would like to develop add-ons to Bob
-* [How to publish a database on PyPI](wiki/How-to-publish-a-database-API-on-PyPI) describes the steps to make a database public on PyPI
+* [How to publish a database API on PyPI](wiki/How-to-publish-a-database-API-on-PyPI) describes the steps to make a database public on PyPI
