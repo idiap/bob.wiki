@@ -1,4 +1,4 @@
-# How to publish a database on PyPI 
+# How to publish a database API on PyPI
 
 This tutorial describes the steps to make a database public on PyPI. For that we are assuming that you have already the database on a Git repository in a satellite package format.
 
