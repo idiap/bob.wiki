@@ -53,7 +53,7 @@ In the package directory, type:
 python setup.py register
 python setup.py sdist --format zip upload
 ```
-This two lines will register the package and will upload the zip file with the entire package.
+These two lines will register the package and will upload the zip file with the entire package.
 
 ## The setup.py (again)
 
