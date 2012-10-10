@@ -59,4 +59,4 @@ These two lines will register the package and will upload the zip file with the 
 
 Now, you have already your database API on PyPI, but you have to run one more step. The automatic build system is programmed to get the newest version of the database packages (now is on the PyPI). You must set a higher value to the **version** variable and push this modification in the aggregator (https://github.com/bioidiap/xbob.db.aggregator).
 
-Now it's ok ;-)
+That's all folks!! ;-)
