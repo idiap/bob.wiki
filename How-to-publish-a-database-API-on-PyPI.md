@@ -9,7 +9,7 @@ You should check:
   - The **version** variable: As the first version, it's recommended to set equals to 1.0.0
   - The **url** variable: You must set the "future" PyPI url, for example: http://pypi.python.org/pypi/xbob.db.YOUR_DB
 
-  - To help the PyPI search engine it's recommended to put some keywords for your package. Just copy and paste this:
+  - To help the PyPI search engine, it's recommended to set some keywords for your package. Just copy and paste this:
 
 ```sh
 setup (
