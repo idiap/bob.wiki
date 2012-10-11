@@ -6,6 +6,7 @@ A growing list of satellite packages built on Bob:
 * [LBP-Based Anti-Spoofing for Face Recognition](http://pypi.python.org/pypi/antispoofing.lbp)
 * [Parts-Based Gaussian-Mixture Model Face Verification applied to the Replay-Attack Anti-Spoofing Database](http://pypi.python.org/pypi/antispoofing.verification.gmm)
 * [Flandmark (facial keypoint localization framework) Bindings for Bob](http://pypi.python.org/pypi/xbob.flandmark): This is a good example of externally compiled C++/Python extensions that depend on Bob
+* [LBP-TOP based countermeasure against facial spoofing attacks](http://pypi.python.org/pypi/antispoofing.lbptop)
 
 To create your own, you should follow [the instructions here](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/OrganizeYourCode.html).
 
@@ -28,6 +29,9 @@ Here is a list of existing external database satellite packages for Bob (**versi
 * [Replay Attack Database Access API for Bob](https://github.com/bioidiap/xbob.db.replay)
 * [SCface Database Access API for Bob](https://github.com/bioidiap/xbob.db.scface)
 * [XM2VTS Database Access API for Bob](https://github.com/bioidiap/xbob.db.xm2vts)
+* [Replay Attack Database Access API for Bob]
+(http://pypi.python.org/pypi/xbob.db.replay)
+* [CASIA Face Anti-Spoofing Database Access API for Bob](http://pypi.python.org/pypi/xbob.db.casia_fasd)
 
 ## Adding new database satellite packages
 
