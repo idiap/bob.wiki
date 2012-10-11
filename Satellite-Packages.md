@@ -18,7 +18,6 @@ Here is a list of existing external database satellite packages for Bob (**versi
 * [AT&T/ORL Face Database Access API for Bob](https://github.com/bioidiap/xbob.db.atnt)
 * [BANCA Database Access API for Bob](https://github.com/bioidiap/xbob.db.banca)
 * [Biosecure Database Access API for Bob](https://github.com/bioidiap/xbob.db.biosecure)
-* [CASIA Face Anti-Spoofing Database Access API for Bob](https://github.com/bioidiap/xbob.db.casia_fasd)
 * [The Face Recognition Grand Challenge ver2.0 Database Access API for Bob](https://github.com/bioidiap/xbob.db.frgc)
 * [Face Verification File Lists Database Access API for Bob](https://github.com/bioidiap/xbob.db.faceverif_fl)
 * [The Good, The Bad, and The Ugly Database Access API for Bob](https://github.com/bioidiap/xbob.db.gbu)
@@ -26,7 +25,6 @@ Here is a list of existing external database satellite packages for Bob (**versi
 * [MOBIO Database Access API for Bob](https://github.com/bioidiap/xbob.db.mobio)
 * [Multi-PIE Database Access API for Bob](https://github.com/bioidiap/xbob.db.multipie)
 * [NUAA Face Spoofing Attack Database Access API for Bob](https://github.com/bioidiap/xbob.db.nuaa)
-* [Replay Attack Database Access API for Bob](https://github.com/bioidiap/xbob.db.replay)
 * [SCface Database Access API for Bob](https://github.com/bioidiap/xbob.db.scface)
 * [XM2VTS Database Access API for Bob](https://github.com/bioidiap/xbob.db.xm2vts)
 * [Replay Attack Database Access API for Bob]
