@@ -8,7 +8,7 @@ A growing list of satellite packages built on Bob:
 * [Flandmark (facial keypoint localization framework) Bindings for Bob](http://pypi.python.org/pypi/xbob.flandmark): This is a good example of externally compiled C++/Python extensions that depend on Bob
 * [LBP-TOP based countermeasure against facial spoofing attacks](http://pypi.python.org/pypi/antispoofing.lbptop)
 
-To create your own, you should follow [the instructions here](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/OrganizeYourCode.html).
+To create your own, you should follow [the instructions here](http://www.idiap.ch/software/bob/docs/releases/last/sphinx/html/OrganizeYourCode.html).
 
 ## Database (satellite) packages
 
