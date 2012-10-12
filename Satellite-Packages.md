@@ -24,7 +24,7 @@ Here is a list of existing external database satellite packages for Bob (**versi
 * [Labeled Faces in the Wild Database Access API for Bob](https://github.com/bioidiap/xbob.db.lfw)
 * [MOBIO Database Access API for Bob](https://github.com/bioidiap/xbob.db.mobio)
 * [Multi-PIE Database Access API for Bob](https://github.com/bioidiap/xbob.db.multipie)
-* [NUAA Face Spoofing Attack Database Access API for Bob](https://github.com/bioidiap/xbob.db.nuaa)
+* [NUAA Face Spoofing Attack Database Access API for Bob](http://pypi.python.org/pypi/xbob.db.nuaa)
 * [SCface Database Access API for Bob](https://github.com/bioidiap/xbob.db.scface)
 * [XM2VTS Database Access API for Bob](https://github.com/bioidiap/xbob.db.xm2vts)
 * [Replay Attack Database Access API for Bob]
