@@ -28,7 +28,7 @@ $ sudo apt-get install bob-dev
 
 ## Upgrading Bob's Ubuntu installation
 
-To upgrade just do the following:
+Just do the following, once you know a new release is out:
 
 ```sh
 $ sudo apt-get update
