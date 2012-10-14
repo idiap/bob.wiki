@@ -31,7 +31,7 @@ $ sudo apt-get install bob-dev
 Bob is now an [official MacPorts port](http://www.macports.org/ports.php?by=name&substr=bob). After going through the [installation of MacPorts](), just do:
 
 ```sh
-$ sudo port install bob +opencv +qt4 +python27
+$ sudo port install bob +python27
 ```
 
 ## Caveats
