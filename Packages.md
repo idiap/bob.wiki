@@ -26,12 +26,30 @@ If you intend to develop your own extensions that are based on Bob, you should a
 $ sudo apt-get install bob-dev
 ```
 
+## Upgrading Bob's Ubuntu installation
+
+To upgrade just do the following:
+
+```sh
+$ sudo apt-get update
+$ sudo apt-get upgrade
+```
+
 # Mac OSX
 
 Bob is now an [official MacPorts port](http://www.macports.org/ports.php?by=name&substr=bob). After going through the [installation of MacPorts](), just do:
 
 ```sh
 $ sudo port install bob +python27
+```
+
+## Upgrading Bob's OSX installation
+
+Just do the following, once you know a new release is out:
+
+```sh
+$ sudo port selfupdate
+$ sudo port upgrade bob
 ```
 
 ## Caveats
