@@ -68,5 +68,5 @@ It means you have (unknowingly) installed Boost with the `+python26` variant. To
 ```sh
 $ port installed boost
 The following ports are currently installed:
-  boost @1.51.0_0+python27 (active)
+  boost @1.51.0_0+python26 (active)
 ```
