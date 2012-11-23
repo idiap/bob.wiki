@@ -1,6 +1,6 @@
 # Working with Bob in Idiap
 
-You don't need to do anything at Idiap to use Bob. The following should work:
+You don't need to do anything at Idiap to use the stable version of Bob, **not** even using `SETSHELL`. The following should work w/o further setup:
 
 ```sh
 $ python
@@ -8,11 +8,13 @@ $ python
 >>> print bob.version
 ```
 
+This means your scripts will also run w/o any special settings or environment variables.
+
 ## Using the nightly builds
 
 > Note: Consult the status of nightly builds visiting the [BuildBot status](https://www.idiap.ch/software/bob/buildbot/waterfall) page.
 
-If you are at Idiap as an user or as developer of Bob, you don't need to download packages and setup things locally to use our nightly builds. We conveniently organize things in the internal filesystems so it is easy to access from any intranet computer. To get started using Bob, first choose the release you want to work with by selecting available builds in `/idiap/group/torch5spro/nightlies/` or `/idiap/group/torch5spro/releases`.
+If you are at Idiap as an user or as developer of Bob, but like living on the bleeding edge, you don't need to download packages and setup things locally to use our nightly builds. We conveniently organize things in the internal filesystems so it is easy to access from any intranet computer. To get started, first choose the release you want to work with by selecting available builds in `/idiap/group/torch5spro/nightlies/` or `/idiap/group/torch5spro/releases` (stable builds).
 
 To always use the latest nightly release, use the symbolic link called `last` in the the above mentioned directories:
 
@@ -24,19 +26,19 @@ $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
 > This may impact grid jobs or external C/C++ modules compiled against Bob. Make sure you reconfigure often if you use the
 > nightly builds as the basis of your development.
 
-To run a `python` script using a certain release or nightly of Bob:
+To run a `python` script using a certain release or nigthly of Bob installed at our group directories, just do the following:
 
 ```sh
-$ /idiap/group/torch5spro/releases/bob-1.0.1/install/linux-x86_64-release/bin/python
+$ /idiap/group/torch5spro/releases/bob-1.1.1/install/linux-x86_64-release/bin/python
 Python 2.6.5 (r265:79063, Apr 16 2010, 13:57:41) 
 [GCC 4.4.3] on linux2
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import bob
->>> print bob.build.version
-1.0.1
+>>> print bob.version
+1.1.1
 ```
 
-Starting with builds on 22/July/2012, you can use `ipython` if you prefer. [IPython](http://ipython.org) offers automatic TAB completion and an interactive plotting environment (thanks to [Matplotlib](http://matplotlib.sourceforge.net/)): 
+You can also use `IPython` if you prefer (this is recommended for beginners). [IPython](http://ipython.org) offers automatic TAB completion and an interactive plotting environment (thanks to [Matplotlib](http://matplotlib.sourceforge.net/)): 
 
 ```sh
 $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/ipython
@@ -46,10 +48,10 @@ $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/ipytho
 You can create self configured python scripts with this simple framework:
 
 ```python
-#!/usr/bin/env /idiap/group/torch5spro/releases/bob-1.0.1/install/linux-x86_64-release/bin/python
+#!/usr/bin/env /idiap/group/torch5spro/releases/bob-1.1.1/install/linux-x86_64-release/bin/python
 
 import bob
-print bob.build.version
+print bob.version
 ```
 
 Don't forget to make your new script executable (`chmod a+x myscript.py`) and you should be set to go.
