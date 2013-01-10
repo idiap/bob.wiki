@@ -87,4 +87,8 @@ Make sure that our [Packages](Packages) wiki is still up-to-date with instructio
 
 ## Announce the new release
 
-That is it! You have made it! The time has come to announce the release. Just inform the appropriate channels (mailing lists, twitter, etc).
+That is it! You have made it! The time has come to announce the release. Just inform the appropriate channels (mailing lists, twitter, etc). Here are some tips:
+
+1. Send a mail to our [bob-devel](https://groups.google.com/forum/?fromgroups=#!forum/bob-devel) mailing list;
+2. Updated our [mloss.org record](http://mloss.org/software/search/?searchterm=bob&post=);
+3. File a ticket to the [Idiap help](http://help.idiap.ch) desk and point them out to the new version of Bob Ubuntu packages, to be installed whenever convenient.
