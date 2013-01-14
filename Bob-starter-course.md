@@ -2,7 +2,7 @@ This is an introductory course on Python, Bob and Scientific Software Management
 
 ### Bob 1.1.1 + Xubuntu 12.10, 64-bits
 
-1. Download **one** of the compressed images and uncompress it on your computer: [zip, 1.2Gb](http://www.idiap.ch/software/bob/images/xubuntu64-1210_bob-1d1d1_vdi.zip), [7z, 820Mb](http://www.idiap.ch/software/bob/images/xubuntu64-1210_bob-1d1d1_vdi.7z)
+1. Download **one** of the compressed images and uncompress it on your computer: [[zip, 1.2Gb]](http://www.idiap.ch/software/bob/images/xubuntu64-1210_bob-1d1d1_vdi.zip), [[7z, 820Mb]](http://www.idiap.ch/software/bob/images/xubuntu64-1210_bob-1d1d1_vdi.7z)
 2. [Download and install Virtualbox](https://www.virtualbox.org/)
 3. Double-click on the VDI to start the Bob-enabled virtual machine
 
