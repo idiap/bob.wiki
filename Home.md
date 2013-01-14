@@ -8,6 +8,7 @@ Bob is a free signal-processing and machine learning toolbox originally develope
 * [Using Bob at Idiap](wiki/Using-Bob-at-Idiap) contains special hints on using or developing Bob from within Idiap.
 * [Organize your code and publish a Satellite Package](http://www.idiap.ch/software/bob/docs/releases/last/sphinx/html/OrganizeYourCode.html) (now part of Bob's User Guide)
 * Look here for existing [Satellite Packages](wiki/Satellite-Packages)
+* [A short introduction to Python, Bob and Scientific Software Management](wiki/Bob-Starter-Course) for Reproducible Research
 
 ## Developer Resources
 
