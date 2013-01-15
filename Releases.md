@@ -7,11 +7,11 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.1.1 (a.k.a. "Magick Stalker"), 13.10.2012
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.1/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.1.1/sphinx/latex/bobman.pdf)
-  * **Sources**: [bob-1.1.1.zip](https://www.idiap.ch/software/bob/packages/bob-1.1.1.zip)
+* **Version**: 1.1.2 (a.k.a. "Post 2012 Apocalypse"), 15.01.2013
+  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.2/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.1.2/sphinx/latex/bobman.pdf)
+  * **Sources**: [bob-1.1.2.zip](https://www.idiap.ch/software/bob/packages/bob-1.1.2.zip)
   * **Installation**: Read our [installation instructions](https://github.com/idiap/bob/wiki/Packages)
-  * **Changelog**: [v1.1.0 &rarr; v1.1.1](https://github.com/idiap/bob/compare/v1.1.0...v1.1.1)
+  * **Changelog**: [v1.1.1 &rarr; v1.1.2](https://github.com/idiap/bob/compare/v1.1.1...v1.1.2)
 
 # Older Releases
 
@@ -23,6 +23,14 @@ This page contains links to current and past releases of Bob.
     <th>Sources</th>
     <th>Changelog</th>
     <th>Notes</th>
+  </tr>
+  <tr>
+    <td>1.1.1</td>
+    <td><i>Magick Stalker</i></td>
+    <td>13.10.2012</td>
+    <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.1.1.zip">zip</a></td>
+    <td><a href="https://github.com/idiap/bob/compare/v1.1.0...v1.1.1">v1.1.0 &rarr; v1.1.1</a></td>
+    <td></td>
   </tr>
   <tr>
     <td>1.1.0</td>
