@@ -8,8 +8,8 @@ This page contains links to current and past releases of Bob.
 # Latest
 
 * **Version**: 1.1.2 (a.k.a. "Post 2012 Apocalypse"), 15.01.2013
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.2/sphinx/html/) | [pdf](http://dstats.net/download/http://www.idiap.ch/software/bob/docs/releases/v1.1.2/sphinx/latex/bobman.pdf)
-  * **Sources**: [bob-1.1.2.zip](http://dstats.net/download/https://www.idiap.ch/software/bob/packages/bob-1.1.2.zip)
+  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.2/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.1.2/sphinx/latex/bobman.pdf)
+  * **Sources**: [bob-1.1.2.zip](https://www.idiap.ch/software/bob/packages/bob-1.1.2.zip)
   * **Installation**: Read our [installation instructions](https://github.com/idiap/bob/wiki/Packages)
   * **Changelog**: [v1.1.1 &rarr; v1.1.2](https://github.com/idiap/bob/compare/v1.1.1...v1.1.2)
 
