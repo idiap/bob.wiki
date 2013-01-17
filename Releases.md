@@ -93,7 +93,7 @@ This page contains links to current and past releases of Bob.
     <td>1.0.0</td>
     <td><i>It's finally here!</i></td>
     <td>04.04.2012</td>
-    <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.0.0.zip">zip</a></td>
+    <td><a href="http://goo.gl/dpSC1">zip</a></td>
     <td>First official release</td>
     <td></td>
   </tr>
