@@ -28,7 +28,7 @@ This page contains links to current and past releases of Bob.
     <td>1.1.1</td>
     <td><i>Magick Stalker</i></td>
     <td>13.10.2012</td>
-    <td><a href="http://goo.gl/msPdz">zip</a></td>
+    <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.1.1.zip">zip</a></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.1.0...v1.1.1">v1.1.0 &rarr; v1.1.1</a></td>
     <td></td>
   </tr>
@@ -93,7 +93,7 @@ This page contains links to current and past releases of Bob.
     <td>1.0.0</td>
     <td><i>It's finally here!</i></td>
     <td>04.04.2012</td>
-    <td><a href="http://goo.gl/dpSC1">zip</a></td>
+    <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.0.0.zip">zip</a></td>
     <td>First official release</td>
     <td></td>
   </tr>
