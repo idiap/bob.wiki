@@ -12,3 +12,7 @@ To be able to do the "Hands-On" portions of each part, you will need to setup a 
 2. Download our [custom Bob/Ubuntu virtual image](http://www.idiap.ch/software/bob/images/xubuntu64-12.10--with-bob.ova) and place it anywhere you may like on your local laptop disk
 3. Double-click on the OVA VirtualBox appliance and import it
 4. Start the corresponding virtual machine
+5. Make sure you can read the PDFs by the right of the desktop, double-clicking on them
+6. Make sure you can use the Internet by clicking on the Firefox web browser icon on the left of the desktop
+
+After all points, you should be set for the course.
