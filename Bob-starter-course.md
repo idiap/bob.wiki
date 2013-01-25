@@ -1,6 +1,6 @@
 This is an introductory course on Python, Bob and Scientific Software Management.
 
-The course is divided in 3 parts and all bring an interactive experience:
+The course is divided in 3 parts and all have some sort of interactive experience:
 
 * Part I - Introduction to Python
 * Part II - Introduction to Bob
