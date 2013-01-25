@@ -8,7 +8,7 @@ The course is divided in 3 parts and all bring an interactive experience:
 
 To be able to do the "Hands-On" portions of each part, you will need to setup a virtual machine on your laptop and bring it with you. We have prepared a virtual image of (X)Ubuntu 12.10 (64-bits) that contains Bob pre-installed and all the course material you will need packaged-in. Follow the instructions bellow to download and setup the image:
 
-1. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads). This is the virtualization platform in which Bob/Ubuntu is pre-installed;
+1. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads). This is the virtualization platform in which Bob/Ubuntu is pre-installed.
 2. Download our [custom Bob/Ubuntu virtual image](http://www.idiap.ch/software/bob/images/xubuntu64-12.10--with-bob.ova) and place it anywhere you may like on your local laptop disk (be aware that the size of the file is around 1.1 GB)
 3. Double-click on the OVA VirtualBox appliance and import it
 4. Start the corresponding virtual machine
@@ -16,3 +16,8 @@ To be able to do the "Hands-On" portions of each part, you will need to setup a 
 6. Make sure you can use the Internet by clicking on the Firefox web browser icon on the left of the desktop
 
 After all points, you should be set for the course.
+
+## Troubleshooting
+
+1. OVA file cannot be imported:  Some older versions of VirtualBox do not accept OVA input files like the one for our custom image. Please upgrade to the latest VirtualBox version available in this case;
+2. Mouse integration does not work: Please install the appropriate version of the "VirtualBox Guest Additions" on the Bob/Ubuntu guest. To do so, click on VirtualBox menu "Devices -> Install Guest Additions" and then proceed with the instructions.
