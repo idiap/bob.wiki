@@ -11,12 +11,4 @@ To be able to do the "Hands-On" portions of each part, you will need to setup a 
 1. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads). This is the virtualization platform in which Bob/Ubuntu is pre-installed;
 2. Download our [custom Bob/Ubuntu virtual image](http://www.idiap.ch/software/bob/images/xubuntu64-12.10--with-bob.ova) and place it anywhere you may like on your local laptop disk
 3. Double-click on the OVA VirtualBox appliance and import it
-4. Start the corresponding birtual machine
-
-### Course material
-
-_Place your slides here_
-
-### Examples
-
-These are links to the tutorial packages. You don't need to download them since they should be pre-installed on the image.
+4. Start the corresponding virtual machine
