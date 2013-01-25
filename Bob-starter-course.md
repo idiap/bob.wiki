@@ -9,7 +9,7 @@ The course is divided in 3 parts and all bring an interactive experience:
 To be able to do the "Hands-On" portions of each part, you will need to setup a virtual machine on your laptop and bring it with you. We have prepared a virtual image of (X)Ubuntu 12.10 (64-bits) that contains Bob pre-installed and all the course material you will need packaged-in. Follow the instructions bellow to download and setup the image:
 
 1. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads). This is the virtualization platform in which Bob/Ubuntu is pre-installed;
-2. Download our [custom Bob/Ubuntu virtual image](http://www.idiap.ch/software/bob/images/xubuntu64-12.10--with-bob.ova) and place it anywhere you may like on your local laptop disk
+2. Download our [custom Bob/Ubuntu virtual image](http://www.idiap.ch/software/bob/images/xubuntu64-12.10--with-bob.ova) and place it anywhere you may like on your local laptop disk (be aware that the size of the file is around 1.1 GB)
 3. Double-click on the OVA VirtualBox appliance and import it
 4. Start the corresponding virtual machine
 5. Make sure you can read the PDFs by the right of the desktop, double-clicking on them
