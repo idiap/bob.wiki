@@ -15,7 +15,7 @@ To be able to do the "hands-on" portions of each part, you will need to setup a 
 
 **Test**: Once at the Bob/Ubuntu desktop, make sure you can read the PDFs by the right of the desktop, double-clicking on them. Make sure you can use the Internet by clicking on the Firefox web browser icon on the left of the desktop.
 
-**Test2**: Make sure you can do the same test as above (the Firefox one only), with your laptop on the wireless network. You will need this for when you are in Room-106 as we won't have cables over there.
+**Test2**: Make sure you can do the same test as above (the Firefox one only), with your laptop on the wireless network.
 
 If everything worked, you should be set for the course.
 
