@@ -19,5 +19,5 @@ After all points, you should be set for the course.
 
 ## Troubleshooting
 
-1. OVA file cannot be imported:  Some older versions of VirtualBox do not accept OVA input files like the one for our custom image. Please upgrade to the latest VirtualBox version available in this case;
-2. Mouse integration does not work: Please install the appropriate version of the "VirtualBox Guest Additions" on the Bob/Ubuntu guest. To do so, click on VirtualBox menu "Devices -> Install Guest Additions" and then proceed with the instructions.
+1. _OVA file cannot be imported_:  Some older versions of VirtualBox do not accept OVA input files like the one for our custom image. Please upgrade to the latest VirtualBox version available in this case;
+2. _Mouse integration does not work_: Please install the appropriate version of the "VirtualBox Guest Additions" on the Bob/Ubuntu guest. To do so, click on VirtualBox menu "Devices -> Install Guest Additions" and then proceed with the instructions.
