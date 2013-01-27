@@ -18,8 +18,8 @@ To be able to do the "hands-on" portions of each part, you will need to setup a 
 Please test that the virtual machine is working as expected for you. Here are somethings you should look for:
 
 1. Once at the Bob/Ubuntu desktop, make sure you can read the PDFs by the right of the desktop, double-clicking on them. Make sure you can use the Internet by clicking on the Firefox web browser icon on the left of the desktop;
-2. Make sure you can do the same test as above (the Firefox one only), with your laptop on the wireless network;
-3. Make sure you can use your keyboard. The virtual machine comes pre-configured with a US QWERTY keyboard. If your computer has a different one, you will need to configure it to get it right. Symbols like [ (open square brackets), ] (close square brackets), ' (single quotes), " (double quotes) and : (colon) maybe used through the course. Verify you can type them.
+2. Verify you can do the same test as above (the Firefox one only), with your laptop on the wireless network;
+3. Verify you can use your keyboard. The virtual machine comes pre-configured with a US QWERTY keyboard. If your computer has a different one, you will need to configure it to get it right. Symbols like [ (open square brackets), ] (close square brackets), ' (single quotes), " (double quotes) and : (colon) maybe used through the course. Verify you can type them.
 
 If everything worked, you should be set for the course.
 
