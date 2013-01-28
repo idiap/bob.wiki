@@ -34,4 +34,4 @@ If that does not seem to work, you will need to right-click on that icon and mak
 ## Troubleshooting
 
 1. _OVA file cannot be imported_:  Some older versions of VirtualBox do not accept OVA input files like the one for our custom image. Please upgrade to the latest VirtualBox version available in this case;
-2. _Mouse integration does not work_: Please install the appropriate version of the "VirtualBox Guest Additions" on the Bob/Ubuntu guest. To do so, click on VirtualBox menu "Devices -> Install Guest Additions" and then proceed with the instructions.
+2. _Mouse integration (e.g. scroll wheel) does not work_: Please install the appropriate version of the "VirtualBox Guest Additions" on the Bob/Ubuntu guest. To do so, click on VirtualBox menu "Devices -> Install Guest Additions". After some time, you will find a CD called "VBOXADDITIONS[...]" mounted on your desktop. Please open this by double-clicking and run the "autorun.sh" command. You might need to type the password (see above) to continue.
