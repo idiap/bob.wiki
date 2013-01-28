@@ -13,15 +13,23 @@ To be able to do the "hands-on" portions of each part, you will need to setup a 
 3. Double-click on the OVA VirtualBox appliance and import it
 4. Start the corresponding virtual machine
 
+P.S.: The system is configured for a auto-login on the default user (`bob`). If you need administrative rights at any time, the password for `bob` is also `bob`.
+
 ## Test before!
 
 Please test that the virtual machine is working as expected for you. Here are somethings you should look for:
 
 1. Once at the Bob/Ubuntu desktop, make sure you can read the PDFs by the right of the desktop, double-clicking on them. Make sure you can use the Internet by clicking on the Firefox web browser icon on the left of the desktop;
 2. Verify you can do the same test as above (the Firefox one only), with your laptop on the wireless network;
-3. Verify you can use your keyboard. The virtual machine comes pre-configured with a US QWERTY keyboard. If your computer has a different one, you will need to configure it to get it right. Symbols like ``[`` (open square brackets), ``]`` (close square brackets), ``'`` (single quotes), ``"`` (double quotes) and ``:`` (colon) maybe used through the course. Verify you can type them.
+3. Verify you can use your keyboard. The virtual machine comes pre-configured with a US QWERTY keyboard. If your computer has a different one, you will need to configure it to get it right. Symbols like ``[`` (open square brackets), ``]`` (close square brackets), ``'`` (single quotes), ``"`` (double quotes) and ``:`` (colon) maybe used through the course. If you cannot type those. See below for "Keyboard Configuration".
 
 If everything worked, you should be set for the course.
+
+## Keyboard Configuration
+
+Locate the "US flag" icon on the panel. This icon is a keyboard switching applet. Left-click the mouse button until the layout you require is displayed. We have pre-installed 3 layouts: US, Swiss French and Swiss German. If everything is working now, you should be done.
+
+If that does not seem to work, you will need to right-click on that icon and make sure you choose both the keyboard layout and the language correctly, so they match the model/language of your keyboard.
 
 ## Troubleshooting
 
