@@ -29,7 +29,7 @@ If everything worked, you should be set for the course.
 
 Locate the "US flag" icon on the panel. This icon is a keyboard switching applet. Left-click the mouse button until the layout you require is displayed. We have pre-installed 3 layouts: US, Swiss French and Swiss German. If everything is working now, you should be done.
 
-If that does not seem to work, you will need to right-click on that icon and make sure you choose both the keyboard layout and the language correctly, so they match the model/language of your keyboard.
+If that does not seem to work, you will need to right-click on that icon and make sure you choose both the keyboard layout and the language correctly, so they match the model/language of your keyboard. If you are still not able to configure the keyboard properly, please get in touch with us.
 
 ## Troubleshooting
 
