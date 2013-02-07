@@ -20,7 +20,7 @@ If you need to add a new client to the build infrastructure, here are the steps 
 
 1. Ask for an administrator to add your new slave (with a meaningful name like "macosx-x86_64" for example) at the list of slaves in the `master.cfg` file and assign you a password. At this point, the adminstrator should also make sure to update the build schedule for your machine and the list of builders.
 
-2. Create a directory where the buildbot files and the builds will live. This directory should have a mininum free space of 20 Gb, but preferably more.
+2. Create a directory where the buildbot files and the builds will live. This directory should have a mininum free space of 5 Gb.
 
 3. Create a file like the one bellow, with your buildbot slave configuration. Name it `buildbot.tac` after replacing the necessary elements (indicated by `<...>` markings):
 
