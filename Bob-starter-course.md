@@ -6,6 +6,9 @@ The course is divided in 3 parts and all have some sort of interactive, "hands-o
 * Part II - Introduction to Bob
 * Part III - Advanced Topics
 
+> New: You can find the video lectures for the whole course 
+> [at this YouTube URL](http://www.youtube.com/watch?v=9r3PRmo7tvw&list=PLnVVneF9m0ogxI-I54Xzul7NnL6us7hNy)
+
 To be able to do the "hands-on" portions of each part, <u>you will need to setup a virtual machine on your laptop and bring it with you</u>. We have prepared a virtual image of (X)Ubuntu 12.10 (32-bits) that contains Bob pre-installed and all the course material you will need packaged-in. Follow the instructions bellow to download and setup the image:
 
 1. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads). This is the virtualization platform in which Bob/Ubuntu is pre-installed.
