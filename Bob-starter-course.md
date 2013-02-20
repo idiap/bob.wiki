@@ -2,13 +2,13 @@ This is an introductory course on Python, Bob and Scientific Software Management
 
 The course is divided in 4 parts and all have some sort of interactive, "hands-on" experience:
 
-* Motivation - [Introduction to the Course](http://www.youtube.com/watch?v=9r3PRmo7tvw)
-* Part I - [Introduction to Python](http://www.youtube.com/watch?v=F0nhkQ3GnjQ)
-* Part II - [Introduction to Bob](http://www.youtube.com/watch?v=Ky7bqeVMT3s)
-* Part III - [Advanced Topics](http://www.youtube.com/watch?v=ztyOg9qNUVs)
+* Motivation - [Introduction to the Course](http://www.youtube.com/watch?v=XjuXOrrWAcA)
+* Part I - [Introduction to Python](http://www.youtube.com/watch?v=HpdhwfD9gTw)
+* Part II - [Introduction to Bob](http://www.youtube.com/watch?v=yErzyxOY4nY)
+* Part III - [Advanced Topics](http://www.youtube.com/watch?v=AH9AQTMSI_w)
 
 > Note: You can also reach the video lectures for the whole course 
-> [at this YouTube Playlist](http://www.youtube.com/watch?v=9r3PRmo7tvw&list=PLnVVneF9m0ogxI-I54Xzul7NnL6us7hNy).
+> [at this YouTube Playlist](http://www.youtube.com/watch?v=XjuXOrrWAcA&list=PLHj9SZlZIhXlvAFRP92Ac7Cmq-1SOVeci).
 
 To be able to do the "hands-on" portions of each part, <u>you will need to setup a virtual machine on your laptop and bring it with you</u>. We have prepared a virtual image of (X)Ubuntu 12.10 (32-bits) that contains Bob pre-installed and all the course material you will need packaged-in. Follow the instructions bellow to download and setup the image:
 
