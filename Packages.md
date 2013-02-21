@@ -70,3 +70,19 @@ $ port installed boost
 The following ports are currently installed:
   boost @1.51.0_0+python27 (active)
 ```
+
+# Arch Linux
+
+The easiest way to build for Arch Linux is to use the PKGBUILD files in the bob.arch satellite package.  Calling
+```sh
+makepkg
+```
+in the bob-git directory will tell you which packages are missing.  They can be installed using
+```sh
+yaourt -S <package names>
+```
+then repeat until it builds.  When built, install the package using
+```sh
+pacman -U bob-git-*.pkg.tar.xz
+```
+The same caveat as the other distributions regarding root permissions applies.
