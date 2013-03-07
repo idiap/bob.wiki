@@ -7,7 +7,7 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.1.3 (a.k.a. "H.264 Fixes"), 07.03.2013
+* **Version**: 1.1.3 (a.k.a. "H.264 Fixer"), 07.03.2013
   * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.3/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.1.3/sphinx/latex/bobman.pdf)
   * **Sources**: [bob-1.1.3.zip](http://goo.gl/ngu2e)
   * **Installation**: Read our [installation instructions](https://github.com/idiap/bob/wiki/Packages)
