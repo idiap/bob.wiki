@@ -64,7 +64,7 @@ The following ports are currently installed:
 
 # Arch Linux
 
-The easiest way to build for Arch Linux is to use the PKGBUILD files in the [bob.arch](https://github.com/pgarner/bob.arch) satellite package, by Phil Garner. Once that package has
+The easiest way to build for Arch Linux is to use the PKGBUILD files in the [bob.arch](https://github.com/pgarner/bob.arch) package, by Phil Garner. Once that package has
 been downloaded to a local directory, just do:
 
 ```sh
