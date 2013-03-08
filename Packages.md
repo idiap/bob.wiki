@@ -54,16 +54,7 @@ $ sudo port upgrade bob
 
 ## Caveats
 
-Bob is dependent on `Boost.Python` and it needs to be compiled with the same Python variant as the one for the `Boost` port. If you find an error message saying something like:
-
-```
-Error: bob requires boost installed with variant +python26.
-Error: Please install boost as follows and try installing bob again:
-Error: sudo port install boost +python26
-...
-```
-
-It means you have (unknowingly) installed Boost with the `+python26` variant. To solve this issue, either change Bob's python variant to be same as Boost's or recompile Boost as indicated on the error instruction. You can check the explicit version of Boost and variants built-in with the following `port` command:
+Bob is dependent on `Boost.Python` and it needs to be compiled with the same Python variant as the one for the `Boost` port. If you find incompatibilities between your selected python variant and Boost's, try finding out which variant Boost was installed with and match Bob's to that one or vice-versa. You can find which variant of Boost is installed like this:
 
 ```sh
 $ port installed boost
@@ -73,16 +64,23 @@ The following ports are currently installed:
 
 # Arch Linux
 
-The easiest way to build for Arch Linux is to use the PKGBUILD files in the bob.arch satellite package.  Calling
+The easiest way to build for Arch Linux is to use the PKGBUILD files in the [bob.arch](https://github.com/pgarner/bob.arch) satellite package, by Phil Garner. Once that package has
+been downloaded to a local directory, just do:
+
 ```sh
 makepkg
 ```
-in the bob-git directory will tell you which packages are missing.  They can be installed using
+
+inside the `bob-git` directory. That will tell you which packages are missing. Any missing packages can be installed using:
+
 ```sh
 yaourt -S <package names>
 ```
-then repeat until it builds.  When built, install the package using
+
+Repeat this procedure until Bob builds correctly.  When built, install the package using
+
 ```sh
 pacman -U bob-git-*.pkg.tar.xz
 ```
+
 The same caveat as the other distributions regarding root permissions applies.
