@@ -31,6 +31,7 @@ Here is a list of existing external database satellite packages for Bob (**versi
 * [Replay Attack Database Access API for Bob]
 (http://pypi.python.org/pypi/xbob.db.replay)
 * [CASIA Face Anti-Spoofing Database Access API for Bob](http://pypi.python.org/pypi/xbob.db.casia_fasd)
+* [MNIST Database Access API for Bob](https://github.com/bioidiap/xbob.db.mnist)
 
 ## Adding new database satellite packages
 
