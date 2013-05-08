@@ -18,6 +18,7 @@ Here is a list of existing external database satellite packages for Bob (**versi
 * [AT&T/ORL Face Database Access API for Bob](https://github.com/bioidiap/xbob.db.atnt)
 * [BANCA Database Access API for Bob](https://github.com/bioidiap/xbob.db.banca)
 * [Biosecure Database Access API for Bob](https://github.com/bioidiap/xbob.db.biosecure)
+* [CAS-PEAL Database Access API for BOB](https://github.com/bioidiap/xbob.db.caspeal)
 * [The Face Recognition Grand Challenge ver2.0 Database Access API for Bob](https://github.com/bioidiap/xbob.db.frgc)
 * [Face Verification File Lists Database Access API for Bob](https://github.com/bioidiap/xbob.db.faceverif_fl)
 * [The Good, The Bad, and The Ugly Database Access API for Bob](https://github.com/bioidiap/xbob.db.gbu)
