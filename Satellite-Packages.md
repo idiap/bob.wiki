@@ -7,6 +7,8 @@ A growing list of satellite packages built on Bob:
 * [Parts-Based Gaussian-Mixture Model Face Verification applied to the Replay-Attack Anti-Spoofing Database](http://pypi.python.org/pypi/antispoofing.verification.gmm)
 * [Flandmark (facial keypoint localization framework) Bindings for Bob](http://pypi.python.org/pypi/xbob.flandmark): This is a good example of externally compiled C++/Python extensions that depend on Bob
 * [LBP-TOP based countermeasure against facial spoofing attacks](http://pypi.python.org/pypi/antispoofing.lbptop)
+* [Fusion of spoofing counter measures for the Replay-Attack database (competition entry for 2nd competition on counter measures to 2D facial spoofing attacks, ICB 2013)](https://pypi.python.org/pypi/antispoofing.competition_icb2013/1.0.0)
+* [Decision and score-level fusion tools for joint operation of face verification and anti-spoofing system](https://pypi.python.org/pypi/antispoofing.fusion_faceverif/1.0)
 
 To create your own, you should follow [the instructions here](http://www.idiap.ch/software/bob/docs/releases/last/sphinx/html/OrganizeYourCode.html).
 
