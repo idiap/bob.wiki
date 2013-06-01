@@ -7,11 +7,11 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.1.3 (a.k.a. "H.264 Fixer"), 07.03.2013
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.3/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.1.3/sphinx/latex/bobman.pdf)
-  * **Sources**: [bob-1.1.3.zip](http://goo.gl/ngu2e)
+* **Version**: 1.1.4 (a.k.a. "Consolidator"), 01.06.2013
+  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.1.4/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.1.4/sphinx/latex/bobman.pdf)
+  * **Sources**: [bob-1.1.4.zip](http://goo.gl/y8F5m)
   * **Installation**: Read our [installation instructions](https://github.com/idiap/bob/wiki/Packages)
-  * **Changelog**: [v1.1.2 &rarr; v1.1.3](https://github.com/idiap/bob/compare/v1.1.2...v1.1.3)
+  * **Changelog**: [v1.1.3 &rarr; v1.1.4](https://github.com/idiap/bob/compare/v1.1.3...v1.1.4)
 
 # Older Releases
 
@@ -24,6 +24,14 @@ This page contains links to current and past releases of Bob.
     <th>Changelog</th>
     <th>Notes</th>
   </tr>
+  <tr>
+    <td>1.1.3</td>
+    <td><i>H.264 Fixer</i></td>
+    <td>7.03.2013</td>
+    <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.1.3.zip">zip</a></td>
+    <td><a href="https://github.com/idiap/bob/compare/v1.1.2...v1.1.3">v1.1.2 &rarr; v1.1.3</a></td>
+    <td></td>
+  </tr>  
   <tr>
     <td>1.1.2</td>
     <td><i>Post 2012 Apocalypse</i></td>
