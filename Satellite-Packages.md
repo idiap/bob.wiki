@@ -7,6 +7,12 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
 
 <table>
   <tr>
+    <th>Package</td>
+    <th>Version</th>
+    <th>Description</th>
+    <th>Author</th>
+  </tr>
+  <tr>
     <td><a href="http://pypi.python.org/pypi/bob.example.faceverify">bob.example.faceverify</a></td>
     <td>0.3.2</td>
     <td>Example for using Bob to create face verification systems</td>
