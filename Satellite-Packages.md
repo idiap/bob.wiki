@@ -1,44 +1,253 @@
-A growing list of satellite packages built on Bob:
-
-* [Basic satellite project **example**](https://github.com/idiap/bob.project.example)
-* [Face Verification examples using the AT&T database of faces](http://pypi.python.org/pypi/bob.example.faceverify)
-* [Motion-Based Anti-Spoofing for Face Recognition](http://pypi.python.org/pypi/antispoofing.motion)
-* [LBP-Based Anti-Spoofing for Face Recognition](http://pypi.python.org/pypi/antispoofing.lbp)
-* [Parts-Based Gaussian-Mixture Model Face Verification applied to the Replay-Attack Anti-Spoofing Database](http://pypi.python.org/pypi/antispoofing.verification.gmm)
-* [Flandmark (facial keypoint localization framework) Bindings for Bob](http://pypi.python.org/pypi/xbob.flandmark): This is a good example of externally compiled C++/Python extensions that depend on Bob
-* [LBP-TOP based countermeasure against facial spoofing attacks](http://pypi.python.org/pypi/antispoofing.lbptop)
-* [Fusion of spoofing counter measures for the Replay-Attack database (competition entry for 2nd competition on counter measures to 2D facial spoofing attacks, ICB 2013)](https://pypi.python.org/pypi/antispoofing.competition_icb2013)
-* [Decision and score-level fusion tools for joint operation of face verification and anti-spoofing system](https://pypi.python.org/pypi/antispoofing.fusion_faceverif)
-
 To create your own, you should follow [the instructions here](http://www.idiap.ch/software/bob/docs/releases/last/sphinx/html/OrganizeYourCode.html).
 
-## Database (satellite) packages
+### Available Satellite Packages on PyPI
 
-Here is a list of existing external database satellite packages for Bob (**version 1.1.0 or superior**). You normally don't need to directly use any of the satellite packages below, unless you are creating a new satellite package or modifying an existing one. 
+> To get an up-to-date version of this index, use [xbob.pypi](http://github.com/idiap/xbob.pypi)'s 
+> `list.py` application.
 
-* [AR Face Database Access API for Bob](https://github.com/bioidiap/xbob.db.arface)
-* [AT&T/ORL Face Database Access API for Bob](https://github.com/bioidiap/xbob.db.atnt)
-* [BANCA Database Access API for Bob](https://github.com/bioidiap/xbob.db.banca)
-* [Biosecure Database Access API for Bob](https://github.com/bioidiap/xbob.db.biosecure)
-* [CAS-PEAL Database Access API for BOB](https://github.com/bioidiap/xbob.db.caspeal)
-* [The Face Recognition Grand Challenge ver2.0 Database Access API for Bob](https://github.com/bioidiap/xbob.db.frgc)
-* [Face Verification File Lists Database Access API for Bob](https://github.com/bioidiap/xbob.db.faceverif_fl)
-* [The Good, The Bad, and The Ugly Database Access API for Bob](https://github.com/bioidiap/xbob.db.gbu)
-* [Labeled Faces in the Wild Database Access API for Bob](https://github.com/bioidiap/xbob.db.lfw)
-* [MOBIO Database Access API for Bob](https://github.com/bioidiap/xbob.db.mobio)
-* [Multi-PIE Database Access API for Bob](https://github.com/bioidiap/xbob.db.multipie)
-* [NUAA Face Spoofing Attack Database Access API for Bob](http://pypi.python.org/pypi/xbob.db.nuaa)
-* [SCface Database Access API for Bob](https://github.com/bioidiap/xbob.db.scface)
-* [XM2VTS Database Access API for Bob](https://github.com/bioidiap/xbob.db.xm2vts)
-* [Replay Attack Database Access API for Bob]
-(http://pypi.python.org/pypi/xbob.db.replay)
-* [CASIA Face Anti-Spoofing Database Access API for Bob](http://pypi.python.org/pypi/xbob.db.casia_fasd)
-* [MNIST Database Access API for Bob](https://github.com/bioidiap/xbob.db.mnist)
-
-## Adding new database satellite packages
-
-The database satellite packages maintained directly by Idiap are tested nightly and may be optionally installed alongside pre-compiled versions of Bob. If you have written a new database interface and want to share it, you can add it into the nightly build system of Bob. To do this, please follow the instructions of:
-
-* [Aggregation of Database Access APIs for Bob](https://github.com/bioidiap/xbob.db.aggregator)
-
-We currently lack specific instructions on how to build database packages. We recommend you take one of the examples above as a starting point. The [Replay Attack Database](https://github.com/bioidiap/xbob.db.replay) has an SQLite backend. The [NUAA Database](https://github.com/bioidiap/xbob.db.nuaa) has a Text backend.
+<table>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/bob.example.faceverify">bob.example.faceverify</a></td>
+    <td>0.3.2</td>
+    <td>Example for using Bob to create face verification systems</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/gridtk">gridtk</a></td>
+    <td>0.3.7</td>
+    <td>SGE Grid Submission and Monitoring Tools for Idiap</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.buildout">xbob.buildout</a></td>
+    <td>0.2.13</td>
+    <td>zc.buildout recipes to perform a variety of tasks required by Bob satellite packages</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.daq">xbob.daq</a></td>
+    <td>1.0.4</td>
+    <td>Data-Acquisition Extension for Bob-based Applications</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.arface">xbob.db.arface</a></td>
+    <td>1.0.2</td>
+    <td>AR Face  Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.atnt">xbob.db.atnt</a></td>
+    <td>1.0.2</td>
+    <td>ATNT/ORL Database Access API for Bob</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.banca">xbob.db.banca</a></td>
+    <td>1.0.3</td>
+    <td>BANCA Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.biosecure">xbob.db.biosecure</a></td>
+    <td>1.0.2</td>
+    <td>Biosecure Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.casia_fasd">xbob.db.casia_fasd</a></td>
+    <td>1.0.3</td>
+    <td>CASIA Face Anti-Spoofing Database Access API for Bob</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.caspeal">xbob.db.caspeal</a></td>
+    <td>1.0.2</td>
+    <td>CAS-PEAL Database Access API for Bob</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.faceverif_fl">xbob.db.faceverif_fl</a></td>
+    <td>1.0.1</td>
+    <td>Face Verification File List Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td>xbob.db.fir</td>
+    <td colspan="3">Preliminary announcement</td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.frgc">xbob.db.frgc</a></td>
+    <td>1.0.4</td>
+    <td>Database Access API of the Face Recognition Grand Challenge (FRGC) ver2.0 image database for Bob</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.gbu">xbob.db.gbu</a></td>
+    <td>1.0.2</td>
+    <td>Database Access API of the Good, the Bad and the Ugly (GBU) image database for Bob</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.lfw">xbob.db.lfw</a></td>
+    <td>1.0.3</td>
+    <td>Labeled Faces in the Wild Database Access API for Bob</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.mnist">xbob.db.mnist</a></td>
+    <td>1.0.0h</td>
+    <td>MNIST Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.mobio">xbob.db.mobio</a></td>
+    <td>1.0.3</td>
+    <td>MOBIO Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.multipie">xbob.db.multipie</a></td>
+    <td>1.0.5</td>
+    <td>Multi-PIE Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.nuaa">xbob.db.nuaa</a></td>
+    <td>1.0.2</td>
+    <td>NUAA Face Spoofing Attack Database Access API for Bob</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.replay">xbob.db.replay</a></td>
+    <td>1.0.2</td>
+    <td>Replay Attack Database Access API for Bob</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.scface">xbob.db.scface</a></td>
+    <td>1.0.2</td>
+    <td>SCface Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.verification.utils">xbob.db.verification.utils</a></td>
+    <td>0.1.7</td>
+    <td>Utilities for xbob.db verification databases</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.wine">xbob.db.wine</a></td>
+    <td>1.0.2</td>
+    <td>Wine Database for bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.xm2vts">xbob.db.xm2vts</a></td>
+    <td>1.0.2</td>
+    <td>XM2VTS Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.example.lda">xbob.example.lda</a></td>
+    <td>1.0.2</td>
+    <td>(Fisher) Iris Flower LDA example</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.extension">xbob.extension</a></td>
+    <td>0.1.6</td>
+    <td>Helps projects building Python/C++ extensions for Bob</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.flandmark">xbob.flandmark</a></td>
+    <td>1.0.9</td>
+    <td>Python bindings to the flandmark keypoint localization library</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.mlp.lbfgs">xbob.mlp.lbfgs</a></td>
+    <td>0.1h</td>
+    <td>L-BFGS-based trainer for the MLP machine of Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.optflow.liu">xbob.optflow.liu</a></td>
+    <td>1.1.1</td>
+    <td>Python bindings to the optical flow framework by C. Liu</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.competition_icb2013">antispoofing.competition_icb2013</a></td>
+    <td>1.0.0</td>
+    <td>Fusion of spoofing counter measures for the REPLAY-ATTACK database (competition entry for 2nd competition on counter measures to 2D facial spoofing attacks, ICB 2013)</td>
+    <td><a href="mailto:ivana.chingovska@idiap.ch">Ivana Chingovska</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.crossdatabase">antispoofing.crossdatabase</a></td>
+    <td>1.0.0</td>
+    <td>Antispoofing cross database testing</td>
+    <td><a href="mailto:tiagofrepereira@gmail.com">Tiago de Freitas Pereira</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.DoG">antispoofing.DoG</a></td>
+    <td>1.0.0</td>
+    <td>Idiap's implementation for the paper: A face Antispoofing Database with Diverse Attacks</td>
+    <td><a href="mailto:tiagofrepereira@gmail.com">Tiago de Freitas Pereira</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.eyeblink">antispoofing.eyeblink</a></td>
+    <td>1.0.3</td>
+    <td>Eye-blinking counter-measures for the REPLAY-ATTACK database</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.fusion">antispoofing.fusion</a></td>
+    <td>1.0.0</td>
+    <td>Complementary countermeasures for detecting scenic face spoofing attacks</td>
+    <td><a href="mailto:jukmaatt@ee.oulu.fi">Jukka Komulainen</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.fusion_faceverif">antispoofing.fusion_faceverif</a></td>
+    <td>1.0</td>
+    <td>Decision and score-level fusion tools for joint operation of face verification and anti-spoofing system</td>
+    <td><a href="mailto:Ivana Chingovska <ivana.chingovska@idiap.ch>">Ivana Chingovska</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.lbp">antispoofing.lbp</a></td>
+    <td>1.1.1</td>
+    <td>Texture (LBP) based counter-measures for the REPLAY-ATTACK database</td>
+    <td><a href="mailto:ivana.chingovska@idiap.ch">Ivana Chingovska</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.lbptop">antispoofing.lbptop</a></td>
+    <td>1.0.1</td>
+    <td>LBP-TOP based countermeasure against facial spoofing attacks</td>
+    <td><a href="mailto:tiagofrepereira@gmail.com">Tiago de Freitas Pereira</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.motion">antispoofing.motion</a></td>
+    <td>1.1.0</td>
+    <td>Motion counter-measures for the REPLAY-ATTACK database</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.optflow">antispoofing.optflow</a></td>
+    <td>1.0.0</td>
+    <td>Optical Flow counter-measures for the REPLAY-ATTACK database</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.utils">antispoofing.utils</a></td>
+    <td>1.0.2</td>
+    <td>Utilitary package for antispoofing countermeasures</td>
+    <td><a href="mailto:tiagofrepereira@gmail.com">Tiago de Freitas Pereira</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.verification.gmm">antispoofing.verification.gmm</a></td>
+    <td>1.0.1</td>
+    <td>Replay-Attack Face Verification Package Based on a Parts-Based Gaussian Mixture Models</td>
+    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+</table>
