@@ -3,7 +3,7 @@ Here is a quick list of things you should pay attention for while integrating yo
 * The LBP module had its API changed look at the online docs for more details
 * LLRTrainer has been renamed to `CGLogRegTrainer`
 * The order in which you pass data to `CGLogRegTrainer` has been inverted (negatives now go first)
-* For C++ bindings, includes are in `bob/python` intead of `bob/core/python`
+* For C++ bindings, includes are in `bob/python` instead of `bob/core/python`
 * All specialized Bob exceptions are gone, if you were catching them, most have been cast into std::runtime_error's
 
 ## Details
