@@ -6,6 +6,8 @@ Here is a quick list of things you should pay attention for while integrating yo
 * For C++ bindings, includes are in `bob/python` intead of `bob/core/python`
 * All specialized Bob exceptions are gone, if you were catching them, most have been cast into std::runtime_error's
 
+## Details
+
 Detailed Changelog for Bob 1.2 (a.k.a. "Revamp"):
 
 Some statistics:
