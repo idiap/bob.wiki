@@ -82,6 +82,7 @@ Some statistics:
   * Most of doxygen warnings were removed
   * Documentation improvements for many Machine and Trainer classes:
 
+    * GMMStats
     * JFA
     * ISV
     * I-Vector
