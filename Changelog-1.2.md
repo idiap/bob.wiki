@@ -17,7 +17,7 @@ Some statistics:
 * Files changed: 954
 * Contributors: 7
 
-* More features for the math module:
+* More features for the math module (`bob.math`):
 
   * (C++ only) LAPACK bindings for pseudo-inverse calculation
   * (C++ only) LAPACK bindings for generalized eigen-decomposition
@@ -36,7 +36,7 @@ Some statistics:
   * LBP code re-designed, consolidating and integrating all variants (bug #124)
   * Color conversion was re-factored and simplified
 
-* New features for machines:
+* New features for machines (`bob.machine`):
 
   * Most machines now have a `is_similar_to` operator that allows you to compare machines for closeness
   * I-Vector machines (`bob.machine.IVectorMachine`)
