@@ -7,7 +7,7 @@ These contain hints on how to manage the installed buildbot infrastructure would
 An adminstrator is the person capable of interrupting or forcing builds through the web interface.
 
 ```sh
-ssh torch5spro@torch5spro.idiap.ch
+ssh root@bobbot.lab.idiap.ch
 cd /idiap/group/torch5spro/buildbot/master/
 htpasswd htpasswd <username>
 # type password twice
