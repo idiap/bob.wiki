@@ -32,7 +32,7 @@ If you need to add a new client to the build infrastructure, here are the steps 
     from buildslave.bot import BuildSlave
     
     basedir = r'<local build directory root>'
-    buildmaster_host = 'torch5spro.idiap.ch'
+    buildmaster_host = 'bobbot.lab.idiap.ch'
     port = 9989
     slavename = '<your slave name>'
     passwd = '<your slave password>'
