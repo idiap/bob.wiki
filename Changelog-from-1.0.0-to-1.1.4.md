@@ -14,17 +14,26 @@ Changes for each module:
 * `bob.db`:
   * TBD
 * `bob.ip`:
+  * TBD
 * `bob.sp`:
+  * TBD
 * `bob.visioner`:
+  * TBD
 * `bob.core`:
-* `bob.has_daq`:
+  * TBD
 * `bob.machine`:
+  * TBD
 * `bob.sys`:
+  * TBD
 * `bob.ctypes`:
-* `bob.has_visioner`:
+  * TBD
 * `bob.math`:
+  * TBD
 * `bob.trainer`:
+  * TBD
 * `bob.daq`:
+  * TBD
 * `bob.io`:
+  * TBD
 * `bob.measure`:
-* `bob.version`:
+  * TBD
