@@ -36,7 +36,8 @@ Major changes:
   * HDF5 support for attributes, booleans and strings
   * bob.io.Arrayset and bob.io.Array have been removed to avoid memory overhead to trainers. Now they are replaced by the direct use of 2D or 3D numpy arrays
   * Support of Image codecs based on libjpeg, libnetpbm and libpng
+  * Better ffmpeg compatibility including a fix to H.264 decoding
   
 * `bob.measure`:
   * Evaluation of thresholds for specific False Acceptance Rate (FAR) and False Rejection Rate (FRR) values
-  * Better ffmpeg compatibility including a fix to H.264 decoding
+
