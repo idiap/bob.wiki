@@ -5,35 +5,38 @@ Some statistics:
 * Files changed:  1,422
 * Contributors: 7
 
-Changes for each module:
+Major changes:
 
-* `bob.math`:
-  * TBD
 * `bob.ap`:
-  * TBD
+  * The Audio processing module is completely new
+  * MFCC, LFCC, and Energy estimation
+  * First and second derivative feature computation 
+  
 * `bob.db`:
-  * TBD
+  * Databases are no longer shipped with Bob: they have been moved out into their own satellite packages
+
 * `bob.ip`:
-  * TBD
-* `bob.sp`:
-  * TBD
+  * Histogram Equalization
+  * Local Binary Patterns from Three-Orthogonal Planes (LBP-TOP)
+  * Histogram of Gradients features (HoG) 
+  * Self-Quotient Image normalization (SQI)
+  
+
 * `bob.visioner`:
-  * TBD
-* `bob.core`:
-  * TBD
+   * This module is completely new: it is a framework for object detection, keypoint localization and pose estimation
+
 * `bob.machine`:
-  * TBD
-* `bob.sys`:
-  * TBD
-* `bob.ctypes`:
-  * TBD
-* `bob.math`:
-  * TBD
+  * Bayesian Intra/Extra (personal) Classifier (BIC)
+
 * `bob.trainer`:
-  * TBD
-* `bob.daq`:
-  * TBD
+  * Logistic Regression Integration
+
 * `bob.io`:
-  * TBD
+  * Support for CSV files
+  * HDF5 support for attributes, booleans and strings
+  * bob.io.Arrayset and bob.io.Array have been removed to avoid memory overhead to trainers. Now they are replaced by the direct use of 2D or 3D numpy arrays
+  * Support of Image codecs based on libjpeg, libnetpbm and libpng
+  
 * `bob.measure`:
-  * TBD
+  * Evaluation of thresholds for specific False Acceptance Rate (FAR) and False Rejection Rate (FRR) values
+  * Better ffmpeg compatibility including a fix to H.264 decoding
