@@ -13,9 +13,9 @@ Detailed Changelog for Bob 1.2 (a.k.a. "Revamp"):
 Some statistics:
 
 * URL: https://github.com/idiap/bob/compare/v1.1.4...HEAD
-* Commits: 629 (!)
-* Files changed: 954
-* Contributors: 7
+* Commits: 645 (!)
+* Files changed: 955
+* Contributors: 8
 
 * More features for the math module (`bob.math`):
 
