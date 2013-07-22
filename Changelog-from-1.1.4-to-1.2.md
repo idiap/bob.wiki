@@ -35,6 +35,7 @@ Some statistics:
 
   * LBP code re-designed, consolidating and integrating all variants (bug #124)
   * Color conversion was re-factored and simplified
+  * DCTFeatures: First DCT coefficient is now removed when pre-normalization is enabled (as this first coefficient should always be zero)
 
 * New features for machines (`bob.machine`):
 
