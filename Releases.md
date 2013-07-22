@@ -11,7 +11,7 @@ This page contains links to current and past releases of Bob.
   * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.2.0/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.2.0/sphinx/latex/bobman.pdf)
   * **Sources**: [bob-1.2.0.zip](https://www.idiap.ch/software/bob/packages/bob-1.2.0.zip)
   * **Installation**: Read our [installation instructions](https://github.com/idiap/bob/wiki/Packages)
-  * **Changelog**: [v1.1.4 &rarr; v1.2.0](https://github.com/idiap/bob/compare/v1.1.4...v1.2.0)
+  * **Changes**: [Changelog from 1.1.4](Changelog-from-1.1.4-to-1.2) (commits: [v1.1.4 &rarr; v1.2.0](https://github.com/idiap/bob/compare/v1.1.4...v1.2.0))
 
 # Older Releases
 
@@ -21,7 +21,8 @@ This page contains links to current and past releases of Bob.
     <th>Name</th>
     <th>Date</th>
     <th>Sources</th>
-    <th>Changelog</th>
+    <th>Changes</th>
+    <th>Commits</th>
     <th>Notes</th>
   </tr>
   <tr>
@@ -29,6 +30,7 @@ This page contains links to current and past releases of Bob.
     <td><i>Consolidator</i></td>
     <td>1.06.2013</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.1.4.zip">zip</a></td>
+    <td><a href="Changelog-from-1.0.0-to-1.1.4">from 1.0.0</a></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.1.3...v1.1.4">v1.1.3 &rarr; v1.1.4</a></td>
     <td></td>
   </tr>  
@@ -37,6 +39,7 @@ This page contains links to current and past releases of Bob.
     <td><i>H.264 Fixer</i></td>
     <td>7.03.2013</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.1.3.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.1.2...v1.1.3">v1.1.2 &rarr; v1.1.3</a></td>
     <td></td>
   </tr>  
@@ -45,6 +48,7 @@ This page contains links to current and past releases of Bob.
     <td><i>Post 2012 Apocalypse</i></td>
     <td>15.01.2013</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.1.2.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.1.1...v1.1.2">v1.1.1 &rarr; v1.1.2</a></td>
     <td></td>
   </tr>  
@@ -53,6 +57,7 @@ This page contains links to current and past releases of Bob.
     <td><i>Magick Stalker</i></td>
     <td>13.10.2012</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.1.1.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.1.0...v1.1.1">v1.1.0 &rarr; v1.1.1</a></td>
     <td></td>
   </tr>
@@ -61,6 +66,7 @@ This page contains links to current and past releases of Bob.
     <td><i>Coffee Drinker</i></td>
     <td>06.10.2012</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.1.0.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.6...v1.1.0">v1.0.6 &rarr; v1.1.0</a></td>
     <td></td>
   </tr>
@@ -69,6 +75,7 @@ This page contains links to current and past releases of Bob.
     <td><i>Bug hunter</i></td>
     <td>13.09.2012</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.0.6.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.5...v1.0.6">v1.0.5 &rarr; v1.0.6</a></td>
     <td></td>
   </tr>
@@ -77,6 +84,7 @@ This page contains links to current and past releases of Bob.
     <td><i>Summer set</i></td>
     <td>11.07.2012</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.0.5.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.4...v1.0.5">v1.0.4 &rarr; v1.0.5</a></td>
     <td></td>
   </tr>
@@ -85,6 +93,7 @@ This page contains links to current and past releases of Bob.
     <td><i>We need more tests!</i></td>
     <td>04.05.2012</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.0.4.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.3...v1.0.4">v1.0.3 &rarr; v1.0.4</a></td>
     <td></td>
   </tr>
@@ -93,6 +102,7 @@ This page contains links to current and past releases of Bob.
     <td><i>May Flower</i></td>
     <td>02.05.2012</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.0.3.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.2...v1.0.3">v1.0.2 &rarr; v1.0.3</a></td>
     <td>See <a href="https://github.com/idiap/bob/issues/53">Issue #53</a></td>
   </tr>
@@ -101,6 +111,7 @@ This page contains links to current and past releases of Bob.
     <td><i>Chocolate Break</i></td>
     <td>16.04.2012</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.0.2.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.1...v1.0.2">v1.0.1 &rarr; v1.0.2</a></td>
     <td></td>
   </tr>
@@ -110,6 +121,7 @@ This page contains links to current and past releases of Bob.
     <td><i>Easter Bob</i></td>
     <td>07.04.2012</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.0.1.zip">zip</a></td>
+    <td></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.0.0...v1.0.1">v1.0.0 &rarr; v1.0.1</a></td>
     <td></td>
   </tr>
@@ -118,6 +130,7 @@ This page contains links to current and past releases of Bob.
     <td><i>It's finally here!</i></td>
     <td>04.04.2012</td>
     <td><a href="https://www.idiap.ch/software/bob/packages/bob-1.0.0.zip">zip</a></td>
+    <td></td>
     <td>First official release</td>
     <td></td>
   </tr>
