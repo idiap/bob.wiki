@@ -5,6 +5,7 @@ Here is a quick list of things you should pay attention for while integrating yo
 * The order in which you pass data to `CGLogRegTrainer` has been inverted (negatives now go first)
 * For C++ bindings, includes are in `bob/python` instead of `bob/core/python`
 * All specialized Bob exceptions are gone, if you were catching them, most have been cast into std::runtime_error's
+* The module `bob.visioner` is not anymore imported by default when you `import bob`. You need to import it explicitly on your apps. We are working on discretizing the object detection system into `bob.ip`, `bob.machine` and `bob.trainer` specialized components. This update will be released as part of the next major version of Bob.
 
 ## Details
 
