@@ -12,7 +12,7 @@ Bob is a free signal-processing and machine learning toolbox originally develope
 
 ## Developer Resources
 
-**Current watcher: André (start date: June 4th, 2013)**
+**Current watcher: Laurent (start date: July 25th, 2013)**
 
 * [Our Nightly Build Pages](https://www.idiap.ch/software/bob/buildbot/waterfall?reload=600) contains the latest status of builds in several platforms
 * [How to Build and Manage a Release](wiki/Bob-Release-Management) explains what a release manager should do
