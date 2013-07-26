@@ -5,7 +5,8 @@ Here is a quick list of things you should pay attention for while integrating yo
 * The order in which you pass data to `CGLogRegTrainer` has been inverted (negatives now go first)
 * For C++ bindings, includes are in `bob/python` instead of `bob/core/python`
 * All specialized Bob exceptions are gone, if you were catching them, most have been cast into std::runtime_error's
-* The module `bob.visioner` is not anymore imported by default when you `import bob`. You need to import it explicitly on your apps. We are working on discretizing the object detection system into `bob.ip`, `bob.machine` and `bob.trainer` specialized components. This update will be released as part of the next major version of Bob.
+* The C++ module `bob::core::cast` was moved to `bob::core::array::cast` where it made sense
+* The Python module `bob.visioner` is not anymore imported by default when you `import bob`. You need to import it explicitly on your apps. We are working on discretizing the object detection system into `bob.ip`, `bob.machine` and `bob.trainer` specialized components. This update will be released as part of the next major version of Bob.
 
 ## Details
 
@@ -17,6 +18,20 @@ Some statistics:
 * Commits: 645 (!)
 * Files changed: 955
 * Contributors: 8
+
+* API changes on the core module (`bob.core`):
+
+  * (C++ only) Renamed `bob::core::cast` as `bob::core::array::cast` where it made sense (for details, checkout [this commit] (../commit/a157639f03b48e91f3bd31a3d114f0e23da8aab3)). You should test `#ifdef BOB_API_VERSION` and use one or the other if you want to be backward compatible, like this:
+
+  ```c++
+  #include <bob/config.h>
+  ...
+  #ifdef BOB_API_VERSION /* this macro is only available with bob >= 1.2.0 */
+  bob::core::array::cast(/* array */);
+  #else
+  bob::core::cast(/* array */);
+  #endif
+  ```
 
 * More features for the math module (`bob.math`):
 
