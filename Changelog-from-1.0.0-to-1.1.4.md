@@ -1,7 +1,7 @@
 Some statistics:
 
 * URL: https://github.com/idiap/bob/compare/v1.0.0...v1.1.4
-* Commits:  740 (!)
+* Commits:  746 (!)
 * Files changed:  1,422
 * Contributors: 7
 
