@@ -10,11 +10,11 @@ Here is a quick list of things you should pay attention for while integrating yo
 
 ## Details
 
-Detailed Changelog for Bob 1.2 (a.k.a. "Revamp"):
+Detailed Changelog for Bob 1.2.0 (a.k.a. "Revamp"):
 
 Some statistics:
 
-* URL: https://github.com/idiap/bob/compare/v1.1.4...HEAD
+* URL: https://github.com/idiap/bob/compare/v1.1.4...v1.2.0
 * Commits: 645 (!)
 * Files changed: 955
 * Contributors: 8
