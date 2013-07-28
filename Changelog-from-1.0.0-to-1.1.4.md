@@ -18,7 +18,7 @@ Major changes:
 * `bob.ip`:
   * Histogram Equalization
   * Local Binary Patterns from Three-Orthogonal Planes (LBP-TOP)
-  * Histogram of Gradients features (HoG) 
+  * Histogram of Oriented Gradients features (HOG) 
   * Self-Quotient Image normalization (SQI)
   
 
