@@ -15,7 +15,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   <tr>
     <td><a href="http://pypi.python.org/pypi/bob.example.faceverify">bob.example.faceverify</a></td>
     <td>0.3.2</td>
-    <td>Example for using Bob to create face verification systems</td>
+    <td>Deprecated. See xbob.example.faceverify below.</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
   <tr>
@@ -71,12 +71,6 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
     <td>1.0.2</td>
     <td>CAS-PEAL Database Access API for Bob</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
-  </tr>
-  <tr>
-    <td><a href="http://pypi.python.org/pypi/xbob.db.faceverif_fl">xbob.db.faceverif_fl</a></td>
-    <td>1.0.1</td>
-    <td>Face Verification File List Database Access API for Bob</td>
-    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
     <td>xbob.db.fir</td>
@@ -137,6 +131,12 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.verification.filelist">xbob.db.verification.filelist</a></td>
+    <td>1.0.1</td>
+    <td>Face Verification File List Database Access API for Bob</td>
+    <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.verification.utils">xbob.db.verification.utils</a></td>
     <td>0.1.7</td>
     <td>Utilities for xbob.db verification databases</td>
@@ -153,6 +153,12 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
     <td>1.0.2</td>
     <td>XM2VTS Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.example.faceverify">xbob.example.faceverify</a></td>
+    <td>0.5.0</td>
+    <td>Exemplarily executes three different face recognition experiments on the AT&T database.</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.example.lda">xbob.example.lda</a></td>
