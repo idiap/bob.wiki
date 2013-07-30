@@ -119,7 +119,7 @@ Some statistics:
   * `GMMLLRMachine` machine was removed from `bob.machine`
   * The old elements in `bob.trainer.overload` were removed - they were seldomly used because of their huge complexity and difficult to understand and maintain. If you need to overload things now, just overload everything you need from Python.
   * Removed support for old (torch5spro) `.bin` files
-  * `bob.math.euclidean_distance` was removed. You can use `numpy.linalg.norm` instead.
+  * `bob.math.euclidean_distance` was removed. You can use `scipy.spatial.distance.euclidean` instead.
   * `bob.math.normalized_scalar_distance` was removed. You can use `1 - scipy.spatial.distance.cosine` instead.
 
 * C++, Building Bob and extensions
