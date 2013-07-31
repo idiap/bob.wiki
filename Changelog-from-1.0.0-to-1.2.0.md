@@ -1,13 +1,3 @@
-Here is a quick list of things you should pay attention for while integrating your satellite packages against Bob 1.2.x:
-
-* The LBP module had its API changed look at the online docs for more details
-* LLRTrainer has been renamed to `CGLogRegTrainer`
-* The order in which you pass data to `CGLogRegTrainer` has been inverted (negatives now go first)
-* For C++ bindings, includes are in `bob/python` instead of `bob/core/python`
-* All specialized Bob exceptions are gone, if you were catching them, most have been cast into std::runtime_error's
-* The C++ module `bob::core::cast` was moved to `bob::core::array::cast` where it made sense
-* The Python module `bob.visioner` is not anymore imported by default when you `import bob`. You need to import it explicitly on your apps. We are working on discretizing the object detection system into `bob.ip`, `bob.machine` and `bob.trainer` specialized components. This update will be released as part of the next major version of Bob.
-
 ## Details
 
 Detailed Changelog for Bob 1.2.0 (a.k.a. "Revamp"):
