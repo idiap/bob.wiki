@@ -14,11 +14,10 @@ Detailed Changelog for Bob 1.2.0 (a.k.a. "Revamp"):
 
 Some statistics:
 
-* URL: https://github.com/idiap/bob/compare/v1.1.4...v1.2.0
-* Commits: 645 (!)
-* Files changed: 955
+* URL: https://github.com/idiap/bob/compare/v1.0.0...v1.2.0
+* Commits: 1,300 (!)
+* Files changed: 1,649
 * Contributors: 8
-
 * API changes on the core module (`bob.core`):
 
   * (C++ only) Renamed `bob::core::cast` as `bob::core::array::cast` where it made sense (for details, checkout [this commit] (../commit/a157639f03b48e91f3bd31a3d114f0e23da8aab3)). You should test `#ifdef BOB_API_VERSION` and use one or the other if you want to be backward compatible, like this:
