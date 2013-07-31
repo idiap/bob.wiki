@@ -91,8 +91,13 @@ Some statistics:
     * More thourough testing of the MLP infrastructure (gradient checking)
     * Support for weight rolling/unrolling for external trainers
     * Better documentation
+  
+  * EM Trainers
+    
+    * Add getters and setters to support parallelized EM training (by splitting the E-step)
+    * Bug fixes (bug #132, #133)
+    * Simplify python bindings
 
-  * EM training bug fixes (bug #132, #133)
   * Joint-Factor Analysis code was cleaned-up and re-factored for clarity (bug #116)
   * Circumvent libsvm-3.15 & 3.16 bug (temporary fix for issue #109)
 
