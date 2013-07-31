@@ -149,7 +149,7 @@ Some statistics:
   * Support for NumPy-1.7.x (bug #126)
   * Bob can now use PIL or Pillow (preferably), if available
   * Fix bug on Qt MOC generation
-  * Fix bug in rgb to hsl conversion (bug #110)
   * Support operating systems with multiple lib/ directory (bug #100)
   * Compatibility with boost::filesystem version 3
   * Fix NumPy bridge reference counting (bug #78)
+  * Fix bug in rgb to hsl conversion (bug #110)
