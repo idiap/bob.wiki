@@ -92,7 +92,7 @@ Some statistics:
     * Support for weight rolling/unrolling for external trainers
     * Better documentation
   
-  * EM Trainers
+  * EM Trainer improvements
     
     * Add getters and setters to support parallelized EM training (by splitting the E-step)
     * Bug fixes (bug #132, #133)
