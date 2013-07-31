@@ -147,3 +147,5 @@ Some statistics:
   * Fix LAPACK integration (bug #46)
   * Compatibility with boost::filesystem version 3
   * Fix matio detection
+  * Fix NumPy bridge reference counting (bug #78)
+  * Fix python video slicing 
