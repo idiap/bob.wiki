@@ -21,12 +21,13 @@ Some statistics:
 
 * More features for the math module (`bob.math`):
 
-  * Add histogram comparison functions
+  * Add pool adjacent violator algorithm implementation (`bob.math.pavx)
   * (C++ only) LAPACK bindings for pseudo-inverse calculation
   * (C++ only) LAPACK bindings for generalized eigen-decomposition
   * (C++ only) scatter calculation framework was expanded and improved (#150)
   * (C++ only) LAPACK bindings for Cholesky decomposition
   * (C++ only) `bob::math::diag` for extracting matrix diagonals
+  * Add histogram comparison functions
   * Fix LAPACK integration (bug #46)
 
 * Add new audio processing module (`bob.ap`):
@@ -94,7 +95,9 @@ Some statistics:
   * Circumvent libsvm-3.15 & 3.16 bug (temporary fix for issue #109)
 
 * New features for the measure module (`bob.measure`)
+
   * Evaluation of thresholds for specific False Acceptance Rate (FAR) and False Rejection Rate (FRR) values
+  * Implementation of Equal Error Rate computation on the ROC Convex Hull (bug #99)
 
 * New module (`bob.visioner`)
 
