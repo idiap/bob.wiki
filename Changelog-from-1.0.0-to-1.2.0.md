@@ -32,6 +32,10 @@ Some statistics:
   #endif
   ```
 
+* Improvements for the io module (`bob.io`):
+
+  * Replace ImageMagick dependency by libjpeg, libtiff, libpng, giflib, netpbm
+
 * More features for the math module (`bob.math`):
 
   * (C++ only) LAPACK bindings for pseudo-inverse calculation
@@ -123,7 +127,8 @@ Some statistics:
 
 * C++, Building Bob and extensions
 
-  * `bob/core/python` include files are now on `bob/python` (you should check `#ifdef BOB_API_VERSION` and decide to include one or the other)
+  * `bob/core/python` include files are now on `bob/python` (you should check `#ifdef BOB_API_VERSION` and decide to include one or the other).
+  * Support compilation with clang++-2.9
   * [C++] A new set of defines allow you to probe for Bob's API version (`#include <bob/config.h>`):
     * `BOB_API_VERSION` is a unique integer that defines the current API version
   * Bob can now be compiled against Intel's MKL by using `-DWITH_MKL` during CMake. If you have any experience benchmarking Bob against Intel's MKL, please let us know.
