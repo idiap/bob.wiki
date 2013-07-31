@@ -154,3 +154,4 @@ Some statistics:
   * Compatibility with boost::filesystem version 3
   * Fix NumPy bridge reference counting (bug #78)
   * Fix bug in rgb to hsl conversion (bug #110)
+  * Fix cmake detection of several external libraries (blitz++)
