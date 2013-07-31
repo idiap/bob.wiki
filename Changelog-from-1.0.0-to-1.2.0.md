@@ -38,6 +38,7 @@ Some statistics:
 
 * More features for the math module (`bob.math`):
 
+  * Add histogram comparison functions
   * (C++ only) LAPACK bindings for pseudo-inverse calculation
   * (C++ only) LAPACK bindings for generalized eigen-decomposition
   * (C++ only) scatter calculation framework was expanded and improved (#150)
@@ -118,6 +119,7 @@ Some statistics:
 
 * Deprecations:
 
+  * `bob.io.Arrayset` has been removed, and 2D numpy array should now be used instead (efficiency reason)
   * `TwoDPCATrainer` trainer was removed from `bob.trainer` (bug #120)
   * `GMMLLRMachine` machine was removed from `bob.machine`
   * The old elements in `bob.trainer.overload` were removed - they were seldomly used because of their huge complexity and difficult to understand and maintain. If you need to overload things now, just overload everything you need from Python.
