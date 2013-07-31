@@ -26,7 +26,9 @@ Some statistics:
 
   * Add CSV files support
   * Replace ImageMagick dependency by libjpeg, libtiff, libpng, giflib, netpbm
-  * Improve support and compatibility with various ffmpeg and libav versions (bug #108, #112) including a fix to H.264 decoding
+  * HDF5 support for attributes, booleans and strings
+  * `bob.io.Arrayset` and `bob.io.Array` have been removed to avoid memory overhead to trainers. Now they are replaced by the direct use of 2D or 3D NumPy arrays
+  * ffmpeg/libav: Improve support and compatibility with various versions (bug #108, #112) including a fix to H.264 decoding
 
 * More features for the math module (`bob.math`):
 
@@ -125,7 +127,7 @@ Some statistics:
 
 * Deprecations:
 
-  * `bob.io.Arrayset` has been removed, and 2D numpy array should now be used instead (efficiency reason)
+  * `bob.io.Array` and `bob.io.Arrayset` have been removed
   * `TwoDPCATrainer` trainer was removed from `bob.trainer` (bug #120)
   * `GMMLLRMachine` machine was removed from `bob.machine`
   * The old elements in `bob.trainer.overload` were removed - they were seldomly used because of their huge complexity and difficult to understand and maintain. If you need to overload things now, just overload everything you need from Python.
