@@ -101,6 +101,9 @@ Some statistics:
   * EM training bug fixes (bug #132, #133)
   * Joint-Factor Analysis code was cleaned-up and re-factored for clarity
 
+* New features for the measure module (`bob.measure`)
+  * Evaluation of thresholds for specific False Acceptance Rate (FAR) and False Rejection Rate (FRR) values
+
 * New module (`bob.visioner`)
 
   * This module is completely new: it is a framework for object detection, keypoint localization and pose estimation
