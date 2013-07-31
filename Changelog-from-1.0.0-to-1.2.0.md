@@ -24,6 +24,7 @@ Some statistics:
 
 * Improvements for the io module (`bob.io`):
 
+  * Add CSV files support
   * Replace ImageMagick dependency by libjpeg, libtiff, libpng, giflib, netpbm
 
 * More features for the math module (`bob.math`):
@@ -51,12 +52,14 @@ Some statistics:
 
   * Most machines now have a `is_similar_to` operator that allows you to compare machines for closeness
   * I-Vector machines (`bob.machine.IVectorMachine`)
+  * BIC (Bayesian Intrapersonal/Extrapersonal Classifier) machine (`bob.machine.BICMachine`)
 
 * New features for trainers (`bob.trainer`):
 
   * Within-Class Covariance Normalization (WCCN) trainer (`bob.trainer.WCCNTrainer`)
   * Whitening trainer (`bob.trainer.WhiteningTrainer`)
   * I-Vector trainer (`bob.trainer.IVectorTrainer`)
+  * BIC (Bayesian Intrapersonal/Extrapersonal Classifier) trainer (`bob.machine.BICTrainer`)
   * `LLRTrainer` (linear logistic regression):
 
     * was renamed to `CGLogRegTrainer` to match training method (conjugate gradient) and avoid confusion with log-likelihood ratio
@@ -141,4 +144,6 @@ Some statistics:
   * Fix bug in rgb to hsl conversion (bug #110)
   * Support operating systems with multiple lib/ directory (bug #100)
   * Circumvent libsvm-3.15 & 3.16 bug (temporary fix for issue #109)
-
+  * Fix LAPACK integration (bug #46)
+  * Compatibility with boost::filesystem version 3
+  * Fix matio detection
