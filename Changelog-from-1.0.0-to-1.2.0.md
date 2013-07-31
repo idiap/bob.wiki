@@ -36,17 +36,23 @@ Some statistics:
   * (C++ only) LAPACK bindings for Cholesky decomposition
   * (C++ only) `bob::math::diag` for extracting matrix diagonals
 
-* More features for the audio processing module (`bob.ap`):
+* Add new audio processing module (`bob.ap`):
 
+  * MFCC and LFCC (`bob.ap.ceps`) with first and second derivative feature computation 
   * Spectrogram (`bob.ap.Spectrogram`)
   * Energy (`bob.ap.Energy`)
-  * Improvements to `bob.ap.Ceps`
 
 * New features for the image processing module (`bob.ip`):
 
   * LBP code re-designed, consolidating and integrating all variants (bug #124)
   * Color conversion was re-factored and simplified
   * DCTFeatures: First DCT coefficient is now removed when pre-normalization is enabled (as this first coefficient should always be zero)
+
+
+
+* Databases are now external (`bob.db`):
+
+  * Except from the iris dataset, databases are no longer shipped with Bob: they have been moved out into their own satellite packages
 
 * New features for machines (`bob.machine`):
 
