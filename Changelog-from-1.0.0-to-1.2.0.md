@@ -26,6 +26,7 @@ Some statistics:
 
   * Add CSV files support
   * Replace ImageMagick dependency by libjpeg, libtiff, libpng, giflib, netpbm
+  * Improve support and compatibility with various ffmpeg and libav versions (bug #108, #112) including a fix to H.264 decoding
 
 * More features for the math module (`bob.math`):
 
@@ -152,7 +153,6 @@ Some statistics:
   * Support for NumPy-1.7.x (bug #126)
   * Bob can now use PIL or Pillow (preferably), if available
   * Fix bug on Qt MOC generation
-  * Improve support of various ffmpeg and libav versions (bug #108, #112)
   * Fix bug in rgb to hsl conversion (bug #110)
   * Support operating systems with multiple lib/ directory (bug #100)
   * Circumvent libsvm-3.15 & 3.16 bug (temporary fix for issue #109)
