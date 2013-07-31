@@ -44,6 +44,7 @@ Some statistics:
   * Add Histogram of Oriented Gradients features (HOG)
   * Add Self-Quotient Image normalization (SQI)
   * DCTFeatures: First DCT coefficient is now removed when pre-normalization is enabled (as this first coefficient should always be zero)
+  * Improve bindings with VLfeat
 
 * Databases are now external (`bob.db`):
 
