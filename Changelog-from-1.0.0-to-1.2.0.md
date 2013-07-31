@@ -54,9 +54,10 @@ Some statistics:
 
 * New features for machines (`bob.machine`):
 
-  * Most machines now have a `is_similar_to` operator that allows you to compare machines for closeness
   * I-Vector machines (`bob.machine.IVectorMachine`)
   * BIC (Bayesian Intrapersonal/Extrapersonal Classifier) machine (`bob.machine.BICMachine`)
+  * Most machines now have a `is_similar_to` operator that allows you to compare machines for closeness
+  * Add comparison operators (operator== and operator!=) to several machines
 
 * New features for trainers (`bob.trainer`):
 
