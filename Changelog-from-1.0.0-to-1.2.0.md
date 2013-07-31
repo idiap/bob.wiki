@@ -46,9 +46,11 @@ Some statistics:
 
   * LBP code re-designed, consolidating and integrating all variants (bug #124)
   * Color conversion was re-factored and simplified
+  * Add Histogram Equalization
+  * Add Local Binary Patterns from Three-Orthogonal Planes (LBP-TOP)
+  * Add Histogram of Oriented Gradients features (HOG)
+  * Add Self-Quotient Image normalization (SQI)
   * DCTFeatures: First DCT coefficient is now removed when pre-normalization is enabled (as this first coefficient should always be zero)
-
-
 
 * Databases are now external (`bob.db`):
 
@@ -95,6 +97,10 @@ Some statistics:
 
   * EM training bug fixes (bug #132, #133)
   * Joint-Factor Analysis code was cleaned-up and re-factored for clarity
+
+* New module (`bob.visioner`)
+
+  * This module is completely new: it is a framework for object detection, keypoint localization and pose estimation
 
 * Documentation improvements:
   
