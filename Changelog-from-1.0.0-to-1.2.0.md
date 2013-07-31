@@ -12,7 +12,7 @@ Some statistics:
 * Improvements for the io module (`bob.io`):
 
   * Add CSV files support
-  * Replace ImageMagick dependency by libjpeg, libtiff, libpng, giflib, netpbm
+  * Replace ImageMagick dependency by libjpeg, libtiff, libpng, giflib, netpbm and a bob bmp codec
   * HDF5 support for attributes, booleans and strings
   * `bob.io.Arrayset` and `bob.io.Array` have been removed to avoid memory overhead to trainers. Now they are replaced by the direct use of 2D or 3D NumPy arrays
   * ffmpeg/libav: Improve support and compatibility with various versions (bug #108, #112) including a fix to H.264 decoding
