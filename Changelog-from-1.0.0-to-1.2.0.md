@@ -132,7 +132,6 @@ Some statistics:
   * You can now build your own Bob extensions using CMake (bug #100, pull request #147). Up to this point, pkg-config was the only possibility
 
 * Under the hood:
-
   * Exception code has been re-designed and localized: this means more accurate error messages when problems occur (bug #149)
   * Uniformization of getters and setters in Python bindings should allow for extra flexibility passing arguments to machines and trainers (bug #150)
   * Random number seeding has been uniformized accross the library to always allow you to pass your own preset generator using `boost::random`
@@ -140,49 +139,9 @@ Some statistics:
   * Python logging has a new lock that prevents it from crashing while being used from multiple C++ threads (see bug #80)
   * Support for NumPy-1.7.x (bug #126)
   * Bob can now use PIL or Pillow (preferably), if available
-
-
-
-Some statistics:
-
-* URL: https://github.com/idiap/bob/compare/v1.0.0...v1.1.4
-* Commits:  746 (!)
-* Files changed:  1,422
-* Contributors: 7
-
-Major changes:
-
-* `bob.ap`:
-  * The Audio processing module is completely new
-  * MFCC, LFCC, and Energy estimation
-  * First and second derivative feature computation 
-  
-* `bob.db`:
-  * Databases are no longer shipped with Bob: they have been moved out into their own satellite packages
-
-* `bob.ip`:
-  * Histogram Equalization
-  * Local Binary Patterns from Three-Orthogonal Planes (LBP-TOP)
-  * Histogram of Oriented Gradients features (HOG) 
-  * Self-Quotient Image normalization (SQI)
-  
-
-* `bob.visioner`:
-   * This module is completely new: it is a framework for object detection, keypoint localization and pose estimation
-
-* `bob.machine`:
-  * Bayesian Intra/Extra (personal) Classifier (BIC)
-
-* `bob.trainer`:
-  * Logistic Regression Integration
-
-* `bob.io`:
-  * Support for CSV files
-  * HDF5 support for attributes, booleans and strings
-  * bob.io.Arrayset and bob.io.Array have been removed to avoid memory overhead to trainers. Now they are replaced by the direct use of 2D or 3D numpy arrays
-  * Support of Image codecs based on libjpeg, libnetpbm and libpng
-  * Better ffmpeg compatibility including a fix to H.264 decoding
-  
-* `bob.measure`:
-  * Evaluation of thresholds for specific False Acceptance Rate (FAR) and False Rejection Rate (FRR) values
+  * Fix bug on Qt MOC generation
+  * Improve support of various ffmpeg and libav versions (bug #108, #112)
+  * Fix bug in rgb to hsl conversion (bug #110)
+  * Support operating systems with multiple lib/ directory (bug #100)
+  * Circumvent libsvm-3.15 & 3.16 bug (temporary fix for issue #109)
 
