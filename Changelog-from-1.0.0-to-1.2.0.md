@@ -8,19 +8,6 @@ Some statistics:
 * Commits: 1,300 (!)
 * Files changed: 1,649
 * Contributors: 8
-* API changes on the core module (`bob.core`):
-
-  * (C++ only) Renamed `bob::core::cast` as `bob::core::array::cast` where it made sense (for details, checkout [this commit] (../commit/a157639f03b48e91f3bd31a3d114f0e23da8aab3)). You should test `#ifdef BOB_API_VERSION` and use one or the other if you want to be backward compatible, like this:
-
-  ```c++
-  #include <bob/config.h>
-  ...
-  #ifdef BOB_API_VERSION /* this macro is only available with bob >= 1.2.0 */
-  bob::core::array::cast(/* array */);
-  #else
-  bob::core::cast(/* array */);
-  #endif
-  ```
 
 * Improvements for the io module (`bob.io`):
 
@@ -29,6 +16,8 @@ Some statistics:
   * HDF5 support for attributes, booleans and strings
   * `bob.io.Arrayset` and `bob.io.Array` have been removed to avoid memory overhead to trainers. Now they are replaced by the direct use of 2D or 3D NumPy arrays
   * ffmpeg/libav: Improve support and compatibility with various versions (bug #108, #112) including a fix to H.264 decoding
+  * Fix matio detection
+  * Fix python video slicing 
 
 * More features for the math module (`bob.math`):
 
@@ -38,6 +27,7 @@ Some statistics:
   * (C++ only) scatter calculation framework was expanded and improved (#150)
   * (C++ only) LAPACK bindings for Cholesky decomposition
   * (C++ only) `bob::math::diag` for extracting matrix diagonals
+  * Fix LAPACK integration (bug #46)
 
 * Add new audio processing module (`bob.ap`):
 
@@ -99,7 +89,8 @@ Some statistics:
     * Better documentation
 
   * EM training bug fixes (bug #132, #133)
-  * Joint-Factor Analysis code was cleaned-up and re-factored for clarity
+  * Joint-Factor Analysis code was cleaned-up and re-factored for clarity (bug #116)
+  * Circumvent libsvm-3.15 & 3.16 bug (temporary fix for issue #109)
 
 * New features for the measure module (`bob.measure`)
   * Evaluation of thresholds for specific False Acceptance Rate (FAR) and False Rejection Rate (FRR) values
@@ -160,9 +151,5 @@ Some statistics:
   * Fix bug on Qt MOC generation
   * Fix bug in rgb to hsl conversion (bug #110)
   * Support operating systems with multiple lib/ directory (bug #100)
-  * Circumvent libsvm-3.15 & 3.16 bug (temporary fix for issue #109)
-  * Fix LAPACK integration (bug #46)
   * Compatibility with boost::filesystem version 3
-  * Fix matio detection
   * Fix NumPy bridge reference counting (bug #78)
-  * Fix python video slicing 
