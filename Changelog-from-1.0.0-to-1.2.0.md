@@ -149,7 +149,7 @@ Some statistics:
     * `BOB_API_VERSION` is a unique integer that defines the current API version
   * Bob can now be compiled against Intel's MKL by using `-DWITH_MKL` during CMake. If you have any experience benchmarking Bob against Intel's MKL, please let us know.
   * The Data Acquisition module (`bob.daq`) has been moved out of Bob into its own satellite package (xbob.daq). As a result, Bob no longer depends on OpenCV
-  * Archlinux fixes for giflib: `QuantizeBuffer()` is now tested for existance
+  * Archlinux fixes for giflib: `QuantizeBuffer()` is now tested for existence
   * You can now build your own Bob extensions using CMake (bug #100, pull request #147). Up to this point, pkg-config was the only possibility
 
 * Under the hood:
