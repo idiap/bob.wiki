@@ -1,11 +1,12 @@
 Detailed Changelog since Bob 1.2.0, towards 1.3.0:
 
 # API changes
-
+* bob.ip.None has been replaced by bob.ip.Nonorm for compatibility with Python 3
 
 # New features, improvements and bug fixes
 
 * Python 3 support
+  * bob.ip.None has been replaced by bob.ip.Nonorm
 
 * JFA/ISV: Fix initialization to really use boost random number generators, rather than Blitz++ ones (cf. #118)
 
