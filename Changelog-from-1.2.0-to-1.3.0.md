@@ -11,3 +11,5 @@ Detailed Changelog since Bob 1.2.0, towards 1.3.0:
 * JFA/ISV: Fix initialization to really use boost random number generators, rather than Blitz++ ones (cf. #118)
 
 * MAP GMM trainer: Generate an exception when the prior GMM distribution is not set (cf. #158)
+
+* PNG: add support for color indexed/palette images (cf. #159)
