@@ -270,7 +270,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/antispoofing.utils">antispoofing.utils</a></td>
-    <td>1.0.4a0</td>
+    <td>1.0.4</td>
     <td>Utilitary package for antispoofing countermeasures</td>
     <td><a href="mailto:tiagofrepereira@gmail.com">Tiago de Freitas Pereira</a></td>
   </tr>
