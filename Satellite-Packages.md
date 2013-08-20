@@ -26,7 +26,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.buildout">xbob.buildout</a></td>
-    <td>0.2.14</td>
+    <td>0.3.0</td>
     <td>zc.buildout recipes to perform a variety of tasks required by Bob satellite packages</td>
     <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
   </tr>
@@ -120,7 +120,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.multipie">xbob.db.multipie</a></td>
-    <td>1.0.6</td>
+    <td>1.0.7</td>
     <td>Multi-PIE Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
@@ -180,7 +180,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.extension">xbob.extension</a></td>
-    <td>0.1.6</td>
+    <td>0.2.1</td>
     <td>Helps projects building Python/C++ extensions for Bob</td>
     <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
   </tr>
@@ -270,7 +270,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/antispoofing.utils">antispoofing.utils</a></td>
-    <td>1.0.2</td>
+    <td>1.0.4a0</td>
     <td>Utilitary package for antispoofing countermeasures</td>
     <td><a href="mailto:tiagofrepereira@gmail.com">Tiago de Freitas Pereira</a></td>
   </tr>
@@ -279,5 +279,35 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
     <td>1.0.2</td>
     <td>Replay-Attack Face Verification Package Based on a Parts-Based Gaussian Mixture Models</td>
     <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/maskattack.lbp">maskattack.lbp</a></td>
+    <td>1.0.0</td>
+    <td>Texture (LBP) based counter-measures for the 3D MASK ATTACK database</td>
+    <td><a href="mailto:nesli.erdogmus@idiap.ch">Nesli Erdogmus</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/facereclib">facereclib</a></td>
+    <td>1.0.0a1</td>
+    <td>Compare a variety of face recognition algorithms by running them on many image databases with default protocols.</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xfacereclib.CSU.PythonFaceEvaluation">xfacereclib.CSU.PythonFaceEvaluation</a></td>
+    <td>0.1.1</td>
+    <td>Wrapper classes to use the PythonFaceEvaluation classes from the CSU Toolkit</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xfacereclib.paper.ACMCS2013">xfacereclib.paper.ACMCS2013</a></td>
+    <td>1.0.0</td>
+    <td>Scripts for running the experiments to reproduce the ACM Computing Surveys journal paper "2D Face Recognition: An Experimental and Reproducible Research Survey"</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xfacereclib.paper.BeFIT2012">xfacereclib.paper.BeFIT2012</a></td>
+    <td>1.0.0</td>
+    <td>Running the face recognition experiments as given in BeFIT 2012 paper.</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
 </table>
