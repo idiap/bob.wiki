@@ -7,7 +7,7 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.2.1 (a.k.a. "Snow"), 11.10.2013
+* **Version**: 1.2.1 (a.k.a. "Summer is over"), 11.10.2013
   * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.2.1/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.2.1/sphinx/latex/bobman.pdf)
   * **Sources**: [bob-1.2.1.zip](https://www.idiap.ch/software/bob/packages/bob-1.2.1.zip)
   * **Installation**: Read our [installation instructions](https://github.com/idiap/bob/wiki/Packages)
