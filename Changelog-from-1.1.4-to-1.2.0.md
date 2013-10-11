@@ -10,7 +10,7 @@ Here is a quick list of things you should pay attention for while integrating yo
 
 ## Details
 
-Detailed Changelog for Bob 1.2.0 (a.k.a. "Revamp"):
+Detailed Changelog for Bob 1.2.0 (a.k.a. "Apricot Flavor"):
 
 Some statistics:
 
