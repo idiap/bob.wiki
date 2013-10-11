@@ -1,6 +1,6 @@
 ## Details
 
-Detailed Changelog for Bob 1.2.1 (a.k.a. "Summer is over"):
+Detailed Changelog for Bob 1.2.1 (a.k.a. "Ain't No Sunshine..."):
 
 Some statistics:
 
