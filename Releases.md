@@ -7,11 +7,11 @@ This page contains links to current and past releases of Bob.
 
 # Latest
 
-* **Version**: 1.2.0 (a.k.a. "Apricot Flavor"), 22.07.2013
-  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.2.0/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.2.0/sphinx/latex/bobman.pdf)
-  * **Sources**: [bob-1.2.0.zip](http://goo.gl/EJJC3)
+* **Version**: 1.2.1 (a.k.a. "Snow"), 11.10.2013
+  * **Documentation**: [html](http://www.idiap.ch/software/bob/docs/releases/v1.2.1/sphinx/html/) | [pdf](http://www.idiap.ch/software/bob/docs/releases/v1.2.1/sphinx/latex/bobman.pdf)
+  * **Sources**: [bob-1.2.1.zip](https://www.idiap.ch/software/bob/packages/bob-1.2.1.zip)
   * **Installation**: Read our [installation instructions](https://github.com/idiap/bob/wiki/Packages)
-  * **Changes**: [Changelog from 1.1.4](Changelog-from-1.1.4-to-1.2.0) (commits: [v1.1.4 &rarr; v1.2.0](https://github.com/idiap/bob/compare/v1.1.4...v1.2.0))
+  * **Changes**: [Changelog from 1.2.0](Changelog-from-1.2.0-to-1.2.1) (commits: [v1.2.0 &rarr; v1.2.1](https://github.com/idiap/bob/compare/v1.2.0...v1.2.1))
 
 # Older Releases
 
@@ -24,6 +24,15 @@ This page contains links to current and past releases of Bob.
     <th>Changes</th>
     <th>Commits</th>
     <th>Notes</th>
+  </tr>
+  <tr>
+    <td>1.2.0</td>
+    <td><i>Apricot Flavor</i></td>
+    <td>22.07.2013</td>
+    <td><a href="http://goo.gl/EJJC3">zip</a></td>
+    <td><a href="Changelog-from-1.1.4-to-1.2.0">from 1.1.4</a></td>
+    <td><a href="https://github.com/idiap/bob/compare/v1.1.4...v1.2.0">v1.1.4 &rarr; v1.2.0</a></td>
+    <td></td>
   </tr>
   <tr>
     <td>1.1.4</td>
