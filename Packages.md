@@ -84,3 +84,7 @@ pacman -U bob-git-*.pkg.tar.xz
 ```
 
 The same caveat as the other distributions regarding root permissions applies.
+
+# Xubuntu virtual machines
+
+If you don't have any of the operating systems mentioned above, you could consider using our Xubuntu virtual machines with bob-preinstalled. They are available [here](http://www.idiap.ch/software/bob/images) and can be successfully used with [VirtualBox](https://www.virtualbox.org/).
