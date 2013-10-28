@@ -19,3 +19,5 @@ Detailed Changelog since Bob 1.2.0, towards 1.3.0:
 * IP scaling: fix when used with a scaling factor (cf. #161)
 
 * Bob now requires Blitz++, version 0.10 or superior to build
+
+* Remove use and distribution of nose "insulate" plugin
