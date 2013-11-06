@@ -28,7 +28,7 @@ This page contains links to current and past releases of Bob.
   <tr>
     <td>1.2.1</td>
     <td><i>Ain't No Sunshine...</i></td>
-    <td>22.07.2013</td>
+    <td>11.10.2013</td>
     <td><a href="http://goo.gl/belW9F">zip</a></td>
     <td><a href="Changelog-from-1.2.0-to-1.2.1">from 1.2.0</a></td>
     <td><a href="https://github.com/idiap/bob/compare/v1.2.0...v1.2.1">v1.2.0 &rarr; v1.2.1</a></td>
