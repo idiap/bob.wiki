@@ -62,6 +62,12 @@ The following ports are currently installed:
   boost @1.51.0_0+python27 (active)
 ```
 
+In case you are experiencing trouble with a missing depency to the python package called Tornado, please reinstall matplotlib with the webagg variant. There is a [packaging bug with matplotlib on macports](https://trac.macports.org/ticket/40134) we are currently tracking. For the time being, execute the following sequence of commands: 
+
+```sh
+$ sudo port install py27-matplotlib +webagg
+```
+
 # Arch Linux
 
 The easiest way to build for Arch Linux is to use the PKGBUILD files in the [bob.arch](https://github.com/pgarner/bob.arch) package, by Phil Garner. Once that package has
