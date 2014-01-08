@@ -20,13 +20,13 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/gridtk">gridtk</a></td>
-    <td>0.3.7</td>
-    <td>SGE Grid Submission and Monitoring Tools for Idiap</td>
-    <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+    <td>1.1.1</td>
+    <td>SGE Grid and Local Submission and Monitoring Tools for Idiap</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.buildout">xbob.buildout</a></td>
-    <td>0.3.0</td>
+    <td>0.3.5</td>
     <td>zc.buildout recipes to perform a variety of tasks required by Bob satellite packages</td>
     <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
   </tr>
@@ -38,25 +38,25 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.arface">xbob.db.arface</a></td>
-    <td>1.1.2</td>
+    <td>1.2.1</td>
     <td>AR Face  Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.atnt">xbob.db.atnt</a></td>
-    <td>1.1.1</td>
+    <td>1.1.2</td>
     <td>ATNT/ORL Database Access API for Bob</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.banca">xbob.db.banca</a></td>
-    <td>1.1.2</td>
+    <td>1.2.1</td>
     <td>BANCA Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.biosecure">xbob.db.biosecure</a></td>
-    <td>1.0.3</td>
+    <td>1.0.5</td>
     <td>Biosecure Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
@@ -68,7 +68,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.caspeal">xbob.db.caspeal</a></td>
-    <td>1.0.3</td>
+    <td>1.1.1</td>
     <td>CAS-PEAL Database Access API for Bob</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
@@ -84,19 +84,19 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.frgc">xbob.db.frgc</a></td>
-    <td>1.1.2</td>
+    <td>1.2.0</td>
     <td>Database Access API of the Face Recognition Grand Challenge (FRGC) ver2.0 image database for Bob</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.gbu">xbob.db.gbu</a></td>
-    <td>1.1.1</td>
+    <td>1.2.1</td>
     <td>Database Access API of the Good, the Bad and the Ugly (GBU) image database for Bob</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.lfw">xbob.db.lfw</a></td>
-    <td>1.0.4</td>
+    <td>1.2.0</td>
     <td>Labeled Faces in the Wild Database Access API for Bob</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
@@ -108,21 +108,27 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.mnist">xbob.db.mnist</a></td>
-    <td>1.0.1</td>
+    <td>1.0.2</td>
     <td>MNIST Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.mobio">xbob.db.mobio</a></td>
-    <td>1.0.4</td>
+    <td>1.2.1</td>
     <td>MOBIO Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.multipie">xbob.db.multipie</a></td>
-    <td>1.0.7</td>
+    <td>1.1.1</td>
     <td>Multi-PIE Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.nist_sre12">xbob.db.nist_sre12</a></td>
+    <td>1.1.3</td>
+    <td>Speaker verification protocol on the NIST SRE 2012</td>
+    <td><a href="mailto:Elie.Khoury@idiap.ch">Elie Khoury</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.nuaa">xbob.db.nuaa</a></td>
@@ -132,43 +138,49 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.replay">xbob.db.replay</a></td>
-    <td>1.0.2</td>
+    <td>1.0.3</td>
     <td>Replay Attack Database Access API for Bob</td>
     <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.scface">xbob.db.scface</a></td>
-    <td>1.1.1</td>
+    <td>1.2.1</td>
     <td>SCface Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.verification.filelist">xbob.db.verification.filelist</a></td>
-    <td>1.3.0</td>
+    <td>1.3.3</td>
     <td>Verification File List Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.verification.utils">xbob.db.verification.utils</a></td>
-    <td>0.1.8</td>
+    <td>1.0.1</td>
     <td>Utilities for xbob.db verification databases</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
   <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.db.voxforge">xbob.db.voxforge</a></td>
+    <td>0.0.1a0</td>
+    <td>Speaker verification protocol on a subset of the VoxForge database</td>
+    <td><a href="mailto:Elie.Khoury@idiap.ch">Elie Khoury</a></td>
+  </tr>
+  <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.wine">xbob.db.wine</a></td>
-    <td>1.0.3</td>
+    <td>1.0.4</td>
     <td>Wine Database for bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.xm2vts">xbob.db.xm2vts</a></td>
-    <td>1.1.1</td>
+    <td>1.2.1</td>
     <td>XM2VTS Database Access API for Bob</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.example.faceverify">xbob.example.faceverify</a></td>
-    <td>0.5.0</td>
+    <td>1.0.0</td>
     <td>Example for using Bob to create face verification systems</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
@@ -186,9 +198,15 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.flandmark">xbob.flandmark</a></td>
-    <td>1.0.10</td>
+    <td>1.1.0</td>
     <td>Python bindings to the flandmark keypoint localization library</td>
     <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.measure.idmeasure">xbob.measure.idmeasure</a></td>
+    <td>0.0.3</td>
+    <td>Detection and Identification Rate</td>
+    <td><a href="mailto:chiho.chan@surrey.ac.uk">Chi Ho CHAN</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.mlp.lbfgs">xbob.mlp.lbfgs</a></td>
@@ -203,10 +221,40 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
     <td><a href="mailto:andre.anjos@idiap.ch">Andre Anjos</a></td>
   </tr>
   <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.paper.BTFS2013">xbob.paper.BTFS2013</a></td>
+    <td>1.0.1</td>
+    <td>On the Improvements of Uni-modal and Bi-modal Fusions of Speaker and Face Recognition for Mobile Biometrics</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.paper.jmlr2013">xbob.paper.jmlr2013</a></td>
     <td>0.2.0</td>
     <td>Example of an article using Bob for reproducible experiments</td>
     <td><a href="mailto:laurent.el-shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.paper.tpami2013">xbob.paper.tpami2013</a></td>
+    <td>1.0.0</td>
+    <td>Example on how to use the scalable implementation of PLDA and how to reproduce experiments of the article</td>
+    <td><a href="mailto:Laurent.El-Shafey@idiap.ch">Laurent El Shafey</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.sox">xbob.sox</a></td>
+    <td>1.1.0</td>
+    <td>Audio reader and writer using sox for bob and python</td>
+    <td><a href="mailto:elie.khoury@idiap.ch">Elie Khoury</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.spkrec">xbob.spkrec</a></td>
+    <td>1.0.3</td>
+    <td>Speaker recognition toolkit</td>
+    <td><a href="mailto:Elie.Khoury@idiap.ch">Elie Khoury</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xbob.spkrec.nist_sre12">xbob.spkrec.nist_sre12</a></td>
+    <td>1.0.0</td>
+    <td>Speaker recognition toolchain for NIST SRE 2012</td>
+    <td><a href="mailto:Elie.Khoury@idiap.ch">Elie Khoury</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/antispoofing.competition_icb2013">antispoofing.competition_icb2013</a></td>
@@ -225,6 +273,12 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
     <td>1.0.2</td>
     <td>Idiap's implementation for the paper: A face Antispoofing Database with Diverse Attacks</td>
     <td><a href="mailto:tiagofrepereira@gmail.com">Tiago de Freitas Pereira</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/antispoofing.evaluation">antispoofing.evaluation</a></td>
+    <td>0.0.1</td>
+    <td>Evaluation tools for verification systems under spoofing attacks: examples in face verification</td>
+    <td><a href="mailto:Ivana Chingovska <ivana.chingovska@idiap.ch>">UNKNOWN</a></td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/antispoofing.eyeblink">antispoofing.eyeblink</a></td>
@@ -246,7 +300,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/antispoofing.lbp">antispoofing.lbp</a></td>
-    <td>1.1.2</td>
+    <td>1.2.0</td>
     <td>Texture (LBP) based counter-measures for the REPLAY-ATTACK database</td>
     <td><a href="mailto:ivana.chingovska@idiap.ch">Ivana Chingovska</a></td>
   </tr>
@@ -270,7 +324,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/antispoofing.utils">antispoofing.utils</a></td>
-    <td>1.0.4</td>
+    <td>1.1.2</td>
     <td>Utilitary package for antispoofing countermeasures</td>
     <td><a href="mailto:tiagofrepereira@gmail.com">Tiago de Freitas Pereira</a></td>
   </tr>
@@ -282,20 +336,26 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/maskattack.lbp">maskattack.lbp</a></td>
-    <td>1.0.0</td>
+    <td>1.0.3</td>
     <td>Texture (LBP) based counter-measures for the 3D MASK ATTACK database</td>
     <td><a href="mailto:nesli.erdogmus@idiap.ch">Nesli Erdogmus</a></td>
   </tr>
   <tr>
+    <td><a href="http://pypi.python.org/pypi/maskattack.study">maskattack.study</a></td>
+    <td>1.0.0</td>
+    <td>Accumulate depth frames of 3DMAD database for better face models and analyze verification and spoofing performances of 2D, 2.5D and 3D samples</td>
+    <td><a href="mailto:nesli.erdogmus@idiap.ch">Nesli Erdogmus</a></td>
+  </tr>
+  <tr>
     <td><a href="http://pypi.python.org/pypi/facereclib">facereclib</a></td>
-    <td>1.0.0a1</td>
+    <td>1.2.1</td>
     <td>Compare a variety of face recognition algorithms by running them on many image databases with default protocols.</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
   <tr>
-    <td><a href="http://pypi.python.org/pypi/xfacereclib.CSU.PythonFaceEvaluation">xfacereclib.CSU.PythonFaceEvaluation</a></td>
-    <td>0.1.1</td>
-    <td>Wrapper classes to use the PythonFaceEvaluation classes from the CSU Toolkit</td>
+    <td><a href="http://pypi.python.org/pypi/xfacereclib.extension.CSU">xfacereclib.extension.CSU</a></td>
+    <td>1.0.1</td>
+    <td>Wrapper classes to use the PythonFaceEvaluation classes from the CSU Face Recognition Resources</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
   <tr>
@@ -307,7 +367,13 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   <tr>
     <td><a href="http://pypi.python.org/pypi/xfacereclib.paper.BeFIT2012">xfacereclib.paper.BeFIT2012</a></td>
     <td>1.0.0</td>
-    <td>Running the face recognition experiments as given in BeFIT 2012 paper.</td>
+    <td>Running the face recognition experiments as given in paper: "An Open Source Framework for Standardized Comparisons of Face Recognition Algorithms".</td>
+    <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://pypi.python.org/pypi/xfacereclib.paper.IET2014">xfacereclib.paper.IET2014</a></td>
+    <td>1.0.0</td>
+    <td>Running the experiments as given in paper: "Score Calibration in Face Recognition".</td>
     <td><a href="mailto:manuel.guenther@idiap.ch">Manuel Guenther</a></td>
   </tr>
 </table>
