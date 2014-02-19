@@ -21,7 +21,7 @@ If you like living on the edge - i.e. use nightly builds, you don't need to down
 To always use the latest nightly release, use the symbolic link called `last` in the the above mentioned directory:
 
 ```sh
-$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
+$ /idiap/group/torch5spro/nightlies/last/bob/linux-x86_64-release/bin/python
 ```
 
 > Note: If you are compiling and working against nightly builds, please remember these builds "shift" on a 
@@ -32,7 +32,7 @@ $ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
 To run a `python` script using a certain release or nigthly of Bob installed at our group directories, just do the following:
 
 ```sh
-$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
+$ /idiap/group/torch5spro/nightlies/last/bob/linux-x86_64-release/bin/python
 Python 2.6.5 (r265:79063, Apr 16 2010, 13:57:41) 
 [GCC 4.4.3] on linux2
 Type "help", "copyright", "credits" or "license" for more information.
@@ -44,14 +44,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 You can also use `IPython` if you prefer (this is recommended for beginners). [IPython](http://ipython.org) offers automatic TAB completion and an interactive plotting environment (thanks to [Matplotlib](http://matplotlib.sourceforge.net/)): 
 
 ```sh
-$ /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/ipython
+$ /idiap/group/torch5spro/nightlies/last/bob/linux-x86_64-release/bin/ipython
 ...
 ```
 
 You can create self configured python scripts with this simple framework:
 
 ```python
-#!/usr/bin/env /idiap/group/torch5spro/nightlies/last/install/linux-x86_64-release/bin/python
+#!/usr/bin/env /idiap/group/torch5spro/nightlies/last/bob/linux-x86_64-release/bin/python
 
 import bob
 print bob.version
