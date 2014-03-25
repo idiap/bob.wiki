@@ -11,7 +11,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
     <th>Version</th>
     <th>Popularity</th>
     <th>Author</th>
-    <th>Description</th>
+    <th width="30%">Description</th>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/bob.example.faceverify">bob.example.faceverify</a></td>
@@ -106,7 +106,7 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
   </tr>
   <tr>
     <td>xbob.db.fir</td>
-    <td colspan="3">Preliminary announcement</td>
+    <td colspan="4">Preliminary announcement</td>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/xbob.db.frgc">xbob.db.frgc</a></td>
