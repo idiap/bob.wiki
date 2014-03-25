@@ -10,8 +10,8 @@ To create your own, you should follow [the instructions here](http://www.idiap.c
     <th>Package</th>
     <th>Version</th>
     <th>Popularity</th>
-    <th width="10%">Author</th>
-    <th width="20%">Description</th>
+    <th width="15%">Author</th>
+    <th width="30%">Description</th>
   </tr>
   <tr>
     <td><a href="http://pypi.python.org/pypi/bob.example.faceverify">bob.example.faceverify</a></td>
