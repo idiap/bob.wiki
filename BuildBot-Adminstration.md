@@ -78,6 +78,7 @@ If you need to add a new client to the build infrastructure, here are the steps 
         if (( ${running} == 0 )); then
           echo "Starting buildbot slave (was not running)..."
           cd $(dirname $0)
+          rm -f twistd.pid
           twistd --no_save -y <path to your buildbot.tac file>
           echo "I hope the bot was re-started... Not checking ;-)"
         else
@@ -85,11 +86,11 @@ If you need to add a new client to the build infrastructure, here are the steps 
         fi
         ```
 
-        This script can be run every 5 minutes with these crontab lines (no mails will be sent):
+        This script can be run when the machine restarts with these crontab lines (no mails will be sent):
 
         ```sh
         MAILTO=""
-        00-59/5 * * * * <path to your shell script>
+        @reboot <path to your shell script>
         ```
         
     2. On a Mac OSX machine you need to setup launchd as defined here: http://trac.buildbot.net/wiki/UsingLaunchd. This is an example plist file for `launchd` we use at Idiap (based on MacPort standard directories):
@@ -165,6 +166,7 @@ running=$(ps awwwux | grep twistd | grep python | wc -l)
 if (( ${running} == 0 )); then
   echo "Starting buildbot slave (was not running)..."
   cd $(dirname $0)
+  rm -f twistd.pid
   export GIT_SSH=the_above_script.sh
   twistd --no_save -y <path to your buildbot.tac file>
   echo "I hope the bot was re-started... Not checking ;-)"
