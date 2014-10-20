@@ -71,15 +71,15 @@ $ sudo port install py27-matplotlib +webagg
 Please, also make sure Bob is compiled with the same compiler that compiled your Python distribution. If you, for example, changed the default system compiler to a MacPorts compiler, reset it **before `port install bob`**. Here is our setup, for your reference:
 
 ```
->> which clang
->> /usr/bin/clang
->> clang -v
+$ which clang
+/usr/bin/clang
+$ clang -v
 Apple LLVM version 5.1 (clang-503.0.40) (based on LLVM 3.4svn)
 Target: x86_64-apple-darwin13.1.0
 Thread model: posix
->> which python
->> /usr/bin/python
-[beatmacosx1- 8:55] ~ >> python
+$ which python
+/usr/bin/python
+$ python
 Python 2.7.8 (default, Jul 13 2014, 17:11:32)
 [GCC 4.2.1 Compatible Apple LLVM 5.1 (clang-503.0.40)] on darwin
 Type "help", "copyright", "credits" or "license" for more information.
