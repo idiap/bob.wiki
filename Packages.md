@@ -70,7 +70,7 @@ $ sudo port install py27-matplotlib +webagg
 
 Please, also make sure Bob is compiled with the same compiler that compiled your Python distribution. If you, for example, changed the default system compiler to a MacPorts compiler, reset it **before `port install bob`**. Here is our setup, for your reference:
 
-```
+```sh
 $ which clang
 /usr/bin/clang
 $ clang -v
