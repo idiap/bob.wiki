@@ -72,13 +72,13 @@ Please, also make sure Bob is compiled with the same compiler that compiled your
 
 ```sh
 $ which clang
-/usr/bin/clang
+/usr/bin/clang #we use the default system compiler
 $ clang -v
 Apple LLVM version 5.1 (clang-503.0.40) (based on LLVM 3.4svn)
 Target: x86_64-apple-darwin13.1.0
 Thread model: posix
 $ which python
-/usr/bin/python
+/opt/local/bin/python #python comes from macports
 $ python
 Python 2.7.8 (default, Jul 13 2014, 17:11:32)
 [GCC 4.2.1 Compatible Apple LLVM 5.1 (clang-503.0.40)] on darwin
