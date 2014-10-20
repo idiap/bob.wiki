@@ -68,6 +68,24 @@ In case you are experiencing trouble with a missing depency to the python packag
 $ sudo port install py27-matplotlib +webagg
 ```
 
+Please, also make sure Bob is compiled with the same compiler that compiled your Python distribution. If you, for example, changed the default system compiler to a MacPorts compiler, reset it **before `port install bob`**. Here is our setup, for your reference:
+
+```
+>> which clang
+>> /usr/bin/clang
+>> clang -v
+Apple LLVM version 5.1 (clang-503.0.40) (based on LLVM 3.4svn)
+Target: x86_64-apple-darwin13.1.0
+Thread model: posix
+>> which python
+>> /usr/bin/python
+[beatmacosx1- 8:55] ~ >> python
+Python 2.7.8 (default, Jul 13 2014, 17:11:32)
+[GCC 4.2.1 Compatible Apple LLVM 5.1 (clang-503.0.40)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 
+```
+
 # Arch Linux
 
 The easiest way to build for Arch Linux is to use the PKGBUILD files in the [bob.arch](https://github.com/pgarner/bob.arch) package, by Phil Garner. Once that package has
