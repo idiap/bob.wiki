@@ -68,7 +68,7 @@ In case you are experiencing trouble with a missing depency to the python packag
 $ sudo port install py27-matplotlib +webagg
 ```
 
-Please, also make sure Bob is compiled with the same compiler that compiled your Python distribution. If you, for example, changed the default system compiler to a MacPorts compiler, reset it **before `port install bob`**. Unfortunately, the application binary interface (ABI) between different possible OSX/MacPorts compilers is not always compatible. The most notable case happens with `std::string` (`libstdc++`, the GNU C++ library implementation and `libc++`, the version distributed by clang are implemented differently). If you start observing import crashes, double-check all seems alright (more information [at this MacPorts wiki](https://trac.macports.org/wiki/UsingTheRightCompiler). Here is our setup, for your reference:
+Please, also make sure Bob is compiled with the same compiler that compiled your Python distribution. If you, for example, changed the default system compiler to a MacPorts compiler, reset it **before `port install bob`**. Unfortunately, the application binary interface (ABI) between different possible OSX/MacPorts compilers is not always compatible. The most notable case happens with `std::string` (`libstdc++`, the GNU C++ library implementation and `libc++`, the version distributed by clang are implemented differently). If you start observing import crashes, double-check all seems alright (more information [at this MacPorts wiki](https://trac.macports.org/wiki/UsingTheRightCompiler)). Here is our setup, for your reference:
 
 ```sh
 $ which clang
