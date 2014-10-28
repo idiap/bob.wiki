@@ -43,8 +43,8 @@ be fetched automatically from PyPI otherwise.
 Library | Min. Version | License | Notes
 --------| ------------ | ------- | -----
 [NumPy](http://numpy.scipy.org) | 1.3 | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required by all packages. If not installed natively on your machine, may not correctly use *optimized* LaPACK or BLAS implementations. Consequently, `bob.math` will *not* either.
-[SciPy](http://www.scipy.org) | 0.7? | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required at least by `bob.ap`, `bob.learn.boosting`, `bob.ip.optflow.hornschunk` and `facereclib` |
-[Matplotlib](http://matplotlib.sourceforge.net) | 0.99 | Based on [Python-2.0](http://www.opensource.org/licenses/Python-2.0) | Required for plotting |
+[SciPy](http://www.scipy.org) | 0.7? | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required at least by `bob.ap`, `bob.learn.boosting`, `bob.ip.optflow.hornschunk` and `facereclib`
+[Matplotlib](http://matplotlib.sourceforge.net) | 0.99 | Based on [Python-2.0](http://www.opensource.org/licenses/Python-2.0) | Required for plotting
 [SQLAlchemy](http://www.sqlalchemy.org/) | 0.5 | [MIT](http://www.opensource.org/licenses/MIT) | Required by all database accessor packages (i.e., any that starts with `bob.db`)
 [nose](http://nose.readthedocs.org) | 1.0? | [LGPL-2.1](http://www.opensource.org/licenses/LGPL-2.1) | For unit testing, on all packages
 [Sphinx](http://sphinx.pocoo.org) | 0.6 | [BSD-2-Clause](http://www.opensource.org/licenses/BSD-2-Clause) | Required by all packages (documentation generation)
