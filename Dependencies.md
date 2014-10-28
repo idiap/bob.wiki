@@ -2,12 +2,12 @@ This wiki page describes software dependencies required by Bob's compilation
 **and** runtime. Furthermore, for each supported operating system, you'll find
 detailed instructions on how to install all the equivalent software packages.
 
-Note we keep here a comprehensive list of *all* packages you may need to
-compile most of the available Bob packages. You may not need all this software
-for special deployments. You should choose whatever suits you best.  If you
-have problems or would like to report a success story, please use our [mailing
-list](https://groups.google.com/forum/?fromgroups#!forum/bob-devel) for
-discussions.
+> Note we keep here a comprehensive list of *all* packages you may need to
+> compile most of the available Bob packages. You may not need all this software
+> for special deployments. You should choose whatever suits you best.  If you
+> have problems or would like to report a success story, please use our [mailing
+> list](https://groups.google.com/forum/?fromgroups#!forum/bob-devel) for
+> discussions.
 
 # Required software
 
