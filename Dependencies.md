@@ -42,7 +42,6 @@ be fetched automatically from PyPI otherwise.
 
 Library | Min. Version | License | Notes
 --------| ------------ | ------- | -----
-
 [NumPy](http://numpy.scipy.org) | 1.3 | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required by all packages. If not installed natively on your machine, may not correctly use *optimized* LaPACK or BLAS implementations. Consequently, `bob.math` will *not* either.
 [SciPy](http://www.scipy.org) | 0.7? | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required at least by `bob.ap`, `bob.learn.boosting`, `bob.ip.optflow.hornschunk` and `facereclib` |
 [Matplotlib](http://matplotlib.sourceforge.net) | 0.99 | Based on [Python-2.0](http://www.opensource.org/licenses/Python-2.0) | Required for plotting |
