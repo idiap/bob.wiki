@@ -1,13 +1,13 @@
-This wiki page describes how to install dependencies required by Bob's
-compilation **and** runtime. For each supported environment, you'll find
-instructions on how to install required software. Note we keep here a
-comprehensive list of *all* packages you may need to compile most of the
-available Bob packages. You may not need all this software for special
-deployments. You should choose whatever suits you best.
+This wiki page describes software dependencies required by Bob's compilation
+**and** runtime. Furthermore, for each supported operating system, you'll find
+detailed instructions on how to install all the equivalent software packages.
 
-If you have problems or would like to report a success story, please use our
-[mailing list](https://groups.google.com/forum/?fromgroups#!forum/bob-devel)
-for discussions.
+Note we keep here a comprehensive list of *all* packages you may need to
+compile most of the available Bob packages. You may not need all this software
+for special deployments. You should choose whatever suits you best.  If you
+have problems or would like to report a success story, please use our [mailing
+list](https://groups.google.com/forum/?fromgroups#!forum/bob-devel) for
+discussions.
 
 # Required software
 
@@ -31,126 +31,126 @@ Bob packages:
 </tr>
 
 <tr>
-  <td><a href="http://www.oonumerics.org/blitz">Blitz++</a></td>
+  <td>[Blitz++](http://www.oonumerics.org/blitz)</td>
   <td>0.10</td>
-  <td><a href="http://www.opensource.org/licenses/Artistic-2.0">Artistic-2.0</a> or LGPLv3+ or GPLv3+</td>
+  <td>[Artistic-2.0](http://www.opensource.org/licenses/Artistic-2.0) or LGPLv3+ or GPLv3+</td>
   <td>Required by all packages with C/C++ bindings</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.netlib.org/lapack">Lapack</a></td>
+  <td>[Lapack](http://www.netlib.org/lapack)</td>
   <td>any</td>
   <td>BSD-style</td>
-  <td>Required by <code>bob.math</code></td>
+  <td>Required by `bob.math`</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.python.org">Python</a></td>
+  <td>[Python](http://www.python.org)</td>
   <td>2.5</td>
-  <td><a href="http://www.opensource.org/licenses/Python-2.0">Python-2.0</a></td>
+  <td>[Python-2.0](http://www.opensource.org/licenses/Python-2.0)</td>
   <td>Required by all packages</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.boost.org">Boost</a></td>
+  <td>[Boost](http://www.boost.org)</td>
   <td>1.34</td>
-  <td><a href="http://www.opensource.org/licenses/BSL-1.0">BSL-1.0</a></td>
+  <td>[BSL-1.0](http://www.opensource.org/licenses/BSL-1.0)</td>
   <td>Required by all packages with C/C++ bindings</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.fftw.org/">fftw</a></td>
+  <td>[fftw](http://www.fftw.org/)</td>
   <td>3.0?</td>
-  <td><a href="http://www.opensource.org/licenses/GPL-2.0">GPL-2.0</a> or later (also commercial)</td>
-  <td>Required by <code>bob.sp</code></td>
+  <td>[GPL-2.0](http://www.opensource.org/licenses/GPL-2.0) or later (also commercial)</td>
+  <td>Required by `bob.sp`</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.hdfgroup.org/HDF5">HDF5</a></td>
+  <td>[HDF5](http://www.hdfgroup.org/HDF5)</td>
   <td>1.8.4</td>
-  <td><a href="ftp://ftp.hdfgroup.org/HDF5/current/src/unpacked/COPYING">HDF5 License</a> (BSD-like, 5 clauses)</td>
-  <td>Required by all I/O operations (direct or indirect dependencies to <code>bob.io.base</code>)</td>
+  <td>[HDF5 License](ftp://ftp.hdfgroup.org/HDF5/current/src/unpacked/COPYING) (BSD-like, 5 clauses)</td>
+  <td>Required by all I/O operations (direct or indirect dependencies to `bob.io.base`)</td>
 </tr>
 
 <tr>
-  <td><a href="http://libpng.org/pub/png/libpng.html">libpng</a></td>
+  <td>[libpng](http://libpng.org/pub/png/libpng.html)</td>
   <td>1.2.42?</td>
-  <td><a href="http://www.libpng.org/pub/png/src/libpng-LICENSE.txt">libpng license</a></td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
+  <td>[libpng license](http://www.libpng.org/pub/png/src/libpng-LICENSE.txt)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on `bob.io.image`)</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.remotesensing.org/libtiff/">libtiff</a></td>
+  <td>[libtiff](http://www.remotesensing.org/libtiff/)</td>
   <td>3.9.2</td>
   <td>BSD-style</td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on `bob.io.image`)</td>
 </tr>
 
 <tr>
-  <td><a href="http://giflib.sourceforge.net/">giflib</a></td>
+  <td>[giflib](http://giflib.sourceforge.net/)</td>
   <td>4.1.6-9</td>
-  <td><a href="http://www.opensource.org/licenses/MIT">MIT</a></td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
+  <td>[MIT](http://www.opensource.org/licenses/MIT)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on `bob.io.image`)</td>
 </tr>
 
 <tr>
-  <td><a href="http://libjpeg.sourceforge.net/">libjpeg</a></td>
+  <td>[libjpeg](http://libjpeg.sourceforge.net/)</td>
   <td>6.2?</td>
-  <td><a href="http://www.opensource.org/licenses/GPL-2.0">GPL-2.0</a> or later (also commercial)</td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
+  <td>[GPL-2.0](http://www.opensource.org/licenses/GPL-2.0) or later (also commercial)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on `bob.io.image`)</td>
 </tr>
 
 <tr>
-  <td><a href="http://netpbm.sourceforge.net/doc/libnetpbm.html">libnetpbm</a></td>
+  <td>[libnetpbm](http://netpbm.sourceforge.net/doc/libnetpbm.html)</td>
   <td>10.0?</td>
-  <td><a href="http://www.opensource.org/licenses/MIT">MIT</a></td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
+  <td>[MIT](http://www.opensource.org/licenses/MIT)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on `bob.io.image`)</td>
 </tr>
 
 <tr>
-  <td><a href="http://ffmpeg.org">FFMpeg</a> or <a href="http://libav.org">libAV</a></td>
+  <td>[FFMpeg](http://ffmpeg.org) or [libAV](http://libav.org)</td>
   <td>0.5 (ffmpeg) or 0.8 (libav)</td>
-  <td><a href="http://www.opensource.org/licenses/LGPL-2.1">LGPL-2.1</a> or later, or <a href="http://www.opensource.org/licenses/GPL-2.0">GPL-2.0</a> or later</td>
-  <td>Required by all packages that do video I/O and manipulation (depend directly or indirectly on <code>bob.io.video</code>)</td>
+  <td>[LGPL-2.1](http://www.opensource.org/licenses/LGPL-2.1) or later, or [GPL-2.0](http://www.opensource.org/licenses/GPL-2.0) or later</td>
+  <td>Required by all packages that do video I/O and manipulation (depend directly or indirectly on `bob.io.video`)</td>
 </tr>
 
 <tr>
-  <td><a href="http://matio.sourceforge.net">MatIO</a></td>
+  <td>[MatIO](http://matio.sourceforge.net)</td>
   <td>1.3.3?</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-2-Clause">BSD-2-Clause</a></td>
-  <td>Required by all packages that do Matlab I/O and manipulation (depend directly or indirectly on <code>bob.io.matlab</code>)</td>
+  <td>[BSD-2-Clause](http://www.opensource.org/licenses/BSD-2-Clause)</td>
+  <td>Required by all packages that do Matlab I/O and manipulation (depend directly or indirectly on `bob.io.matlab`)</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.vlfeat.org/">VLFeat</a></td>
+  <td>[VLFeat](http://www.vlfeat.org/)</td>
   <td>0.9.14</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-2-Clause">BSD-2-Clause</a></td>
-  <td>Required by <code>bob.ip.base</code> and all dependents</td>
+  <td>[BSD-2-Clause](http://www.opensource.org/licenses/BSD-2-Clause)</td>
+  <td>Required by `bob.ip.base` and all dependents</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.csie.ntu.edu.tw/~cjlin/libsvm/">LIBSVM</a></td>
+  <td>[LIBSVM](http://www.csie.ntu.edu.tw/~cjlin/libsvm/)</td>
   <td>2.89+</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
-  <td>Required by <code>bob.learn.libsvm</code> and all dependents</td>
+  <td>[BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause)</td>
+  <td>Required by `bob.learn.libsvm` and all dependents</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.cmake.org">CMake</a></td>
+  <td>[CMake](http://www.cmake.org)</td>
   <td>2.8</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
+  <td>[BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause)</td>
   <td>Required by all packages with C/C++ bindings</td>
 </tr>
 
 <tr>
-  <td><a href="http://savannah.nongnu.org/projects/dvipng/">Dvipng</a></td>
+  <td>[Dvipng](http://savannah.nongnu.org/projects/dvipng/)</td>
   <td>1.12?</td>
-  <td><a href="http://www.opensource.org/licenses/GPL-3.0">GPL-3.0</a></td>
+  <td>[GPL-3.0](http://www.opensource.org/licenses/GPL-3.0)</td>
   <td>Required by all packages (documentation generation)</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.latex-project.org/">LaTeX</a></td>
+  <td>[LaTeX](http://www.latex-project.org/)</td>
   <td>any</td>
   <td>?</td>
   <td>Required by all packages (documentation generation). You will also need
@@ -173,74 +173,68 @@ be fetched automatically from PyPI otherwise.
 </tr>
 
 <tr>
-  <td><a href="http://numpy.scipy.org">NumPy</a></td>
+  <td>[NumPy](http://numpy.scipy.org)</td>
   <td>1.3</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
+  <td>[BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause)</td>
   <td>Required by all packages. If not installed natively on your machine, may
   not correctly use *optimized* LaPACK or BLAS implementations. Consequently,
-  <code>bob.math</code> won't either.</td>
+  `bob.math` will *not* either.</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.scipy.org">SciPy</a></td>
+  <td>[SciPy](http://www.scipy.org)</td>
   <td>0.7?</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
-  <td>Required at least by <code>bob.ap</code>, <code>bob.learn.boosting</code>, <code>bob.ip.optflow.hornschunk</code> and <code>facereclib</code></td>
+  <td>[BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause)</td>
+  <td>Required at least by `bob.ap`, `bob.learn.boosting`, `bob.ip.optflow.hornschunk` and `facereclib`</td>
 </tr>
 
 <tr>
-  <td><a href="http://matplotlib.sourceforge.net">Matplotlib</a></td>
+  <td>[Matplotlib](http://matplotlib.sourceforge.net)</td>
   <td>0.99</td>
-  <td>Based on <a href="http://www.opensource.org/licenses/Python-2.0">Python-2.0</a></td>
+  <td>Based on [Python-2.0](http://www.opensource.org/licenses/Python-2.0)</td>
   <td>Required for plotting</td>
 </tr>
 
 <tr>
-  <td><a href="http://www.sqlalchemy.org/">SQLAlchemy</a></td>
+  <td>[SQLAlchemy](http://www.sqlalchemy.org/)</td>
   <td>0.5</td>
-  <td><a href="http://www.opensource.org/licenses/MIT">MIT</a></td>
+  <td>[MIT](http://www.opensource.org/licenses/MIT)</td>
   <td>Required by all database accessor packages (i.e., any that starts with
-  <code>bob.db</code>)</td>
+  `bob.db`)</td>
 </tr>
 
 <tr>
-  <td><a href="http://code.google.com/p/argparse/">argparse</a></td>
-  <td>1.2</td>
-  <td><a href="http://www.opensource.org/licenses/Python-2.0">Python-2.0</a></td>
-</tr>
-
-<tr>
-  <td><a href="http://nose.readthedocs.org">nose</a></td>
+  <td>[nose](http://nose.readthedocs.org)</td>
   <td>1.0?</td>
-  <td><a href="http://www.opensource.org/licenses/LGPL-2.1">LGPL-2.1</a></td>
+  <td>[LGPL-2.1](http://www.opensource.org/licenses/LGPL-2.1)</td>
+  <td>For unit testing, on all packages</td>
 </tr>
 
 <tr>
-  <td><a href="http://sphinx.pocoo.org">Sphinx</a></td>
+  <td>[Sphinx](http://sphinx.pocoo.org)</td>
   <td>0.6</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-2-Clause">BSD-2-Clause</a></td>
+  <td>[BSD-2-Clause](http://www.opensource.org/licenses/BSD-2-Clause)</td>
   <td>Required by all packages (documentation generation)</td>
 </tr>
 
 <tr>
-  <td><a href="http://trac.edgewall.org/wiki/setuptools">Setuptools</a></td>
+  <td>[Setuptools](http://trac.edgewall.org/wiki/setuptools)</td>
   <td>any</td>
-  <td><a href="http://www.opensource.org/licenses/Python-2.0">Python-2.0</a></td>
+  <td>[Python-2.0](http://www.opensource.org/licenses/Python-2.0)</td>
   <td>Required by all packages (documentation generation)</td>
 </tr>
 
 <tr>
-  <td><a href="http://python-pillow.github.io/">Pillow</a></td>
+  <td>[Pillow](http://python-pillow.github.io/)</td>
   <td>1.7.x?</td>
   <td>BSD-like</td>
-  <td>Required by at least <code>bob.io.video</code> and
-  <code>bob.ip.optflow.liu</code></td>
+  <td>Required by at least `bob.io.video` and `bob.ip.optflow.liu`</td>
 </tr>
 
 <tr>
-  <td><a href="http://ipython.scipy.org">IPython</a></td>
+  <td>[IPython](http://ipython.scipy.org)</td>
   <td>any</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
+  <td>[BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause)</td>
   <td>Recommended as interactive prompt</td>
 </tr>
 
@@ -248,57 +242,42 @@ be fetched automatically from PyPI otherwise.
 
 # Ubuntu
 
-We provide [Ubuntu packages](https://launchpad.net/~biometrics/+archive/bob) through its launchpad platform. To install the
-packages you will **need administration rights** to your machine. Then:
+In a single command, install all of the above software stack:
 
 ```sh
 $ sudo add-apt-repository ppa:biometrics/bob
 $ sudo apt-get update
-$ sudo apt-get install bob
+$ sudo apt-get install git-core cmake python-dev python-support python-numpy python-argparse python-scipy python-matplotlib python-sqlalchemy liblapack-dev libatlas-base-dev libblitz1-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev python-sphinx dvipng python-nose python-setuptools python-imaging ipython python-ipdb
 ```
 
-We recommend you keep accessing [our website](http://idiap.github.com/bob/) for the manuals, but if you
-would like to keep them close, just install the `bob-doc` package:
+Use the native Python interpreter to install Bob packages.
 
-```sh
-$ sudo apt-get install bob-doc
-```
-
-If you intend to develop your own extensions that are based on Bob, you should also install the development files:
-
-```sh
-$ sudo apt-get install bob-dev
-```
-
-## Upgrading Bob's Ubuntu installation
-
-Just do the following, once you know a new release is out:
-
-```sh
-$ sudo apt-get update
-$ sudo apt-get upgrade
-```
+> On recent versions of Ubuntu, it is also possible to install Python 3
+> packages and an interpreter. Bob packages should compile fine with those
+> as well. In this case, make sure to use `python3` as the interpreter when
+> building Bob packages.
 
 # Mac OSX
 
-Bob is now an [official MacPorts port](http://www.macports.org/ports.php?by=name&substr=bob). After going through the [installation of MacPorts](), just do:
+In a single command, install all of the above software stack using MacPorts:
 
 ```sh
-$ sudo port install bob +python27
+$ sudo port install git-core cmake blitz ffmpeg python27 py27-numpy -atlas matio jpeg netpbm libpng tiff giflib py27-ipython py27-ipdb py27-matplotlib py27-sphinx texlive-latex-extra texlive-fonts-recommended hdf5-18 boost +python27 py27-scipy +no_atlas fftw-3 vlfeat libsvm +python27 +tools dvipng py27-sqlalchemy py27-nose py27-pillow py27-setuptools
 ```
 
-## Upgrading Bob's OSX installation
-
-Just do the following, once you know a new release is out:
-
-```sh
-$ sudo port selfupdate
-$ sudo port upgrade bob
-```
+> You may change the command-line above to install any version of Python you
+> wish to work with. Just make sure you select the default Python interpreter
+> using `port select python ...`.
 
 ## Caveats
 
-Bob is dependent on `Boost.Python` and it needs to be compiled with the same Python variant as the one for the `Boost` port. If you find incompatibilities between your selected python variant and Boost's, try finding out which variant Boost was installed with and match Bob's to that one or vice-versa. You can find which variant of Boost is installed like this:
+Bob 2.x is mostly `Boost.Python` free, except for `bob.learn.misc`, which has
+still not been fully ported into the new framewokr. In case you need to use
+that package, make sure it is compiled with the same Python variant as the one
+for the `Boost` port. If you find incompatibilities between your selected
+python variant and Boost's, try finding out which variant Boost was installed
+with and match `bob.learn.misc` to that one or vice-versa. You can find which
+variant of Boost is installed like this:
 
 ```sh
 $ port installed boost
@@ -306,13 +285,27 @@ The following ports are currently installed:
   boost @1.51.0_0+python27 (active)
 ```
 
-In case you are experiencing trouble with a missing depency to the python package called Tornado, please reinstall matplotlib with the webagg variant. There is a [packaging bug with matplotlib on macports](https://trac.macports.org/ticket/40134) we are currently tracking. For the time being, execute the following sequence of commands:
+In case you are experiencing trouble with a missing depency to the python
+package called Tornado, please reinstall matplotlib with the webagg variant.
+There is a [packaging bug with matplotlib on
+macports](https://trac.macports.org/ticket/40134) we are currently tracking.
+For the time being, execute the following sequence of commands:
 
 ```sh
 $ sudo port install py27-matplotlib +webagg
 ```
 
-Please, also make sure Bob is compiled with the same compiler that compiled your Python distribution. If you, for example, changed the default system compiler to a MacPorts compiler, reset it **before `port install bob`**. Unfortunately, the application binary interface (ABI) between different possible OSX/MacPorts compilers is not always compatible. The most notable case happens with `std::string` (`libstdc++`, the GNU C++ library implementation and `libc++`, the version distributed by clang are implemented differently). If you start observing import crashes, double-check all seems alright (more information [at this MacPorts wiki](https://trac.macports.org/wiki/UsingTheRightCompiler)). Here is our setup, for your reference:
+Please, also make sure Bob is compiled with the same compiler that compiled
+your Python distribution. If you, for example, changed the default system
+compiler to a MacPorts compiler, reset it **before `port install bob`**.
+Unfortunately, the application binary interface (ABI) between different
+possible OSX/MacPorts compilers is not always compatible. The most notable case
+happens with `std::string` (`libstdc++`, the GNU C++ library implementation and
+`libc++`, the version distributed by clang are implemented differently). If you
+start observing import crashes, double-check all seems alright (more
+information [at this MacPorts
+wiki](https://trac.macports.org/wiki/UsingTheRightCompiler)). Here is our
+setup, for your reference:
 
 ```sh
 $ which clang
@@ -329,30 +322,3 @@ Python 2.7.8 (default, Jul 13 2014, 17:11:32)
 Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
-
-# Arch Linux
-
-The easiest way to build for Arch Linux is to use the PKGBUILD files in the [bob.arch](https://github.com/pgarner/bob.arch) package, by Phil Garner. Once that package has
-been downloaded to a local directory, just do:
-
-```sh
-makepkg
-```
-
-inside the `bob-git` directory. That will tell you which packages are missing. Any missing packages can be installed using:
-
-```sh
-yaourt -S <package names>
-```
-
-Repeat this procedure until Bob builds correctly.  When built, install the package using
-
-```sh
-pacman -U bob-git-*.pkg.tar.xz
-```
-
-The same caveat as the other distributions regarding root permissions applies.
-
-# Xubuntu virtual machines
-
-If you don't have any of the operating systems mentioned above, you could consider using our Xubuntu virtual machines with bob-preinstalled. They are available [here](http://www.idiap.ch/software/bob/images) and can be successfully used with [VirtualBox](https://www.virtualbox.org/).
