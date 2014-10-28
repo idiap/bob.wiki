@@ -40,7 +40,7 @@ Bob packages:
   <td><a href="http://www.netlib.org/lapack">Lapack</a></td>
   <td>any</td>
   <td>BSD-style</td>
-  <td>Required by <pre>bob.math</pre></td>
+  <td>Required by <code>bob.math</code></td>
 </tr>
 
 <tr>
@@ -68,7 +68,7 @@ Bob packages:
   <td><a href="http://www.scipy.org">SciPy</a></td>
   <td>0.7?</td>
   <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
-  <td>Required at least by <pre>bob.ap</pre>, <pre>bob.learn.boosting</pre>, <pre>bob.ip.optflow.hornschunk</pre> and <pre>facereclib</pre></td>
+  <td>Required at least by <code>bob.ap</code>, <code>bob.learn.boosting</code>, <code>bob.ip.optflow.hornschunk</code> and <code>facereclib</code></td>
 </tr>
 
 <tr>
@@ -82,7 +82,7 @@ Bob packages:
   <td><a href="http://www.fftw.org/">fftw</a></td>
   <td>3.0?</td>
   <td><a href="http://www.opensource.org/licenses/GPL-2.0">GPL-2.0</a> or later (also commercial)</td>
-  <td>Required by <pre>bob.sp</pre></td>
+  <td>Required by <code>bob.sp</code></td>
 </tr>
 
 <tr>
@@ -90,14 +90,14 @@ Bob packages:
   <td>0.5</td>
   <td><a href="http://www.opensource.org/licenses/MIT">MIT</a></td>
   <td>Required by all database accessor packages (i.e., any that starts with
-  <pre>bob.db</pre>)</td>
+  <code>bob.db</code>)</td>
 </tr>
 
 <tr>
   <td><a href="http://www.hdfgroup.org/HDF5">HDF5</a></td>
   <td>1.8.4</td>
   <td><a href="ftp://ftp.hdfgroup.org/HDF5/current/src/unpacked/COPYING">HDF5 License</a> (BSD-like, 5 clauses)</td>
-  <td>Required by all I/O operations (direct or indirect dependencies to <pre>bob.io.base</pre>)</td>
+  <td>Required by all I/O operations (direct or indirect dependencies to <code>bob.io.base</code>)</td>
 </tr>
 
 <tr>
@@ -116,63 +116,63 @@ Bob packages:
   <td><a href="http://libpng.org/pub/png/libpng.html">libpng</a></td>
   <td>1.2.42?</td>
   <td><a href="http://www.libpng.org/pub/png/src/libpng-LICENSE.txt">libpng license</a></td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <pre>bob.io.image</pre>)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
 </tr>
 
 <tr>
   <td><a href="http://www.remotesensing.org/libtiff/">libtiff</a></td>
   <td>3.9.2</td>
   <td>BSD-style</td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <pre>bob.io.image</pre>)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
 </tr>
 
 <tr>
   <td><a href="http://giflib.sourceforge.net/">giflib</a></td>
   <td>4.1.6-9</td>
   <td><a href="http://www.opensource.org/licenses/MIT">MIT</a></td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <pre>bob.io.image</pre>)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
 </tr>
 
 <tr>
   <td><a href="http://libjpeg.sourceforge.net/">libjpeg</a></td>
   <td>6.2?</td>
   <td><a href="http://www.opensource.org/licenses/GPL-2.0">GPL-2.0</a> or later (also commercial)</td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <pre>bob.io.image</pre>)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
 </tr>
 
 <tr>
   <td><a href="http://netpbm.sourceforge.net/doc/libnetpbm.html">libnetpbm</a></td>
   <td>10.0?</td>
   <td><a href="http://www.opensource.org/licenses/MIT">MIT</a></td>
-  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <pre>bob.io.image</pre>)</td>
+  <td>Required by all packages that do image I/O and manipulation (depend directly or indirectly on <code>bob.io.image</code>)</td>
 </tr>
 
 <tr>
   <td><a href="http://ffmpeg.org">FFMpeg</a> or <a href="http://libav.org">libAV</a></td>
   <td>0.5 (ffmpeg) or 0.8 (libav)</td>
   <td><a href="http://www.opensource.org/licenses/LGPL-2.1">LGPL-2.1</a> or later, or <a href="http://www.opensource.org/licenses/GPL-2.0">GPL-2.0</a> or later</td>
-  <td>Required by all packages that do video I/O and manipulation (depend directly or indirectly on <pre>bob.io.video</pre>)</td>
+  <td>Required by all packages that do video I/O and manipulation (depend directly or indirectly on <code>bob.io.video</code>)</td>
 </tr>
 
 <tr>
   <td><a href="http://matio.sourceforge.net">MatIO</a></td>
   <td>1.3.3?</td>
   <td><a href="http://www.opensource.org/licenses/BSD-2-Clause">BSD-2-Clause</a></td>
-  <td>Required by all packages that do Matlab I/O and manipulation (depend directly or indirectly on <pre>bob.io.matlab</pre>)</td>
+  <td>Required by all packages that do Matlab I/O and manipulation (depend directly or indirectly on <code>bob.io.matlab</code>)</td>
 </tr>
 
 <tr>
   <td><a href="http://www.vlfeat.org/">VLFeat</a></td>
   <td>0.9.14</td>
   <td><a href="http://www.opensource.org/licenses/BSD-2-Clause">BSD-2-Clause</a></td>
-  <td>Required by <pre>bob.ip.base</pre> and all dependents</td>
+  <td>Required by <code>bob.ip.base</code> and all dependents</td>
 </tr>
 
 <tr>
   <td><a href="http://www.csie.ntu.edu.tw/~cjlin/libsvm/">LIBSVM</a></td>
   <td>2.89+</td>
   <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
-  <td>Required by <pre>bob.learn.libsvm</pre> and all dependents</td>
+  <td>Required by <code>bob.learn.libsvm</code> and all dependents</td>
 </tr>
 
 <tr>
@@ -207,8 +207,8 @@ Bob packages:
   <td><a href="http://python-pillow.github.io/">Pillow</a></td>
   <td>1.7.x?</td>
   <td>BSD-like</td>
-  <td>Required by at least <pre>bob.io.video</pre> and
-  <pre>bob.ip.optflow.liu</pre></td>
+  <td>Required by at least <code>bob.io.video</code> and
+  <code>bob.ip.optflow.liu</code></td>
 </tr>
 
 <tr>
