@@ -15,11 +15,12 @@ This is a list of basic software that must be installed on any machine using
 Bob packages:
 
 <table>
+
 <tr>
   <th>Library</th>
   <th>Min. Version</th>
   <th>License</th>
-  <th>Comments</th>
+  <th>Notes</th>
 </tr>
 
 <tr>
@@ -58,27 +59,6 @@ Bob packages:
 </tr>
 
 <tr>
-  <td><a href="http://numpy.scipy.org">NumPy</a></td>
-  <td>1.3</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
-  <td>Required by all packages</td>
-</tr>
-
-<tr>
-  <td><a href="http://www.scipy.org">SciPy</a></td>
-  <td>0.7?</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
-  <td>Required at least by <code>bob.ap</code>, <code>bob.learn.boosting</code>, <code>bob.ip.optflow.hornschunk</code> and <code>facereclib</code></td>
-</tr>
-
-<tr>
-  <td><a href="http://matplotlib.sourceforge.net">Matplotlib</a></td>
-  <td>0.99</td>
-  <td>Based on <a href="http://www.opensource.org/licenses/Python-2.0">Python-2.0</a></td>
-  <td>Required for plotting</td>
-</tr>
-
-<tr>
   <td><a href="http://www.fftw.org/">fftw</a></td>
   <td>3.0?</td>
   <td><a href="http://www.opensource.org/licenses/GPL-2.0">GPL-2.0</a> or later (also commercial)</td>
@@ -86,30 +66,10 @@ Bob packages:
 </tr>
 
 <tr>
-  <td><a href="http://www.sqlalchemy.org/">SQLAlchemy</a></td>
-  <td>0.5</td>
-  <td><a href="http://www.opensource.org/licenses/MIT">MIT</a></td>
-  <td>Required by all database accessor packages (i.e., any that starts with
-  <code>bob.db</code>)</td>
-</tr>
-
-<tr>
   <td><a href="http://www.hdfgroup.org/HDF5">HDF5</a></td>
   <td>1.8.4</td>
   <td><a href="ftp://ftp.hdfgroup.org/HDF5/current/src/unpacked/COPYING">HDF5 License</a> (BSD-like, 5 clauses)</td>
   <td>Required by all I/O operations (direct or indirect dependencies to <code>bob.io.base</code>)</td>
-</tr>
-
-<tr>
-  <td><a href="http://code.google.com/p/argparse/">argparse</a></td>
-  <td>1.2</td>
-  <td><a href="http://www.opensource.org/licenses/Python-2.0">Python-2.0</a></td>
-</tr>
-
-<tr>
-  <td><a href="http://nose.readthedocs.org">nose</a></td>
-  <td>1.0?</td>
-  <td><a href="http://www.opensource.org/licenses/LGPL-2.1">LGPL-2.1</a></td>
 </tr>
 
 <tr>
@@ -183,16 +143,82 @@ Bob packages:
 </tr>
 
 <tr>
-  <td><a href="http://sphinx.pocoo.org">Sphinx</a></td>
-  <td>0.6</td>
-  <td><a href="http://www.opensource.org/licenses/BSD-2-Clause">BSD-2-Clause</a></td>
+  <td><a href="http://savannah.nongnu.org/projects/dvipng/">Dvipng</a></td>
+  <td>1.12?</td>
+  <td><a href="http://www.opensource.org/licenses/GPL-3.0">GPL-3.0</a></td>
   <td>Required by all packages (documentation generation)</td>
 </tr>
 
 <tr>
-  <td><a href="http://savannah.nongnu.org/projects/dvipng/">Dvipng</a></td>
-  <td>1.12?</td>
-  <td><a href="http://www.opensource.org/licenses/GPL-3.0">GPL-3.0</a></td>
+  <td><a href="http://www.latex-project.org/">LaTeX</a></td>
+  <td>any</td>
+  <td>?</td>
+  <td>Required by all packages (documentation generation). You will also need
+  to install the Extra-Latex fonts package.</td>
+</tr>
+
+</table>
+
+Here is a list of Python packages software that is also used by Bob. It is not
+required that such software be installed at the moment you compile Bob. It will
+be fetched automatically from PyPI otherwise.
+
+<table>
+
+<tr>
+  <th>Library</th>
+  <th>Min. Version</th>
+  <th>License</th>
+  <th>Notes</th>
+</tr>
+
+<tr>
+  <td><a href="http://numpy.scipy.org">NumPy</a></td>
+  <td>1.3</td>
+  <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
+  <td>Required by all packages. If not installed natively on your machine, may
+  not correctly use *optimized* LaPACK or BLAS implementations. Consequently,
+  <code>bob.math</code> won't either.</td>
+</tr>
+
+<tr>
+  <td><a href="http://www.scipy.org">SciPy</a></td>
+  <td>0.7?</td>
+  <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
+  <td>Required at least by <code>bob.ap</code>, <code>bob.learn.boosting</code>, <code>bob.ip.optflow.hornschunk</code> and <code>facereclib</code></td>
+</tr>
+
+<tr>
+  <td><a href="http://matplotlib.sourceforge.net">Matplotlib</a></td>
+  <td>0.99</td>
+  <td>Based on <a href="http://www.opensource.org/licenses/Python-2.0">Python-2.0</a></td>
+  <td>Required for plotting</td>
+</tr>
+
+<tr>
+  <td><a href="http://www.sqlalchemy.org/">SQLAlchemy</a></td>
+  <td>0.5</td>
+  <td><a href="http://www.opensource.org/licenses/MIT">MIT</a></td>
+  <td>Required by all database accessor packages (i.e., any that starts with
+  <code>bob.db</code>)</td>
+</tr>
+
+<tr>
+  <td><a href="http://code.google.com/p/argparse/">argparse</a></td>
+  <td>1.2</td>
+  <td><a href="http://www.opensource.org/licenses/Python-2.0">Python-2.0</a></td>
+</tr>
+
+<tr>
+  <td><a href="http://nose.readthedocs.org">nose</a></td>
+  <td>1.0?</td>
+  <td><a href="http://www.opensource.org/licenses/LGPL-2.1">LGPL-2.1</a></td>
+</tr>
+
+<tr>
+  <td><a href="http://sphinx.pocoo.org">Sphinx</a></td>
+  <td>0.6</td>
+  <td><a href="http://www.opensource.org/licenses/BSD-2-Clause">BSD-2-Clause</a></td>
   <td>Required by all packages (documentation generation)</td>
 </tr>
 
@@ -216,13 +242,6 @@ Bob packages:
   <td>any</td>
   <td><a href="http://www.opensource.org/licenses/BSD-3-Clause">BSD-3-Clause</a></td>
   <td>Recommended as interactive prompt</td>
-</tr>
-
-<tr>
-  <td><a href="http://www.latex-project.org/">LaTeX</a></td>
-  <td>any</td>
-  <td>?</td>
-  <td>Required by all packages (documentation generation)</td>
 </tr>
 
 </table>
