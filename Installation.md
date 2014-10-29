@@ -1,6 +1,6 @@
 This wiki page generically describes how to install Bob packages on your
 machine. It assumes you have gone through our [list of
-dependencies](Dependencies) and that you have installed those packages
+dependencies](../Dependencies) and that you have installed those packages
 respecting the minimum versions either using your operating system package
 manager or manually.
 
@@ -159,3 +159,7 @@ You can develop your package as per-usual, no special restrictions apply. You
 may refer to our [development
 guide](https://pythonhosted.org/bob.extension/guide.html) for further hints and
 tips. In this case, ignore `zc.buildout` setup instructions.
+
+## Available packages
+
+For a comprehensive list of Bob-enabled packages, please visit [this wiki page](../Packages (version 2)).
