@@ -9,7 +9,7 @@ detailed instructions on how to install all the equivalent software packages.
 > list](https://groups.google.com/forum/?fromgroups#!forum/bob-devel) for
 > discussions.
 
-# Required software
+## Required software
 
 This is a list of basic software that must be installed on any machine using
 Bob packages:
@@ -76,7 +76,7 @@ CPython        |   3.2   | <font color='green'>Tested regularly on Travis-CI</fo
 CPython        |   3.3   | <font color='green'>Tested regularly on Travis-CI</font>
 CPython        |   3.4   | Partially tested (input welcome)
 
-# Ubuntu
+## Ubuntu
 
 In a single command, install all of the above minimal software stack:
 
@@ -100,7 +100,7 @@ Use the native Python interpreter to install Bob packages.
 > as well. In this case, make sure to use `python3` as the interpreter when
 > building Bob packages.
 
-# Mac OSX (with MacPorts)
+## Mac OSX (with MacPorts)
 
 In a single command, install all of the above minimal software stack using
 MacPorts:
@@ -116,7 +116,7 @@ downloading and re-compiling those on your machine:
 $ sudo port install py27-ipython py27-ipdb py27-matplotlib py27-sphinx py27-sqlalchemy py27-nose py27-pillow py27-setuptools
 ```
 
-## Choosing another version of Python
+### Choosing another version of Python
 
 You may change the command lines above to install any version of Python you
 wish to work with. After installation, it is recommended you select the default
@@ -127,7 +127,7 @@ when having multiple interpreter versions installed.
 > compile and execute Bob packages. Mixing interpreters may result in crashes
 > (if you are lucky) or unexpected behaviour.
 
-## Caveats
+### Caveats
 
 Bob 2.x is mostly `Boost.Python` free, except for `bob.learn.misc`, which has
 still not been fully ported into the new framework. In case you need to use

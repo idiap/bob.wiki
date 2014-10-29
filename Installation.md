@@ -16,7 +16,7 @@ will be isolated so there is low risk of interference between your projects.
 
 > Keep this in mind: 1 task, 1 environment. Do not mix.
 
-# Using `zc.buildout` (for production)
+## Using `zc.buildout` (for production)
 
 By far, the easiest and best supported installation method for Bob packages
 uses [zc.buildout](http://www.buildout.org/en/latest/). Using buildout requires
@@ -85,7 +85,7 @@ $ ./bin/python
 ...
 ```
 
-## Hooking-in privately compiled externals
+### Hooking-in privately compiled externals
 
 If you have placed external libraries outside default search paths, make sure
 you set the buildout `prefixes` variable to point to the root of the
@@ -104,14 +104,14 @@ prefixes = /path/to/my-install
 recipe = bob.buildout:scripts
 ```
 
-## Package development
+### Package development
 
 It is often the case you need to develop new functionality that makes use of
 Bob packages. In such a case, we strongly recommend you refer to our
 [development guide](https://pythonhosted.org/bob.extension/guide.html) for
 further instructions.
 
-# Using `pip` (for experts)
+## Using `pip` (for experts)
 
 It is also possible to install Bob packages using `pip`, globally or on your
 private `virtualenv`, if that is the way you like your Python work
@@ -139,7 +139,7 @@ $ #Do not do this:
 $ pip install numpy bob.extension bob.blitz bob.core bob.io.base bob.io.image
 ```
 
-## Hooking-in privately compiled externals
+### Hooking-in privately compiled externals
 
 If you have placed external libraries outside default search paths, make sure
 you set the environment variable `BOB_PREFIX_PATH` to point to the root of the
@@ -153,7 +153,7 @@ $ pip install bob.blitz
 ...
 ```
 
-## Package development
+### Package development
 
 You can develop your package as per-usual, no special restrictions apply. You
 may refer to our [development
