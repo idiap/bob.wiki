@@ -162,4 +162,4 @@ tips. In this case, ignore `zc.buildout` setup instructions.
 
 ## Available packages
 
-For a comprehensive list of Bob-enabled packages, please visit [this wiki page](Packages (version 2)).
+For a comprehensive list of Bob-enabled packages, please visit [this wiki page](Packages).
