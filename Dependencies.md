@@ -40,6 +40,14 @@ Here is a list of Python packages software that is also used by Bob. It is not
 required that such software be installed at the moment you compile Bob. It will
 be fetched automatically from PyPI otherwise.
 
+> Some Python dependencies such as NumPy and SciPy should be preferably
+> installed using your OS package manager: these packages may make use of
+> optimized LAPACK and BLAS frameworks installed on your computer, which may
+> substantially speed-up calculation. If you decide to install these packages
+> by hand, on your own buildout or virtualenv, make sure you compile these with
+> optimized LAPACK and BLAS support, as described on (the NumPy compilation
+> wiki)[http://www.scipy.org/scipylib/building/linux.html].
+
 Library | Min. Version | License | Notes
 --------| ------------ | ------- | -----
 [NumPy](http://numpy.scipy.org) | 1.3 | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required by all packages. If not installed natively on your machine, may not correctly use *optimized* LaPACK or BLAS implementations. Consequently, `bob.math` will *not* either.
@@ -52,14 +60,37 @@ Library | Min. Version | License | Notes
 [Pillow](http://python-pillow.github.io/) | 1.7.x? | BSD-like | Required by at least `bob.io.video` and `bob.ip.optflow.liu`
 [IPython](http://ipython.scipy.org) | any | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Recommended as interactive prompt
 
+## Supported Python versions
+
+Bob packages should compile and execute on a variety of Python versions. Here
+are the versions regularly tested, for your reference:
+
+Implementation | Version | Notes
+-------------- | ------- | -----
+CPython        | <=2.5   | <font color='red'>Untested</font>
+CPython        |   2.6   | <font color='green'>Tested regularly on Travis-CI</font>
+CPython        |   2.7   | <font color='green'>Tested regularly on Travis-CI</font>
+CPython        |   3.0   | <font color='red'>Untested</font>
+CPython        |   3.1   | <font color='red'>Untested</font>
+CPython        |   3.2   | <font color='green'>Tested regularly on Travis-CI</font>
+CPython        |   3.3   | <font color='green'>Tested regularly on Travis-CI</font>
+CPython        |   3.4   | Partially tested (input welcome)
+
 # Ubuntu
 
-In a single command, install all of the above software stack:
+In a single command, install all of the above minimal software stack:
 
 ```sh
 $ sudo add-apt-repository ppa:biometrics/bob
 $ sudo apt-get update
-$ sudo apt-get install git-core cmake python-dev python-support python-numpy python-argparse python-scipy python-matplotlib python-sqlalchemy liblapack-dev libatlas-base-dev libblitz1-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev python-sphinx dvipng python-nose python-setuptools python-imaging ipython python-ipdb
+$ sudo apt-get install wget git-core cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz1-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy
+```
+
+Furthermore, you may install some extra Python dependencies to avoid
+downloading and re-compiling those on your machine:
+
+```sh
+$ sudo apt-get install python-argparse python-matplotlib python-sqlalchemy python-sphinx dvipng python-nose python-setuptools python-imaging ipython python-ipdb
 ```
 
 Use the native Python interpreter to install Bob packages.
@@ -69,22 +100,37 @@ Use the native Python interpreter to install Bob packages.
 > as well. In this case, make sure to use `python3` as the interpreter when
 > building Bob packages.
 
-# Mac OSX
+# Mac OSX (with MacPorts)
 
-In a single command, install all of the above software stack using MacPorts:
+In a single command, install all of the above minimal software stack using
+MacPorts:
 
 ```sh
-$ sudo port install git-core cmake blitz ffmpeg python27 py27-numpy -atlas matio jpeg netpbm libpng tiff giflib py27-ipython py27-ipdb py27-matplotlib py27-sphinx texlive-latex-extra texlive-fonts-recommended hdf5-18 boost +python27 py27-scipy +no_atlas fftw-3 vlfeat libsvm +python27 +tools dvipng py27-sqlalchemy py27-nose py27-pillow py27-setuptools
+$ sudo port install wget git-core cmake blitz ffmpeg python27 matio jpeg netpbm libpng tiff giflib texlive-latex-extra texlive-fonts-recommended hdf5-18 boost +python27 fftw-3 vlfeat libsvm +python27 +tools dvipng py27-numpy -atlas py27-scipy -atlas
 ```
 
-> You may change the command-line above to install any version of Python you
-> wish to work with. Just make sure you select the default Python interpreter
-> using `port select python ...`.
+Furthermore, you may install some extra Python dependencies to avoid
+downloading and re-compiling those on your machine:
+
+```sh
+$ sudo port install py27-ipython py27-ipdb py27-matplotlib py27-sphinx py27-sqlalchemy py27-nose py27-pillow py27-setuptools
+```
+
+## Choosing another version of Python
+
+You may change the command lines above to install any version of Python you
+wish to work with. After installation, it is recommended you select the default
+Python interpreter using `port select python ...` to avoid potential problems
+when having multiple interpreter versions installed.
+
+> One word of caution: **Be consistent** with the python interpreter you use to
+> compile and execute Bob packages. Mixing interpreters may result in crashes
+> (if you are lucky) or unexpected behaviour.
 
 ## Caveats
 
 Bob 2.x is mostly `Boost.Python` free, except for `bob.learn.misc`, which has
-still not been fully ported into the new framewokr. In case you need to use
+still not been fully ported into the new framework. In case you need to use
 that package, make sure it is compiled with the same Python variant as the one
 for the `Boost` port. If you find incompatibilities between your selected
 python variant and Boost's, try finding out which variant Boost was installed
