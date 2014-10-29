@@ -33,7 +33,7 @@ This page shows the current status of prototype development for Bob.
      <td>
        <a href="https://travis-ci.org/bioidiap/bob.extension"><img src="https://travis-ci.org/bioidiap/bob.extension.png?branch=master"/></a>
        <a href="https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.extension/master/index.html"><img src="http://img.shields.io/badge/docs-latest-orange.png"/></a>
-       <td><a href='https://coveralls.io/r/bioidiap/bob.extension'><img src='https://coveralls.io/repos/bioidiap/bob.extension/badge.png' alt='Coverage Status' /></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.extension'><img src='https://coveralls.io/repos/bioidiap/bob.extension/badge.png' alt='Coverage Status' /></a>
        <a href="https://pypi.python.org/pypi/bob.extension"><img src="http://img.shields.io/pypi/v/bob.extension.png"/></a>
        <a href="https://pypi.python.org/pypi/bob.extension"><img src="http://img.shields.io/pypi/dm/bob.extension.png"/></a>
      </td>
