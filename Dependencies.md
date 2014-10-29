@@ -60,7 +60,7 @@ Library | Min. Version | License | Notes
 [Pillow](http://python-pillow.github.io/) | 1.7.x? | BSD-like | Required by at least `bob.io.video` and `bob.ip.optflow.liu`
 [IPython](http://ipython.scipy.org) | any | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Recommended as interactive prompt
 
-## Supported Python versions
+### Supported Python versions
 
 Bob packages should compile and execute on a variety of Python versions. Here
 are the versions regularly tested, for your reference:
