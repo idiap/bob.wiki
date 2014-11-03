@@ -1,4 +1,7 @@
-This page contains links to current and past releases of Bob.
+> WARNING: This page is now outdated, to use Bob v2.0 and beyond, you must setup your environment as 
+> needed for your application. See our [installation instructions](Installation) for more details.
+
+This page contains links to **past** releases of Bob.
 
 > Note: Release numbers are formatted as "major.minor.patch". Patch-level updates are API compatible - for example, v1.0.1 can 
 > be used as a drop-in replacement of v1.0.0 (no need to re-compile your code base). Minor version numbers refer to upgrades
