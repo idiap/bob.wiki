@@ -1,1 +1,0 @@
-Please refer to [Bob's User Guide](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/doc/index.html) for instructions on how to create and publish your satellite package at the Section entitled _[Organize Your Work in Satellite Packages](http://www.idiap.ch/software/bob/docs/nightlies/last/bob/sphinx/html/OrganizeYourCode.html)_. This wiki page is outdated.
