@@ -16,7 +16,7 @@ website](http://idiap.github.com/bob)**.
 
 ## Developer Resources
 
-* Instructions for building Bob-based packages is avaiable in our [published documentation](https://pythonhosted.org/bob.extension/).
+* You will find instructions for creating new Bob packages in our [published documentation](https://pythonhosted.org/bob.extension/).
 * [Our Nightly Build Pages](https://www.idiap.ch/software/bob/buildbot/waterfall?reload=600) contains the latest status of builds in several platforms
 * [Becoming a Build "Watcher"](Bob Build Manager) explains the duties of the "watcher", and the conditions you become one
 * [Setting up a BuildBot Client](BuildBot Adminstration) explains admin details for Bob's BuildBot infrastructure at Idiap
