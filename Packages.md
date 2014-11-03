@@ -1,4 +1,4 @@
-This page shows the current status of prototype development for Bob.
+This page shows the current status of all Bob packages on PyPI with the trove ``Framework :: Bob``. If you want it listed here, please consider adding this trove classifier to your package.
 
 <table>
   <tr>
