@@ -7,16 +7,6 @@ This page shows the current status of all Bob packages on PyPI with the trove ``
    </tr>
 
    <tr>
-     <td><a href="https://github.com/bioidiap/bob.python">bob.python</a></td>
-     <td>
-       <a href="https://pypi.python.org/pypi/bob.python"><img src="http://img.shields.io/pypi/v/bob.python.png"/></a>
-       <a href="http://pythonhosted.org/bob.python/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
-       <a href="https://travis-ci.org/bioidiap/bob.python"><img src="https://travis-ci.org/bioidiap/bob.python.png?branch=master"/></a>
-       <a href='https://coveralls.io/r/bioidiap/bob.python'><img src='https://coveralls.io/repos/bioidiap/bob.python/badge.png' alt='Coverage Status' /></a>
-     </td>
-   </tr>
-
-   <tr>
      <td><a href="https://github.com/bioidiap/bob.buildout">bob.buildout</a></td>
      <td>
        <a href="https://pypi.python.org/pypi/bob.buildout"><img src="http://img.shields.io/pypi/v/bob.buildout.png"/></a>
