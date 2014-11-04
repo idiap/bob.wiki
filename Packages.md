@@ -1,5 +1,7 @@
 This page shows the current status of all Bob packages on PyPI with the trove ``Framework :: Bob``. If you want it listed here, please consider adding this trove classifier to your package.
 
+Note that not all satellite packages may be listed here. You can directly [search PyPI](https://pypi.python.org/pypi?:action=browse&show=all&c=590) for all packages in case you don't find the relevant link here.
+
 <table>
   <tr>
      <th>Package</th>
