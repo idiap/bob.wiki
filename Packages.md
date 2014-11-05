@@ -512,7 +512,7 @@ Note that not all satellite packages may be listed here. You can directly [searc
      <td><a href="https://github.com/idiap/facereclib">facereclib</a></td>
      <td>
        <a href="https://pypi.python.org/pypi/facereclib"><img src="http://img.shields.io/pypi/v/facereclib.png"/></a>
-       <a href="https://www.idiap.ch/software/bob/docs/latest/idiap/facereclib/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="http://pythonhosted.org/facereclib/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
        <a href="https://travis-ci.org/idiap/facereclib"><img src="https://travis-ci.org/idiap/facereclib.png?branch=master"/></a>
        <a href='https://coveralls.io/r/idiap/facereclib'><img src='https://coveralls.io/repos/idiap/facereclib/badge.png' alt='Coverage Status' /></a>
      </td>
