@@ -2,7 +2,8 @@
 
 The following tutorials constitute a suitable starting point to get to know how to use Bob's packages and to learn its fundamental concepts. 
 
-They all rely on the lab-like environment which is [Python](http://www.python.org). Using Bob within a Python environment is convenient because:
+They all rely on the lab-like environment which is [Python](http://www.python.org). 
+Using Bob within a Python environment is convenient because:
 
 * you can easily glue together all of the components of an experiment within a single Python script (which does not require to be compiled),
 
@@ -31,7 +32,7 @@ This also implies that there are internal conversion routines to convert NumPy n
 As they are done implicitly, the user has no need to care about this aspect and should just use NumPy ndarrays everywhere.
 
 For an introduction and tutorials about NumPy ndarrays, just visit the [NumPy Reference](http://docs.scipy.org/doc/numpy/reference) website.
-For a short tutorial on the bindings from NumPy ndarrays to Blitz++, you can read the [User's Guide](http://pythonhosted.org/bob.blitz/py_api.html) of our [bob.blitz](http://pypi.python.org/pypi/bob.blitz) package.
+For a short tutorial on the bindings from NumPy ndarrays to Blitz++, you can read the [Blitz++ User's Guide](http://pythonhosted.org/bob.blitz/py_api.html) of our [bob.blitz](http://pypi.python.org/pypi/bob.blitz) package.
 
 Note:
 > Many functions in Bob will return multi-dimensional arrays type `bob.blitz.array`, which are **wrapped** by as a `numpy.ndarray`. 
@@ -89,7 +90,7 @@ As an image is an array, this is the responsibility of the user to know in which
 
 A video can be seen as a sequence of images over time. 
 By convention, the first dimension is for the frame indices (time index), whereas the remaining ones are related to the corresponding image frame.
-More information about loading and handling video sources can be found in the [User's Guide](http://pythonhosted.org/bob.io.video/guide.html) of [bob.io.video](http://pypy.python.org/bob.io.video)
+More information about loading and handling video sources can be found in the [Video I/O User's Guide](http://pythonhosted.org/bob.io.video/guide.html) of [bob.io.video](http://pypy.python.org/bob.io.video)
 
 ### Audio signals
 
@@ -102,36 +103,36 @@ However, there are several alternatives:
 * A Python module could be used to load the audio file as a `numpy.ndarray`, such as `scipy.io.wavfile`. 
 
 Once loaded, a stereo audio signal would be represented as a 2D array, the first dimension corresponding to the time index and the second one to the audio channel, values in the array would then correspond to wave magnitudes.
-Please look at [User's Guide](http://pythonhosted.org/bob.ap/guide.html) of [bob.ap](http://pypi.python.org/pypi/bob.pa) for more information of handling audio within Bob.
+Please look at [Audio Processing User's Guide](http://pythonhosted.org/bob.ap/guide.html) of [bob.ap](http://pypi.python.org/pypi/bob.pa) for more information of handling audio within Bob.
 
 
 ## Input and Output
 
 The default way to read and write data from and to files with Bob is using the binary [HDF5](http://www.hdfgroup.org/HDF5) format which has several tools to inspect those files.
-Bob's support for HDF5 files is given through the [bob.io.base] package, which provides a [User's Guide](http://pythonhosted.org/bob.io.base/guide.html) as well.
+Bob's support for HDF5 files is given through the [bob.io.base](http://pypi.python.org/pypi/bob.io.base) package, which provides a [Basic I/O User's Guide](http://pythonhosted.org/bob.io.base/guide.html) as well.
 
 On the other hand, loading and writing of different kinds of data is provided in other [Packages](Packages) of Bob using a plug-in strategy.
-For now, several image types can be read using [bob.io.image](http://pypi.pathon.org/pypi/bob.io.image), and several video codecs are supported through the [bob.io.video](http://pypi.pathon.org/pypi/bob.io.video) plug-in. 
-Also, a basic support for simple [MatLab](http://www.mathworks.ch/products/matlab) files is given through the [bob.io.matlab](http://pypi.pathon.org/pypi/bob.io.matlab) interface.
+For now, several image types can be read using [bob.io.image](http://pypi.python.org/pypi/bob.io.image), and several video codecs are supported through the [bob.io.video](http://pypi.python.org/pypi/bob.io.video) plug-in. 
+Also, a basic support for simple [MatLab](http://www.mathworks.ch/products/matlab) files is given through the [bob.io.matlab](http://pypi.python.org/pypi/bob.io.matlab) interface.
 
-Additionally, `bob.io.base` provides two generic functions `bob.io.base.load` and `bob.io.base.save` to load and save data of various types, based on the filename extension.
+Additionally, [bob.io.base](http://pypi.python.org/pypi/bob.io.base) provides two generic functions `bob.io.base.load` and `bob.io.base.save` to load and save data of various types, based on the filename extension.
 For example, to load a .jpg image, simply call:
 
 ~~~python
 >>> import bob.io.base
->>> import bob.io.image #under the hood: loads Bob plugin for image files
+>>> import bob.io.image #under the hood: loads Bob plug-in for image files
 >>> img = bob.io.base.load("myimg.jpg")
 ~~~
 
 
 ## Image processing
 
-The image processing module is split into several packages, where most functionality is contained in the [bob.ip.base](http://pypi.pathon.org/pypi/bob.ip.base) module.
+The image processing module is split into several packages, where most functionality is contained in the [bob.ip.base](http://pypi.python.org/pypi/bob.ip.base) module.
 For an introduction in simple affine image transformations such as scaling and rotating images, as well as for more complex operations like Gaussian or Sobel filtering, please refer to the [Image Processing User's Guide](http://pythonhosted.org/bob.ip.base/guide.html).
 Also, simple texture features like LBP's can be extracted using `bob.ip.base.LBP`.
 
-Gabor wavelet functionality has made it into its own package [bob.ip.gabor](http://pypi.pathon.org/pypi/bob.ip.gabor).
-A tutorial on how to perform a Gabor wavelet transform, extract Gabor jets in grid graphs and compare Gabor jets, please read the [User's Guide](http://pythonhosted.org/bob.ip.gabor/guide.html).
+Gabor wavelet functionality has made it into its own package [bob.ip.gabor](http://pypi.python.org/pypi/bob.ip.gabor).
+A tutorial on how to perform a Gabor wavelet transform, extract Gabor jets in grid graphs and compare Gabor jets, please read the [Gabor Wavelet User's Guide](http://pythonhosted.org/bob.ip.gabor/guide.html).
 
 
 ## Machine learning
@@ -147,13 +148,13 @@ Here, we examine a few of the machines and trainers available in Bob.
 
 * For a start, you should read the [Linear Machines User's Guide](http://pythonhosted.org/bob.learn.linear/guide.html), which is able to perform subspace projections like PCA and LDA.
 
-* [Artificial Neural Networks](http://pythonhosted.org/bob.learn.mlp/guide.html) are provided within the [bob.learn.mlp](http://pypi.pathon.org/pypi/bob.learn.mlp) package.
+* [Artificial Neural Networks](http://pythonhosted.org/bob.learn.mlp/guide.html) are provided within the [bob.learn.mlp](http://pypi.python.org/pypi/bob.learn.mlp) package.
 
 * [Support Vector Machines](http://pythonhosted.org/bob.learn.libsvm/guide.html) are provided though a bridge to [LibSVM](http://www.csie.ntu.edu.tw/~cjlin/libsvm).
 
-* Generating strong classifiers by [Boosting](http://pythonhosted.org/bob.learn.boosting/guide.html) weak classifiers is provided by [bob.learn.boosting](http://pypi.pathon.org/pypi/bob.learn.boosting) .
+* Generating strong classifiers by [Boosting](http://pythonhosted.org/bob.learn.boosting/guide.html) weak classifiers is provided by [bob.learn.boosting](http://pypi.python.org/pypi/bob.learn.boosting) .
 
-* K-Means clustering and Gaussian Mixture Modeling, as well as Joint Factor Analysis, Inter-Session Variability and Total Variability modeling and, finally, Probabilistic Linear Discriminant Analysis is implemented in [bob.learn.misc](http://pypi.pathon.org/pypi/bob.learn.misc). A nice introduction into these techniques can be found [here](http://pythonhosted.org/bob.learn.misc/guide.html).
+* K-Means clustering and Gaussian Mixture Modeling, as well as Joint Factor Analysis, Inter-Session Variability and Total Variability modeling and, finally, Probabilistic Linear Discriminant Analysis is implemented in [bob.learn.misc](http://pypi.python.org/pypi/bob.learn.misc). A nice introduction into these techniques can be found [here](http://pythonhosted.org/bob.learn.misc/guide.html).
   
 Note
 > The `bob.learn.misc` package is currently marked as deprecated and will be split (hopefully soon) into other packages such as `bob.learn.em`.
@@ -168,16 +169,18 @@ Most of the databases are stored in an [SQLite](http://www.sqlite.org) file, whe
 
 Bob includes a (growing) list of supported database interfaces.
 There are some small toy databases like [Iris Flower Data Set](http://pythonhosted.org/bob.db.iris/guide.html) and the [MNIST Handwritten Digit](http://pythonhosted.org/bob.db.mnist/guide.html) database can be used to train and evaluate classification experiments.
-However, most of the databases contain face images, speech and videos that are used for biometric recognition and anti-spoofing.
+For the former, a detailed example on how to use Bob's machine learning techniques to classify the Iris flowers is given [here](http://pythonhosted.org/bob.db.iris/example.html).
+
+However, most of the databases contain face images, speech data or videos that are used for biometric recognition and anti-spoofing.
 A complete (and growing) list of database packages can be found in our [Packages](Packages).
 
-Several databases that can be used for biometric recognition share a common interface, which is defined in the [bob.db.verification.utils] package.
-Generic functionality that is available in all verification database packages is defined in the [User's Guide](http://pythonhosted.org/bob.db.verification.utils/guide.html), while a list of databases that implement this interface can be found [here](http://pythonhosted.org/bob.db.verification.utils/implemented.html).
-Finally, how to use these databases to build an complete biometric recognition experiment is described in detail in the [bob.example.faceverify](http://pypi.pathon.org/pypi/bob.example.faceverify) example package.
+Several databases that can be used for biometric recognition share a common interface, which is defined in the [bob.db.verification.utils](http://pypi.python.org/pypi/bob.db.verification.utils) package.
+Generic functionality that is available in all verification database packages is defined in the [Verification Database User's Guide](http://pythonhosted.org/bob.db.verification.utils/guide.html), while a list of databases that implement this interface can be found [here](http://pythonhosted.org/bob.db.verification.utils/implemented.html).
+Finally, how to use these databases to build an complete biometric recognition experiment is described in detail in the [bob.example.faceverify](http://pypi.python.org/pypi/bob.example.faceverify) example package.
 
 
 ## Performance Evaluation
 
-Methods in the [bob.measure](http://pypi.pathon.org/pypi/bob.measure) module can be used evaluate error for multi-class or binary classification problems.
-Several evaluation techniques such as Root Mean Squared Error, F-score, Recognition Rates, False Acceptance and False Rejection Rates, and Equal Error Rates can be computed, but also functionality for plotting CMC, ROC, DET and EPC curves are described in more detail in the [User's Guide](http://pypi.pathon.org/pypi/bob.measure).
+Methods in the [bob.measure](http://pypi.python.org/pypi/bob.measure) module can be used evaluate error for multi-class or binary classification problems.
+Several evaluation techniques such as Root Mean Squared Error, F-score, Recognition Rates, False Acceptance and False Rejection Rates, and Equal Error Rates can be computed, but also functionality for plotting CMC, ROC, DET and EPC curves are described in more detail in the [Performance Evaluation User's Guide](http://pypi.python.org/pypi/bob.measure).
 
