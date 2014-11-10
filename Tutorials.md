@@ -1,5 +1,3 @@
-# Tutorials
-
 The following tutorials constitute a suitable starting point to get to know how to use Bob's packages and to learn its fundamental concepts. 
 
 They all rely on the lab-like environment which is [Python](http://www.python.org). 
@@ -11,12 +9,12 @@ Using Bob within a Python environment is convenient because:
 
 * Python bindings are used to transparently run the underlying efficient C++ compiled code for the key features of the library.
 
-## Installation
+# Installation
 
 These tutorials rely on several package of Bob. Please make sure that you have read the [Installation](Installation) section to be able to follow the examples.
 
 
-## Multi-dimensional Arrays
+# Multi-dimensional Arrays
 
 The fundamental data structure of Bob is a multi-dimensional array. 
 In signal-processing and machine learning, arrays are a suitable representation for many different types of digital signals such as images, audio data and extracted features. 
@@ -41,12 +39,12 @@ Note:
 > In such cases, please make a **copy** of the array using `numpy.ndarray.copy()`.
 
 
-## Digital signals as multi-dimensional arrays
+# Digital signals as multi-dimensional arrays
 
 For Bob, we have decided to represent digital signals directly as `numpy.ndarray` rather than having dedicated classes for each type of signals. 
 This implies that some convention has been defined.
 
-### Vectors and matrices
+## Vectors and matrices
 
 A vector is represented as a 1D NumPy array, whereas a matrix is represented by a 2D array whose first dimension corresponds to the rows, and second dimension to the columns.
 
@@ -61,7 +59,7 @@ A vector is represented as a 1D NumPy array, whereas a matrix is represented by 
 [1 2 3]
 ~~~
 
-### Images
+## Images
 
 **Grayscale** images are represented as 2D arrays, the first dimension being the height (number of rows) and the second dimension being the width (number of columns).
 For instance,
@@ -86,13 +84,13 @@ As an image is an array, this is the responsibility of the user to know in which
 [480 640]
 ~~~
 
-### Videos
+## Videos
 
 A video can be seen as a sequence of images over time. 
 By convention, the first dimension is for the frame indices (time index), whereas the remaining ones are related to the corresponding image frame.
 More information about loading and handling video sources can be found in the [Video I/O User's Guide](http://pythonhosted.org/bob.io.video/guide.html) of [bob.io.video](http://pypy.python.org/bob.io.video)
 
-### Audio signals
+## Audio signals
 
 Bob does not yet support audio files (No wav or mp3 codec). 
 However, there are several alternatives: 
@@ -106,7 +104,7 @@ Once loaded, a stereo audio signal would be represented as a 2D array, the first
 Please look at [Audio Processing User's Guide](http://pythonhosted.org/bob.ap/guide.html) of [bob.ap](http://pypi.python.org/pypi/bob.pa) for more information of handling audio within Bob.
 
 
-## Input and Output
+# Input and output
 
 The default way to read and write data from and to files with Bob is using the binary [HDF5](http://www.hdfgroup.org/HDF5) format which has several tools to inspect those files.
 Bob's support for HDF5 files is given through the [bob.io.base](http://pypi.python.org/pypi/bob.io.base) package, which provides a [Basic I/O User's Guide](http://pythonhosted.org/bob.io.base/guide.html) as well.
@@ -125,7 +123,7 @@ For example, to load a .jpg image, simply call:
 ~~~
 
 
-## Image processing
+# Image processing
 
 The image processing module is split into several packages, where most functionality is contained in the [bob.ip.base](http://pypi.python.org/pypi/bob.ip.base) module.
 For an introduction in simple affine image transformations such as scaling and rotating images, as well as for more complex operations like Gaussian or Sobel filtering, please refer to the [Image Processing User's Guide](http://pythonhosted.org/bob.ip.base/guide.html).
@@ -135,7 +133,7 @@ Gabor wavelet functionality has made it into its own package [bob.ip.gabor](http
 A tutorial on how to perform a Gabor wavelet transform, extract Gabor jets in grid graphs and compare Gabor jets, please read the [Gabor Wavelet User's Guide](http://pythonhosted.org/bob.ip.gabor/guide.html).
 
 
-## Machine learning
+# Machine learning
 
 *Machines* and *Trainers* are one of the core components of Bob. 
 Machines represent statistical models or other functions defined by parameters that can be trained or set by using trainers. 
@@ -160,7 +158,7 @@ Note
 > The `bob.learn.misc` package is currently marked as deprecated and will be split (hopefully soon) into other packages such as `bob.learn.em`.
 
 
-## Database interfaces
+# Database interfaces
 
 Bob provides an API to easily query and interface with well known databases. 
 A database contains information about the organization of the files, functions to query information such as the data which might be used for training a model, but it usually does **not** contain the data itself
@@ -179,7 +177,7 @@ Generic functionality that is available in all verification database packages is
 Finally, how to use these databases to build an complete biometric recognition experiment is described in detail in the [bob.example.faceverify](http://pypi.python.org/pypi/bob.example.faceverify) example package.
 
 
-## Performance Evaluation
+# Performance evaluation
 
 Methods in the [bob.measure](http://pypi.python.org/pypi/bob.measure) module can be used evaluate error for multi-class or binary classification problems.
 Several evaluation techniques such as Root Mean Squared Error, F-score, Recognition Rates, False Acceptance and False Rejection Rates, and Equal Error Rates can be computed, but also functionality for plotting CMC, ROC, DET and EPC curves are described in more detail in the [Performance Evaluation User's Guide](http://pypi.python.org/pypi/bob.measure).
