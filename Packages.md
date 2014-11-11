@@ -3,9 +3,13 @@ This page shows the current status of all Bob packages on PyPI with the trove ``
 Note that not all satellite packages may be listed here. You can directly [search PyPI](https://pypi.python.org/pypi?:action=browse&show=all&c=590) for all packages in case you don't find the relevant link here.
 
 <table>
-  <tr>
+   <tr>
      <th>Package</th>
      <th>Information</th>
+   </tr>
+
+   <tr>
+     <th/><th> Core Packages</th>
    </tr>
 
    <tr>
@@ -49,6 +53,30 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
+     <td><a href="https://github.com/bioidiap/bob.math">bob.math</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.math"><img src="http://img.shields.io/pypi/v/bob.math.png"/></a>
+       <a href="http://pythonhosted.org/bob.math/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.math"><img src="https://travis-ci.org/bioidiap/bob.math.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.math'><img src='https://coveralls.io/repos/bioidiap/bob.math/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.measure">bob.measure</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.measure"><img src="http://img.shields.io/pypi/v/bob.measure.png"/></a>
+       <a href="http://pythonhosted.org/bob.measure/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.measure"><img src="https://travis-ci.org/bioidiap/bob.measure.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.measure'><img src='https://coveralls.io/repos/bioidiap/bob.measure/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <th/><th> Packages for I/O</th>
+   </tr>
+
+   <tr>
      <td><a href="https://github.com/bioidiap/bob.io.base">bob.io.base</a></td>
      <td>
        <a href="https://pypi.python.org/pypi/bob.io.base"><img src="http://img.shields.io/pypi/v/bob.io.base.png"/></a>
@@ -89,12 +117,26 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
+     <th/><th> Signal and Image Processing </th>
+   </tr>
+
+   <tr>
      <td><a href="https://github.com/bioidiap/bob.sp">bob.sp</a></td>
      <td>
        <a href="https://pypi.python.org/pypi/bob.sp"><img src="http://img.shields.io/pypi/v/bob.sp.png"/></a>
        <a href="http://pythonhosted.org/bob.sp/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
        <a href="https://travis-ci.org/bioidiap/bob.sp"><img src="https://travis-ci.org/bioidiap/bob.sp.png?branch=master"/></a>
        <a href='https://coveralls.io/r/bioidiap/bob.sp'><img src='https://coveralls.io/repos/bioidiap/bob.sp/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.ap">bob.ap</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.ap"><img src="http://img.shields.io/pypi/v/bob.ap.png"/></a>
+       <a href="http://pythonhosted.org/bob.ap/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.ap"><img src="https://travis-ci.org/bioidiap/bob.ap.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.ap'><img src='https://coveralls.io/repos/bioidiap/bob.ap/badge.png' alt='Coverage Status' /></a>
      </td>
    </tr>
 
@@ -169,43 +211,7 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
-     <td><a href="https://github.com/bioidiap/bob.ap">bob.ap</a></td>
-     <td>
-       <a href="https://pypi.python.org/pypi/bob.ap"><img src="http://img.shields.io/pypi/v/bob.ap.png"/></a>
-       <a href="http://pythonhosted.org/bob.ap/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
-       <a href="https://travis-ci.org/bioidiap/bob.ap"><img src="https://travis-ci.org/bioidiap/bob.ap.png?branch=master"/></a>
-       <a href='https://coveralls.io/r/bioidiap/bob.ap'><img src='https://coveralls.io/repos/bioidiap/bob.ap/badge.png' alt='Coverage Status' /></a>
-     </td>
-   </tr>
-
-   <tr>
-     <td><a href="https://github.com/bioidiap/bob.math">bob.math</a></td>
-     <td>
-       <a href="https://pypi.python.org/pypi/bob.math"><img src="http://img.shields.io/pypi/v/bob.math.png"/></a>
-       <a href="http://pythonhosted.org/bob.math/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
-       <a href="https://travis-ci.org/bioidiap/bob.math"><img src="https://travis-ci.org/bioidiap/bob.math.png?branch=master"/></a>
-       <a href='https://coveralls.io/r/bioidiap/bob.math'><img src='https://coveralls.io/repos/bioidiap/bob.math/badge.png' alt='Coverage Status' /></a>
-     </td>
-   </tr>
-
-   <tr>
-     <td><a href="https://github.com/bioidiap/bob.measure">bob.measure</a></td>
-     <td>
-       <a href="https://pypi.python.org/pypi/bob.measure"><img src="http://img.shields.io/pypi/v/bob.measure.png"/></a>
-       <a href="http://pythonhosted.org/bob.measure/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
-       <a href="https://travis-ci.org/bioidiap/bob.measure"><img src="https://travis-ci.org/bioidiap/bob.measure.png?branch=master"/></a>
-       <a href='https://coveralls.io/r/bioidiap/bob.measure'><img src='https://coveralls.io/repos/bioidiap/bob.measure/badge.png' alt='Coverage Status' /></a>
-     </td>
-   </tr>
-
-   <tr>
-     <td><a href="https://github.com/bioidiap/bob.learn.activation">bob.learn.activation</a></td>
-     <td>
-       <a href="https://pypi.python.org/pypi/bob.learn.activation"><img src="http://img.shields.io/pypi/v/bob.learn.activation.png"/></a>
-       <a href="http://pythonhosted.org/bob.learn.activation/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
-       <a href="https://travis-ci.org/bioidiap/bob.learn.activation"><img src="https://travis-ci.org/bioidiap/bob.learn.activation.png?branch=master"/></a>
-       <a href='https://coveralls.io/r/bioidiap/bob.learn.activation'><img src='https://coveralls.io/repos/bioidiap/bob.learn.activation/badge.png' alt='Coverage Status' /></a>
-     </td>
+     <th/><th> Machine Learning </th>
    </tr>
 
    <tr>
@@ -225,6 +231,16 @@ Note that not all satellite packages may be listed here. You can directly [searc
        <a href="http://pythonhosted.org/bob.learn.mlp/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
        <a href="https://travis-ci.org/bioidiap/bob.learn.mlp"><img src="https://travis-ci.org/bioidiap/bob.learn.mlp.png?branch=master"/></a>
        <a href='https://coveralls.io/r/bioidiap/bob.learn.mlp'><img src='https://coveralls.io/repos/bioidiap/bob.learn.mlp/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.learn.activation">bob.learn.activation</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.learn.activation"><img src="http://img.shields.io/pypi/v/bob.learn.activation.png"/></a>
+       <a href="http://pythonhosted.org/bob.learn.activation/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.learn.activation"><img src="https://travis-ci.org/bioidiap/bob.learn.activation.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.learn.activation'><img src='https://coveralls.io/repos/bioidiap/bob.learn.activation/badge.png' alt='Coverage Status' /></a>
      </td>
    </tr>
 
@@ -256,6 +272,10 @@ Note that not all satellite packages may be listed here. You can directly [searc
        <a href="https://travis-ci.org/bioidiap/bob.learn.boosting"><img src="https://travis-ci.org/bioidiap/bob.learn.boosting.png?branch=master"/></a>
        <a href='https://coveralls.io/r/bioidiap/bob.learn.boosting'><img src='https://coveralls.io/repos/bioidiap/bob.learn.boosting/badge.png' alt='Coverage Status' /></a>
      </td>
+   </tr>
+
+   <tr>
+     <th/><th> Generic Database Interfaces </th>
    </tr>
 
    <tr>
@@ -296,6 +316,10 @@ Note that not all satellite packages may be listed here. You can directly [searc
        <a href="https://travis-ci.org/bioidiap/bob.db.wine"><img src="https://travis-ci.org/bioidiap/bob.db.wine.png?branch=master"/></a>
        <a href='https://coveralls.io/r/bioidiap/bob.db.wine'><img src='https://coveralls.io/repos/bioidiap/bob.db.wine/badge.png' alt='Coverage Status' /></a>
      </td>
+   </tr>
+
+   <tr>
+     <th/><th> Verification Databases </th>
    </tr>
 
    <tr>
@@ -469,6 +493,10 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
+     <th/><th> Anti-Spoofing Databases </th>
+   </tr>
+
+   <tr>
      <td><a href="https://github.com/bioidiap/antispoofing.utils">antispoofing.utils</a></td>
      <td>
        <a href="https://pypi.python.org/pypi/antispoofing.utils"><img src="http://img.shields.io/pypi/v/antispoofing.utils.png"/></a>
@@ -499,13 +527,7 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
-     <td><a href="https://github.com/bioidiap/bob.example.faceverify">bob.example.faceverify</a></td>
-     <td>
-       <a href="https://pypi.python.org/pypi/bob.example.faceverify"><img src="http://img.shields.io/pypi/v/bob.example.faceverify.png"/></a>
-       <a href="http://pythonhosted.org/bob.example.faceverify/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
-       <a href="https://travis-ci.org/bioidiap/bob.example.faceverify"><img src="https://travis-ci.org/bioidiap/bob.example.faceverify.png?branch=master"/></a>
-       <a href='https://coveralls.io/r/bioidiap/bob.example.faceverify'><img src='https://coveralls.io/repos/bioidiap/bob.example.faceverify/badge.png' alt='Coverage Status' /></a>
-     </td>
+     <th/><th> FaceRecLib and Related Packages </th>
    </tr>
 
    <tr>
@@ -518,4 +540,27 @@ Note that not all satellite packages may be listed here. You can directly [searc
      </td>
    </tr>
 
+   <tr>
+     <td><a href="https://github.com/bioidiap/xfacereclib.extension.CSU">xfacereclib.extension.CSU</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/xfacereclib.extension.CSU"><img src="http://img.shields.io/pypi/v/xfacereclib.extension.CSU.png"/></a>
+       <a href="http://pythonhosted.org/xfacereclib.extension.CSU/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/xfacereclib.extension.CSU"><img src="https://travis-ci.org/bioidiap/xfacereclib.extension.CSU.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/xfacereclib.extension.CSU'><img src='https://coveralls.io/repos/bioidiap/xfacereclib.extension.CSU/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <th/><th> Example Packages </th>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.example.faceverify">bob.example.faceverify</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.example.faceverify"><img src="http://img.shields.io/pypi/v/bob.example.faceverify.png"/></a>
+       <a href="http://pythonhosted.org/bob.example.faceverify/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.example.faceverify"><img src="https://travis-ci.org/bioidiap/bob.example.faceverify.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.example.faceverify'><img src='https://coveralls.io/repos/bioidiap/bob.example.faceverify/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
 </table>
