@@ -11,7 +11,7 @@ manager or manually.
 For any of the supported installation methods the key-idea is always the same:
 for every project, you create a new environment that contains the packages you
 need for the task. A project may be a product you are working on or a research
-paper, for you which you will publish reproducible resuls. Each environment
+paper, for you which you will publish reproducible results. Each environment
 will be isolated so there is low risk of interference between your projects.
 
 > Keep this in mind: 1 task, 1 environment. Do not mix.
@@ -68,7 +68,7 @@ $ python bootstrap.py
 $ ./bin/buildout
 ```
 
-That is it! Once the buildout finishes, all packages must be downloaded and
+That is it! Once the buildout finishes, all packages have been downloaded and
 installed locally. Buildout will create a `python` script that sets up your
 environment correctly so it finds the locally installed packages. Calling it,
 starts a new Python interpreter with all the prescribed functionality
