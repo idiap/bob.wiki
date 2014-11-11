@@ -1,4 +1,8 @@
-# Working with Bob in Idiap
+---
+
+**This information is outdated and needs to be replaced with new instructions, after the first stable version of the packages is installed at Idiap.**
+
+---
 
 You don't need to do anything at Idiap to use the stable version of Bob, **not** even using `SETSHELL`. The following should work w/o further setup:
 
