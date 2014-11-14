@@ -47,6 +47,7 @@ looks like this:
 [buildout]
 parts = scripts
 extensions = bob.buildout
+prefer-final = false ; use this to get beta releases
 eggs = bob.io.image
        bob.learn.linear
 
