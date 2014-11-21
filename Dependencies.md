@@ -32,7 +32,7 @@ Std. C/C++ Libraries | any | Depends on the compiler | Required by all packages 
 [MatIO](http://matio.sourceforge.net) | 1.3.3? | [BSD-2-Clause](http://www.opensource.org/licenses/BSD-2-Clause) | Required by all packages that do Matlab I/O and manipulation (depend directly or indirectly on `bob.io.matlab`)
 [VLFeat](http://www.vlfeat.org/) | 0.9.14 | [BSD-2-Clause](http://www.opensource.org/licenses/BSD-2-Clause) | Required by `bob.ip.base` and all dependents
 [LIBSVM](http://www.csie.ntu.edu.tw/~cjlin/libsvm/) | 2.89+ | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required by `bob.learn.libsvm` and all dependents
-[CMake](http://www.cmake.org) | 2.8 | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required by all packages with C/C++ bindings
+[CMake](http://www.cmake.org) | 2.8 | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required by all packages with C/C++ bindings. *use at least CMake 2.8.12 on Mac OS X*.
 [Dvipng](http://savannah.nongnu.org/projects/dvipng/) | 1.12? | [GPL-3.0](http://www.opensource.org/licenses/GPL-3.0) | Required by all packages (documentation generation)
 [LaTeX](http://www.latex-project.org/) | any | ? | Required by all packages (documentation generation). You will also need to install the Extra-Latex fonts package.
 
