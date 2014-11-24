@@ -16,6 +16,11 @@ will be isolated so there is low risk of interference between your projects.
 
 > Keep this in mind: 1 task, 1 environment. Do not mix.
 
+Another word of caution: If you do have Bob version 1.x centrally installed on
+your machine, we recommend you **uninstall it first**, before trying out Bob
+version 2.x. The usage of namespaces to accomodate the large number of satellite
+packages is not compatible with version 1.x and will give you deployment problems.
+
 ## Using `zc.buildout` (for production)
 
 By far, the easiest and best supported installation method for Bob packages
