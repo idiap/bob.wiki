@@ -83,14 +83,14 @@ In a single command, install all of the above minimal software stack:
 ```sh
 $ sudo add-apt-repository ppa:biometrics/bob
 $ sudo apt-get update
-$ sudo apt-get install wget git-core cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz1-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy
+$ sudo apt-get install wget git-core cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz1-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng
 ```
 
 Furthermore, you may install some extra Python dependencies to avoid
 downloading and re-compiling those on your machine:
 
 ```sh
-$ sudo apt-get install python-argparse python-matplotlib python-sqlalchemy python-sphinx dvipng python-nose python-setuptools python-imaging ipython python-ipdb
+$ sudo apt-get install python-argparse python-matplotlib python-sqlalchemy python-sphinx python-nose python-setuptools python-imaging ipython python-ipdb
 ```
 
 Use the native Python interpreter to install Bob packages.
