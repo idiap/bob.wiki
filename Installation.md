@@ -41,7 +41,7 @@ $ cd work
 Download a stock bootstrap script for `zc.buildout`:
 
 ```sh
-$ wget http://svn.zope.org/*checkout*/zc.buildout/trunk/bootstrap/bootstrap.py
+$ wget http://downloads.buildout.org/2.2.0b1/bootstrap.py
 ```
 
 Create `buildout.cfg` file, in the same folder as `bootstrap.py`. The contents
