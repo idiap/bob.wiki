@@ -41,10 +41,10 @@ $ cd work
 Download a stock bootstrap script for `zc.buildout`:
 
 ```sh
-$ wget http://downloads.buildout.org/2.2.0b1/bootstrap.py
+$ wget https://bootstrap.pypa.io/bootstrap-buildout.py
 ```
 
-Create `buildout.cfg` file, in the same folder as `bootstrap.py`. The contents
+Create `buildout.cfg` file, in the same folder as `bootstrap-buildout.py`. The contents
 will depend on which Bob packages you would like to work with, but it generally
 looks like this:
 
@@ -70,7 +70,7 @@ managed.
 Now, bootstrap your new environment and instruct `zc.buildout` to download and install packages (and dependencies) locally:
 
 ```sh
-$ python bootstrap.py
+$ python bootstrap-buildout.py
 $ ./bin/buildout
 ```
 
