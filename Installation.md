@@ -137,8 +137,11 @@ $ pip install bob.io.base
 $ pip install bob.io.image
 ```
 
-Notice each `pip` command must be executed separately. The following will
-**not** work as expected:
+Notice each `pip` command must be executed separately, respecting the inter-package dependency:
+
+[![Bob Package Dependency](https://raw.githubusercontent.com/idiap/bob/master/dependencies.png)](https://raw.githubusercontent.com/idiap/bob/master/dependencies.png)
+
+The following will **not** work as expected:
 
 ```sh
 $ #Do not do this:
