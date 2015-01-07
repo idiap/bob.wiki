@@ -56,7 +56,7 @@ Library | Min. Version | License | Notes
 [SQLAlchemy](http://www.sqlalchemy.org/) | 0.5 | [MIT](http://www.opensource.org/licenses/MIT) | Required by all database accessor packages (i.e., any that starts with `bob.db`)
 [nose](http://nose.readthedocs.org) | 1.0? | [LGPL-2.1](http://www.opensource.org/licenses/LGPL-2.1) | For unit testing, on all packages
 [Sphinx](http://sphinx.pocoo.org) | 0.6 | [BSD-2-Clause](http://www.opensource.org/licenses/BSD-2-Clause) | Required by all packages (documentation generation)
-[Setuptools](http://trac.edgewall.org/wiki/setuptools) | 3.3 | [Python-2.0](http://www.opensource.org/licenses/Python-2.0) | Required by all packages (Buildout and package compilation)
+[Setuptools](http://trac.edgewall.org/wiki/setuptools) | 8.0 | [Python-2.0](http://www.opensource.org/licenses/Python-2.0) | Required by all packages (Buildout and package compilation)
 [Pillow](http://python-pillow.github.io/) | 1.7.x? | BSD-like | Required by at least `bob.io.video` and `bob.ip.optflow.liu`
 [IPython](http://ipython.scipy.org) | any | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Recommended as interactive prompt
 
@@ -143,7 +143,7 @@ The following ports are currently installed:
   boost @1.51.0_0+python27 (active)
 ```
 
-In case you are experiencing trouble with a missing depency to the python
+In case you are experiencing trouble with a missing dependency to the python
 package called Tornado, please reinstall matplotlib with the webagg variant.
 There is a [packaging bug with matplotlib on
 macports](https://trac.macports.org/ticket/40134) we are currently tracking.
