@@ -90,12 +90,35 @@ Furthermore, you may install some extra Python dependencies to avoid
 downloading and re-compiling those on your machine:
 
 ```sh
-$ sudo apt-get install python-argparse python-matplotlib python-sqlalchemy python-sphinx python-nose python-setuptools python-imaging ipython python-ipdb
+$ sudo apt-get install python-argparse python-matplotlib python-tornado python-sqlalchemy python-sphinx python-nose python-setuptools python-imaging ipython python-ipdb
 ```
 
 Use the native Python interpreter to install Bob packages.
 
 > On recent versions of Ubuntu, it is also possible to install Python 3
+> packages and an interpreter. Bob packages should compile fine with those
+> as well. In this case, make sure to use `python3` as the interpreter when
+> building Bob packages.
+
+## Debian
+
+In a single command, install all of the above minimal software stack:
+
+```sh
+$ sudo apt-get update
+$ sudo apt-get install wget git-core cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz0-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng
+```
+
+Furthermore, you may install some extra Python dependencies to avoid
+downloading and re-compiling those on your machine:
+
+```sh
+$ sudo apt-get install python-argparse python-matplotlib python-tornado python-sqlalchemy python-sphinx python-nose python-setuptools python-pil ipython python-ipdb
+```
+
+Use the native Python interpreter to install Bob packages.
+
+> On recent versions of Debian, it is also possible to install Python 3
 > packages and an interpreter. Bob packages should compile fine with those
 > as well. In this case, make sure to use `python3` as the interpreter when
 > building Bob packages.
