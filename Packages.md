@@ -191,6 +191,16 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
+     <td><a href="https://github.com/bioidiap/bob.ip.facedetect">bob.ip.facedetect</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.ip.facedetect"><img src="http://img.shields.io/pypi/v/bob.ip.facedetect.png"/></a>
+       <a href="http://pythonhosted.org/bob.ip.facedetect/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.ip.facedetect"><img src="https://travis-ci.org/bioidiap/bob.ip.facedetect.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.ip.facedetect'><img src='https://coveralls.io/repos/bioidiap/bob.ip.facedetect/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
      <td><a href="https://github.com/bioidiap/bob.ip.flandmark">bob.ip.flandmark</a></td>
      <td>
        <a href="https://pypi.python.org/pypi/bob.ip.flandmark"><img src="http://img.shields.io/pypi/v/bob.ip.flandmark.png"/></a>
