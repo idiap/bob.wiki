@@ -35,7 +35,7 @@ Std. C/C++ Libraries | any | Depends on the compiler | Required by all packages 
 [CMake](http://www.cmake.org) | 2.8 | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required by all packages with C/C++ bindings. **Use at least CMake 2.8.12 on Mac OS X**.
 [Dvipng](http://savannah.nongnu.org/projects/dvipng/) | 1.12? | [GPL-3.0](http://www.opensource.org/licenses/GPL-3.0) | Required by all packages (documentation generation)
 [LaTeX](http://www.latex-project.org/) | any | ? | Required by all packages (documentation generation). You will also need to install the Extra-Latex fonts package.
-[pkg-config](http://www.freedesktop.org/wiki/Software/pkg-config/) | any | [GPL-2.0] | Required to find dependencies.
+[pkg-config](http://www.freedesktop.org/wiki/Software/pkg-config/) | any | [GPL-2.0](http://www.opensource.org/licenses/GPL-2.0) | Required to find dependencies.
 
 
 Here is a list of Python packages software that is also used by Bob. It is not
