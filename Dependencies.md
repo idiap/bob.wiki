@@ -35,6 +35,8 @@ Std. C/C++ Libraries | any | Depends on the compiler | Required by all packages 
 [CMake](http://www.cmake.org) | 2.8 | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required by all packages with C/C++ bindings. **Use at least CMake 2.8.12 on Mac OS X**.
 [Dvipng](http://savannah.nongnu.org/projects/dvipng/) | 1.12? | [GPL-3.0](http://www.opensource.org/licenses/GPL-3.0) | Required by all packages (documentation generation)
 [LaTeX](http://www.latex-project.org/) | any | ? | Required by all packages (documentation generation). You will also need to install the Extra-Latex fonts package.
+[pkg-config](http://www.freedesktop.org/wiki/Software/pkg-config/) | any | [GPL-2.0] | Required to find dependencies.
+
 
 Here is a list of Python packages software that is also used by Bob. It is not
 required that such software be installed at the moment you compile Bob. It will
@@ -83,7 +85,7 @@ In a single command, install all of the above minimal software stack:
 ```sh
 $ sudo add-apt-repository ppa:biometrics/bob
 $ sudo apt-get update
-$ sudo apt-get install wget git-core cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz1-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng
+$ sudo apt-get install wget git-core pkg-config cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz1-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng
 ```
 
 Furthermore, you may install some extra Python dependencies to avoid
@@ -106,7 +108,7 @@ In a single command, install all of the above minimal software stack:
 
 ```sh
 $ sudo apt-get update
-$ sudo apt-get install wget git-core cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz0-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng
+$ sudo apt-get install wget git-core pkg-config cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz0-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng
 ```
 
 Furthermore, you may install some extra Python dependencies to avoid
@@ -129,7 +131,7 @@ In a single command, install all of the above minimal software stack using
 MacPorts:
 
 ```sh
-$ sudo port install wget git-core cmake blitz ffmpeg python27 matio jpeg netpbm libpng tiff giflib texlive-latex-extra texlive-fonts-recommended hdf5-18 boost +python27 fftw-3 vlfeat libsvm +python27 +tools dvipng py27-numpy -atlas py27-scipy -atlas
+$ sudo port install wget git-core pkgconfig cmake blitz ffmpeg python27 matio jpeg netpbm libpng tiff giflib texlive-latex-extra texlive-fonts-recommended hdf5-18 boost +python27 fftw-3 vlfeat libsvm +python27 +tools dvipng py27-numpy -atlas py27-scipy -atlas
 ```
 
 Furthermore, you may install some extra Python dependencies to avoid
