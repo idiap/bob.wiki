@@ -265,16 +265,6 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
-     <td><a href="https://github.com/bioidiap/bob.learn.misc">bob.learn.misc</a></td>
-     <td>
-       <a href="https://pypi.python.org/pypi/bob.learn.misc"><img src="http://img.shields.io/pypi/v/bob.learn.misc.png"/></a>
-       <a href="http://pythonhosted.org/bob.learn.misc/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
-       <a href="https://travis-ci.org/bioidiap/bob.learn.misc"><img src="https://travis-ci.org/bioidiap/bob.learn.misc.png?branch=master"/></a>
-       <a href='https://coveralls.io/r/bioidiap/bob.learn.misc'><img src='https://coveralls.io/repos/bioidiap/bob.learn.misc/badge.png' alt='Coverage Status' /></a>
-     </td>
-   </tr>
-
-   <tr>
      <td><a href="https://github.com/bioidiap/bob.learn.em">bob.learn.em</a></td>
      <td>
        <a href="https://pypi.python.org/pypi/bob.learn.em"><img src="http://img.shields.io/pypi/v/bob.learn.em.png"/></a>
