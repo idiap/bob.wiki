@@ -1,5 +1,7 @@
 This is an introductory course on Python, Bob and Scientific Software Management.
 
+> Warning: This course relies on Bob in version 1. There might be slight differences, particularly in the installation part, when using Bob version 2 or greater.
+
 The course is divided in 4 parts and all have some sort of interactive, "hands-on" experience:
 
 * Motivation - [Introduction to the Course](http://www.youtube.com/watch?v=XjuXOrrWAcA)
