@@ -131,7 +131,7 @@ In a single command, install all of the above minimal software stack using
 MacPorts:
 
 ```sh
-$ sudo port install wget git-core pkgconfig cmake blitz ffmpeg python27 matio jpeg netpbm libpng tiff giflib texlive-latex-extra texlive-fonts-recommended hdf5-18 boost +python27 fftw-3 vlfeat libsvm +python27 +tools dvipng py27-numpy -atlas py27-scipy -atlas
+$ sudo port install wget git-core pkgconfig cmake blitz ffmpeg python27 matio jpeg netpbm libpng tiff giflib texlive-latex-extra texlive-fonts-recommended hdf5-18 boost +python27 fftw-3 vlfeat libsvm +python27 +tools dvipng py27-numpy -atlas py27-scipy -atlas opencv
 ```
 
 Furthermore, you may install some extra Python dependencies to avoid
