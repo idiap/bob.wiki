@@ -56,6 +56,11 @@ prefer-final = false ; use this **only** to get betas and pre-releases
 eggs = bob.io.image
        bob.learn.linear
 
+; options for bob.buildout
+debug = false ; to compile bob packages in release mode
+verbose = true
+newest = false ; to avoid re-installing new versions of packages
+
 [scripts]
 recipe = bob.buildout:scripts
 dependent-scripts = true
