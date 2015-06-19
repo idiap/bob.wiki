@@ -58,6 +58,7 @@ eggs = bob.io.image
 
 [scripts]
 recipe = bob.buildout:scripts
+dependent-scripts = true
 ```
 
 Notice the `eggs` entry inside the `buildout` section. It defines all python
