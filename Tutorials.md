@@ -152,11 +152,7 @@ Here, we examine a few of the machines and trainers available in Bob.
 
 * Generating strong classifiers by [Boosting](http://pythonhosted.org/bob.learn.boosting/guide.html) weak classifiers is provided by [bob.learn.boosting](http://pypi.python.org/pypi/bob.learn.boosting) .
 
-* K-Means clustering and Gaussian Mixture Modeling, as well as Joint Factor Analysis, Inter-Session Variability and Total Variability modeling and, finally, Probabilistic Linear Discriminant Analysis is implemented in [bob.learn.misc](http://pypi.python.org/pypi/bob.learn.misc). A nice introduction into these techniques can be found [here](http://pythonhosted.org/bob.learn.misc/guide.html).
-  
-Note
-> The `bob.learn.misc` package is currently marked as deprecated and will be split (hopefully soon) into other packages such as `bob.learn.em`.
-
+* K-Means clustering and Gaussian Mixture Modeling, as well as Joint Factor Analysis, Inter-Session Variability and Total Variability modeling and, finally, Probabilistic Linear Discriminant Analysis is implemented in [bob.learn.em](http://pypi.python.org/pypi/bob.learn.em). A nice introduction into these techniques can be found [here](http://pythonhosted.org/bob.learn.em/guide.html).
 
 # Database interfaces
 
