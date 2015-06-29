@@ -537,26 +537,76 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
-     <th/><th> FaceRecLib and Related Packages </th>
+     <th/><th> Biometric Recognition </th>
    </tr>
 
    <tr>
-     <td><a href="https://github.com/idiap/facereclib">facereclib</a></td>
+     <td><a href="https://github.com/bioidiap/bob.bio.base">bob.bio.base</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.bio.base"><img src="http://img.shields.io/pypi/v/bob.bio.base.png"/></a>
+       <a href="http://pythonhosted.org/bob.bio.base/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.bio.base"><img src="https://travis-ci.org/bioidiap/bob.bio.base.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.bio.base'><img src='https://coveralls.io/repos/bioidiap/bob.bio.base/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.bio.spear">bob.bio.spear</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.bio.spear"><img src="http://img.shields.io/pypi/v/bob.bio.spear.png"/></a>
+       <a href="http://pythonhosted.org/bob.bio.spear/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.bio.spear"><img src="https://travis-ci.org/bioidiap/bob.bio.spear.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.bio.spear'><img src='https://coveralls.io/repos/bioidiap/bob.bio.spear/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.bio.face">bob.bio.face</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.bio.face"><img src="http://img.shields.io/pypi/v/bob.bio.face.png"/></a>
+       <a href="http://pythonhosted.org/bob.bio.face/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.bio.face"><img src="https://travis-ci.org/bioidiap/bob.bio.face.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.bio.face'><img src='https://coveralls.io/repos/bioidiap/bob.bio.face/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.bio.video">bob.bio.video</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.bio.video"><img src="http://img.shields.io/pypi/v/bob.bio.video.png"/></a>
+       <a href="http://pythonhosted.org/bob.bio.video/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.bio.video"><img src="https://travis-ci.org/bioidiap/bob.bio.video.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.bio.video'><img src='https://coveralls.io/repos/bioidiap/bob.bio.video/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.bio.gmm">bob.bio.gmm</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.bio.gmm"><img src="http://img.shields.io/pypi/v/bob.bio.gmm.png"/></a>
+       <a href="http://pythonhosted.org/bob.bio.gmm/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.bio.gmm"><img src="https://travis-ci.org/bioidiap/bob.bio.gmm.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.bio.gmm'><img src='https://coveralls.io/repos/bioidiap/bob.bio.gmm/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.bio.csu">bob.bio.csu</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.bio.csu"><img src="http://img.shields.io/pypi/v/bob.bio.csu.png"/></a>
+       <a href="http://pythonhosted.org/bob.bio.csu/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.bio.csu"><img src="https://travis-ci.org/bioidiap/bob.bio.csu.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.bio.csu'><img src='https://coveralls.io/repos/bioidiap/bob.bio.csu/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
+     <td><a href="https://github.com/idiap/facereclib">facereclib (outdated)</a></td>
      <td>
        <a href="https://pypi.python.org/pypi/facereclib"><img src="http://img.shields.io/pypi/v/facereclib.png"/></a>
        <a href="http://pythonhosted.org/facereclib/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
        <a href="https://travis-ci.org/idiap/facereclib"><img src="https://travis-ci.org/idiap/facereclib.png?branch=master"/></a>
        <a href='https://coveralls.io/r/idiap/facereclib'><img src='https://coveralls.io/repos/idiap/facereclib/badge.png' alt='Coverage Status' /></a>
-     </td>
-   </tr>
-
-   <tr>
-     <td><a href="https://github.com/bioidiap/xfacereclib.extension.CSU">xfacereclib.extension.CSU</a></td>
-     <td>
-       <a href="https://pypi.python.org/pypi/xfacereclib.extension.CSU"><img src="http://img.shields.io/pypi/v/xfacereclib.extension.CSU.png"/></a>
-       <a href="http://pythonhosted.org/xfacereclib.extension.CSU/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
-       <a href="https://travis-ci.org/bioidiap/xfacereclib.extension.CSU"><img src="https://travis-ci.org/bioidiap/xfacereclib.extension.CSU.png?branch=master"/></a>
-       <a href='https://coveralls.io/r/bioidiap/xfacereclib.extension.CSU'><img src='https://coveralls.io/repos/bioidiap/xfacereclib.extension.CSU/badge.png' alt='Coverage Status' /></a>
      </td>
    </tr>
 
