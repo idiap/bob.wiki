@@ -136,11 +136,7 @@ here is the sequence of commands to execute (from the `work` directory):
 
 ```sh
 $ pip install numpy
-$ pip install bob.extension
-$ pip install bob.blitz
-$ pip install bob.core
-$ pip install bob.io.base
-$ pip install bob.io.image
+$ pip install bob
 ```
 
 Notice each `pip` command must be executed separately, respecting the inter-package dependency:
@@ -151,7 +147,7 @@ The following will **not** work as expected:
 
 ```sh
 $ #Do not do this:
-$ pip install numpy bob.extension bob.blitz bob.core bob.io.base bob.io.image
+$ pip install numpy bob
 ```
 
 ### Hooking-in privately compiled externals
