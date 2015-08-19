@@ -159,8 +159,7 @@ installation paths for those, **before** you run `pip install...`:
 ```sh
 $ export BOB_PREFIX_PATH="/path/to/my-install:/path/to/my-other-install"
 $ pip install numpy
-$ pip install bob.extension
-$ pip install bob.blitz
+$ pip install bob
 ...
 ```
 
