@@ -71,7 +71,7 @@ packages you will directly use on this environment. In this case, I only need
 the functionality of loading image files, machines and trainers for linear
 systems so, my eggs section contains only two packages: `bob.io.image` and
 `bob.learn.linear`. Dependencies for those packages will be automatically
-managed.
+managed, **as long as you keep** `bob.buildout` **in your list of** `extensions`.
 
 Now, bootstrap your new environment and instruct `zc.buildout` to download and install packages (and dependencies) locally:
 
