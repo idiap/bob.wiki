@@ -141,7 +141,7 @@ $ pip install bob
 
 Notice each `pip` command must be executed separately, respecting the inter-package dependency:
 
-[![Bob Package Dependency](https://raw.githubusercontent.com/idiap/bob/master/dependencies.png)](https://raw.githubusercontent.com/idiap/bob/master/dependencies.png)
+[![Bob Package Dependency](https://gitlab.idiap.ch/biometric/bob.nightlies/raw/master/dependencies.png)](https://gitlab.idiap.ch/biometric/bob.nightlies/raw/master/dependencies.png)
 
 The following will **not** work as expected:
 
