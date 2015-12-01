@@ -537,6 +537,16 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
+     <td><a href="https://github.com/bioidiap/bob.db.avspoof">bob.db.avspoof</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.db.avspoof"><img src="http://img.shields.io/pypi/v/bob.db.avspoof.png"/></a>
+       <a href="http://pythonhosted.org/bob.db.avspoof/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.db.avspoof"><img src="https://travis-ci.org/bioidiap/bob.db.avspoof.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.db.avspoof'><img src='https://coveralls.io/repos/bioidiap/bob.db.avspoof/badge.png' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
      <th/><th> Biometric Recognition </th>
    </tr>
 
