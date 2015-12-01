@@ -145,7 +145,7 @@ $ pip install bob.io.image
 
 Notice each `pip` command must be executed separately, respecting the inter-package dependency:
 
-[![Bob Package Dependency](https://gitlab.idiap.ch/biometric/bob.nightlies/raw/master/dependencies.png)](https://gitlab.idiap.ch/biometric/bob.nightlies/raw/master/dependencies.png)
+![Bob dependencies graph](https://gitlab.idiap.ch/biometric/bob.nightlies/raw/master/dependencies.png)
 
 The following will **not** work as expected:
 
