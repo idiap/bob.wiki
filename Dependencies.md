@@ -102,7 +102,12 @@ Use the native Python interpreter to install Bob packages.
 > as well. In this case, make sure to use `python3` as the interpreter when
 > building Bob packages. Note, however, python3.2 is considered buggy and
 > unsupported. If that is the version shipped with your distribution, we
-> advise you to stay with python2.7.
+> advise you to stay with python2.7. If you want to give it a try, install
+> the following packages:
+
+```sh
+$ sudo apt-get install python3-matplotlib python3-tornado python3-sqlalchemy python3-sphinx python3-nose python3-setuptools python3-imaging ipython3 python3-ipdb python3-dev python3-numpy python3-scipy
+```
 
 ## Debian
 
@@ -127,7 +132,12 @@ Use the native Python interpreter to install Bob packages.
 > as well. In this case, make sure to use `python3` as the interpreter when
 > building Bob packages. Note, however, python3.2 is considered buggy and
 > unsupported. If that is the version shipped with your distribution, we
-> advise you to stay with python2.7.
+> advise you to stay with python2.7. If you want to give it a try, install
+> the following packages:
+
+```sh
+$ sudo apt-get install python3-matplotlib python3-tornado python3-sqlalchemy python3-sphinx python3-nose python3-setuptools python3-imaging ipython3 python3-ipdb python3-dev python3-numpy python3-scipy
+```
 
 ## Mac OSX (with MacPorts)
 
