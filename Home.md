@@ -8,7 +8,7 @@ website](http://idiap.github.com/bob)**.
 ## Starting Points
 
 * Our [Bob Website](http://idiap.github.com/bob) is the central place for information
-* If you want to install Bob packages on your machine [Start Here](Installation)
+* If you want to install Bob packages on your machine, you may choose one of our [binary ports](Binary Installation) or to [compile on your own](Installation).
 * [Look here](Packages) for a comprehensive listing of Bob Packages
 * The [Tutorials](Tutorials) section provides a short introduction to Bob and links to several tutorials in Bob Packages
 * [A short introduction to Python, Bob and Scientific Software Management](Bob-Starter-Course) for Reproducible Research
