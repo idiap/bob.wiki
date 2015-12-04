@@ -1,8 +1,9 @@
 For a few selected distributions, we offer pre-compiled binary installations of Bob (v2).
 The sequence of commands below will get you started and will install all required dependencies.
-If would like to contribute binary packages for the distribution of your choice,
-contact us at [our mailing list](https://groups.google.com/forum/#!forum/bob-devel), so we can
-add the relevant instructions here.
+
+> If would like to contribute binary packages for the distribution of your choice,
+> contact us at [our mailing list](https://groups.google.com/forum/#!forum/bob-devel), so we can
+> add the relevant instructions here.
 
 ## Ubuntu
 
