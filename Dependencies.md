@@ -154,20 +154,6 @@ when having multiple interpreter versions installed.
 
 ### Caveats
 
-Bob 2.x is mostly `Boost.Python` free, except for `bob.learn.misc`, which has
-still not been fully ported into the new framework. In case you need to use
-that package, make sure it is compiled with the same Python variant as the one
-for the `Boost` port. If you find incompatibilities between your selected
-python variant and Boost's, try finding out which variant Boost was installed
-with and match `bob.learn.misc` to that one or vice-versa. You can find which
-variant of Boost is installed like this:
-
-```sh
-$ port installed boost
-The following ports are currently installed:
-  boost @1.51.0_0+python27 (active)
-```
-
 In case you are experiencing trouble with a missing dependency to the python
 package called Tornado, please reinstall matplotlib with the webagg variant.
 There is a [packaging bug with matplotlib on
