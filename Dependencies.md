@@ -100,7 +100,9 @@ Use the native Python interpreter to install Bob packages.
 > On recent versions of Ubuntu, it is also possible to install Python 3
 > packages and an interpreter. Bob packages should compile fine with those
 > as well. In this case, make sure to use `python3` as the interpreter when
-> building Bob packages.
+> building Bob packages. Note, however, python3.2 is considered buggy and
+> unsupported. If that is the version shipped with your distribution, we
+> advise you to stay with python2.7.
 
 ## Debian
 
@@ -123,7 +125,9 @@ Use the native Python interpreter to install Bob packages.
 > On recent versions of Debian, it is also possible to install Python 3
 > packages and an interpreter. Bob packages should compile fine with those
 > as well. In this case, make sure to use `python3` as the interpreter when
-> building Bob packages.
+> building Bob packages. Note, however, python3.2 is considered buggy and
+> unsupported. If that is the version shipped with your distribution, we
+> advise you to stay with python2.7.
 
 ## Mac OSX (with MacPorts)
 
