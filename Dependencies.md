@@ -69,14 +69,14 @@ are the versions regularly tested, for your reference:
 
 Implementation | Version | Notes
 -------------- | ------- | -----
-CPython        | <=2.5   | <font color='red'>Untested</font>
-CPython        |   2.6   | <font color='green'>Tested regularly on Travis-CI</font>
+CPython        | <=2.5   | <font color='red'>Unsupported</font>
+CPython        |   2.6   | <font color='red'>Unsupported</font>
 CPython        |   2.7   | <font color='green'>Tested regularly on Travis-CI</font>
-CPython        |   3.0   | <font color='red'>Untested</font>
-CPython        |   3.1   | <font color='red'>Untested</font>
-CPython        |   3.2   | <font color='green'>Tested regularly on Travis-CI</font>
+CPython        |   3.0   | <font color='red'>Unsupported</font>
+CPython        |   3.1   | <font color='red'>Unsupported</font>
+CPython        |   3.2   | <font color='red'>Unsupported</font>
 CPython        |   3.3   | <font color='green'>Tested regularly on Travis-CI</font>
-CPython        |   3.4   | Partially tested (input welcome)
+CPython        |   3.4   | <font color='green'>Tested regularly on Travis-CI</font>
 
 ## Ubuntu
 
@@ -85,7 +85,7 @@ In a single command, install all of the above minimal software stack:
 ```sh
 $ sudo add-apt-repository ppa:biometrics/bob
 $ sudo apt-get update
-$ sudo apt-get install wget git-core pkg-config cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz1-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng libopencv-dev
+$ sudo apt-get install wget git-core pkg-config cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz1-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng libopencv-dev gcc make
 ```
 
 Furthermore, you may install some extra Python dependencies to avoid
@@ -115,7 +115,7 @@ In a single command, install all of the above minimal software stack:
 
 ```sh
 $ sudo apt-get update
-$ sudo apt-get install wget git-core pkg-config cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz0-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng libopencv-dev
+$ sudo apt-get install wget git-core pkg-config cmake python-dev python-support liblapack-dev libatlas-base-dev libblitz0-dev libavformat-dev libavcodec-dev libswscale-dev libboost-all-dev libmatio-dev libjpeg8-dev libnetpbm10-dev libpng12-dev libtiff4-dev libgif-dev libhdf5-serial-dev libfftw3-dev texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended libsvm-dev libvl-dev dvipng python-numpy python-scipy dvipng libopencv-dev gcc make
 ```
 
 Furthermore, you may install some extra Python dependencies to avoid
