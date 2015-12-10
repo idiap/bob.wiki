@@ -17,6 +17,8 @@ $ sudo apt-get update #repeat this every time you need to update
 $ sudo apt-get install bob
 ```
 
+We support the two latest LTS distributions and the latest non-LTS distribution.
+
 ## Mac OSX (via MacPorts)
 
 Make sure you install MacPorts cleanly on your Mac following [their instructions](https://www.macports.org/install.php).
@@ -25,6 +27,15 @@ Then, execute the following sequence of commands to install Bob:
 ```sh
 $ sudo port selfupdate
 $ sudo port install bob
+```
+
+> Note: If you're running Mac OS X "El Capitain", notice you may find a problem
+> installing the "blitz" port. This is **not** due to Bob, but to an incompatibility
+> between XCode (v7.1) and gcc48. To circumvent this problem, before installing
+> the "bob" port, please do the following:
+
+```sh
+$ sudo port install blitz +gcc49
 ```
 
 If you already have Bob v2 installed, update it with the following commands:
