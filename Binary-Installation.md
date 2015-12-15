@@ -26,7 +26,7 @@ Then, execute the following sequence of commands to install Bob:
 
 ```sh
 $ sudo port selfupdate
-$ sudo port install bob
+$ sudo port install py-bob
 ```
 
 > Note: If you're running Mac OS X "El Capitain", notice you may find a problem
