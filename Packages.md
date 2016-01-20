@@ -299,6 +299,16 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
+     <td><a href="https://github.com/bioidiap/bob.db.casme2">bob.db.casme2</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.db.casme2"><img src="http://img.shields.io/pypi/v/bob.db.casme2.png"/></a>
+       <a href="http://pythonhosted.org/bob.db.casme2/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.db.casme2"><img src="https://travis-ci.org/bioidiap/bob.db.casme2.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.db.casme2'><img src='https://coveralls.io/repos/bioidiap/bob.db.casme2/badge.svg' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+   <tr>
      <td><a href="https://github.com/bioidiap/bob.db.iris">bob.db.iris</a></td>
      <td>
        <a href="https://pypi.python.org/pypi/bob.db.iris"><img src="http://img.shields.io/pypi/v/bob.db.iris.png"/></a>
