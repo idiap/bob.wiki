@@ -1,4 +1,4 @@
-## Using pre-built releases at Idiap
+You're just one command away:
 
 ```sh
 $ /idiap/group/torch5spro/releases/bob-stable/py27/bin/python
