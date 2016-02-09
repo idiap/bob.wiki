@@ -25,4 +25,4 @@ import bob
 
 Don't forget to make your new script executable (`chmod a+x myscript.py`) and you should be set to go.
 
-Proceed and read other detailed information in our [user guide](http://www.idiap.ch/software/bob/) from our website. In particular, you may find interesting to learn [how to package and distribute your own Bob extensions into "satellite packages"](Virtual-Work-Environments-with-Buildout).
+Proceed and read other detailed information in our [user guide](http://www.idiap.ch/software/bob/) from our website. In particular, you may find interesting to learn [how to package and distribute your own Bob extensions into "satellite packages"](https://pythonhosted.org/bob.extension/index.html).
