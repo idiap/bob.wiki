@@ -21,7 +21,6 @@ You can create self configured python scripts with this simple framework:
 #!/usr/bin/env /idiap/group/torch5spro/releases/bob-stable/py27/bin/python
 
 import bob
-print bob.version
 ```
 
 Don't forget to make your new script executable (`chmod a+x myscript.py`) and you should be set to go.
