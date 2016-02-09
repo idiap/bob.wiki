@@ -52,14 +52,17 @@ looks like this:
 [buildout]
 parts = scripts
 extensions = bob.buildout
-prefer-final = false ; use this **only** to get betas and pre-releases
+prefer-final = false
+; use prefer-final = false **only** to get betas and pre-releases
 eggs = bob.io.image
        bob.learn.linear
 
 ; options for bob.buildout
-debug = false ; to compile bob packages in release mode
+debug = false
+; debug = false to compile bob packages in release mode
 verbose = true
-newest = false ; to avoid re-installing new versions of packages
+newest = false
+; newest = false to avoid re-installing new versions of packages
 
 [scripts]
 recipe = bob.buildout:scripts
