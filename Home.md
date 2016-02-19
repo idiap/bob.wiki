@@ -12,6 +12,7 @@ website](http://idiap.github.com/bob)**.
 * [Look here](Packages) for a comprehensive listing of Bob Packages
 * The [Tutorials](Tutorials) section provides a short introduction to Bob and links to several tutorials in Bob Packages
 * [A short introduction to Python, Bob and Scientific Software Management](Bob-Starter-Course) for Reproducible Research
+* A list of [Reproducible Research Papers](Reproducible-Research) relying on Bob
 * [Using Bob at Idiap](Using Bob at Idiap) contains special hints on using or developing Bob from within Idiap.
 * Look here for [older releases](Old Releases) of Bob
 
