@@ -77,6 +77,7 @@ CPython        |   3.1   | <font color='red'>Unsupported</font>
 CPython        |   3.2   | <font color='red'>Unsupported</font>
 CPython        |   3.3   | <font color='green'>Tested regularly on Travis-CI</font>
 CPython        |   3.4   | <font color='green'>Tested regularly on Travis-CI</font>
+CPython        |   3.5   | <font color='green'>Tested regularly on Travis-CI</font>
 
 ## Ubuntu
 
