@@ -553,6 +553,17 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
+     <td><a href="https://github.com/bioidiap/bob.db.ijba">bob.db.ijba</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.db.ijba"><img src="http://img.shields.io/pypi/v/bob.db.ijba.png"/></a>
+       <a href="http://pythonhosted.org/bob.db.ijba/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.db.ijba"><img src="https://travis-ci.org/bioidiap/bob.db.ijba.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.db.ijba'><img src='https://coveralls.io/repos/bioidiap/bob.db.ijba/badge.svg' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+
+   <tr>
      <th/><th> Anti-Spoofing Databases </th>
    </tr>
 
