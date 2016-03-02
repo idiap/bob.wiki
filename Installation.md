@@ -4,6 +4,10 @@ dependencies](Dependencies) and that you have installed those packages
 respecting the minimum versions either using your operating system package
 manager or manually.
 
+> We now have an experimental binary installation using `conda` which
+> installs all the dependencies and `bob` packages for you. You can see
+> the instructions [here](https://github.com/idiap/bob/wiki/Installation-with-conda-%5BExperimental%5D).
+
 > In case you have decided to install packages manually on your machine, you
 > must annotate the installation root for all external C/C++ dependencies and
 > provide that as input when needed.
