@@ -12,6 +12,7 @@ To get started install [Miniconda](http://conda.pydata.org/miniconda.html) (reco
 
 * Make sure that `conda` is in your path and get familiar with `conda` by reading the [docs](http://conda.pydata.org/docs/index.html):
     * `which conda`
+    * `conda update conda`
 * Add our channel(s):
     * `conda config --add channels jakirkham` we use this channel to pull some dependencies.
     * `conda config --add channels bobpkgs`
@@ -19,7 +20,7 @@ To get started install [Miniconda](http://conda.pydata.org/miniconda.html) (reco
     * `conda create -n test_env_0 python=2.7` you can specify the version of python that you want to use here.
     * `source activate test_env_0`
 * Install the packages that you want to use:
-    * `conda install nomkl openblas bob.bio.gmm bob.bio.face bob.db.mobio` we currently do not support `mkl` so please install `nomkl` and `openblas` first as it is shown in this example.
+    * `conda install bob.bio.gmm bob.bio.face bob.db.mobio`
 
 And now you are ready to run your programs. 
 
