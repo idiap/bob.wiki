@@ -40,6 +40,7 @@ Now that you have all the dependencies and required `bob` packages installed, it
 * `conda` offers many packages by itself such as `gcc` or `opencv`. This means that you do need to install any dependency before installing `conda`.
 * `conda` has some sophisticated environment management mechanisms which takes care of a lot of issues that are known to virtual environments.
 * `sudo` or administrative permissions are not required for using `conda`.
+* `conda` provides `numpy`, `scipy`, and etc. packages built with Intel MKL.
 
 # Supported platforms for `bob` packages
 Currently our packages are being compiled for Python 2.7 and 3.5 on Linux 64bit.
