@@ -13,7 +13,7 @@ $ bash ~/miniconda.sh -b -p $HOME/miniconda
 $ export PATH="$HOME/miniconda/bin:$PATH"
 $ conda config --add channels jakirkham
 $ conda config --add channels bobpkgs
-$ conda create -n bob_env_py27 python=2.7 nomkl openblas bob bob-devel
+$ conda create -n bob_env_py27 python=2.7 bob bob-devel
 $ source activate bob_env_py27
 ``` 
 For detailed instructions visit [Installation with conda](https://github.com/idiap/bob/wiki/Installation-with-conda-%5BExperimental%5D).
