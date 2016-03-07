@@ -19,7 +19,7 @@ $ source activate bob_env_py27
 For detailed instructions visit [Installation with conda](https://github.com/idiap/bob/wiki/Installation-with-conda-%5BExperimental%5D).
 
 
-## Ubuntu [Deprecated]
+## Ubuntu
 
 We keep builds in our [PPA](https://launchpad.net/~biometrics/+archive/ubuntu/bob). To install
 Bob and all of its dependencies:
