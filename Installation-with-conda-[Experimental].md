@@ -23,11 +23,11 @@ To get started install [Miniconda](http://conda.pydata.org/miniconda.html) (reco
 
 And now you are ready to run your programs. 
 
-````
- $ python
+```
+$ python
  import bob.bio.gmm
  ...
-````
+```
 
 Now that you have all the dependencies and required `bob` packages installed, it is a good idea to follow the rest of our Installation guide from [Using zc.buildout](https://github.com/idiap/bob/wiki/Installation#using-zcbuildout-for-production). Remember to use the `python` that you installed with `conda create -n ...` earlier.
 
@@ -42,8 +42,8 @@ Now that you have all the dependencies and required `bob` packages installed, it
 * `sudo` or administrative permissions are not required for using `conda`.
 
 # Supported platforms for `bob` packages
-Currently our packages are being compiled for Python 2.7 and Linux 64bit.
-Python 3.5 and MacOSX 64bit builds are also on the way.
+Currently our packages are being compiled for Python 2.7 and 3.5 on Linux 64bit.
+MacOSX 64bit builds are also on the way.
 However, you can compile our `conda` packages on your PC for your desired python version or operating system.
 
 # Compiling packages
