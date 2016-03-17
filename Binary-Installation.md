@@ -11,6 +11,7 @@ The sequence of commands below will get you started and will install all require
 $ wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda.sh
 $ bash ~/miniconda.sh -b -p $HOME/miniconda
 $ export PATH="$HOME/miniconda/bin:$PATH"
+$ conda update conda
 $ conda config --add channels jakirkham
 $ conda config --add channels bobpkgs
 $ conda create -n bob_env_py27 python=2.7 bob bob-devel
