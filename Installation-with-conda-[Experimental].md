@@ -12,7 +12,7 @@ To get started install [Miniconda](http://conda.pydata.org/miniconda.html) (reco
 
 * Make sure that `conda` is in your path and get familiar with `conda` by reading the [docs](http://conda.pydata.org/docs/index.html):
     * `which conda`
-    * `conda update conda`
+    * `conda update -n root conda`
 * Add our channel(s):
     * `conda config --add channels conda-forge` we use this channel to pull some dependencies.
     * `conda config --add channels bobpkgs`
