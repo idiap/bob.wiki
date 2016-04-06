@@ -220,6 +220,16 @@ Note that not all satellite packages may be listed here. You can directly [searc
      </td>
    </tr>
 
+ <tr>
+     <td><a href="https://github.com/bioidiap/bob.ip.skincolorfilter">bob.ip.skincolorfilter</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.ip.skincolorfilter"><img src="http://img.shields.io/pypi/v/bob.ip.skincolorfilter.png"/></a>
+       <a href="http://pythonhosted.org/bob.ip.skincolorfilter/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.ip.skincolorfilter"><img src="https://travis-ci.org/bioidiap/bob.ip.skincolorfilter.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.ip.skincolorfilter'><img src='https://coveralls.io/repos/bioidiap/bob.ip.skincolorfilter/badge.svg' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
    <tr>
      <td><a href="https://github.com/bioidiap/bob.ip.gabor">bob.ip.gabor</a></td>
      <td>
