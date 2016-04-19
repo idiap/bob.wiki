@@ -14,7 +14,6 @@ To get started install [Miniconda](http://conda.pydata.org/miniconda.html) (reco
     * `which conda`
     * `conda update -n root conda`
 * Add our channel(s):
-    * `conda config --add channels conda-forge` we use this channel to pull some dependencies.
     * `conda config --add channels bobpkgs`
 * Create a new environment and switch to that environment:
     * `conda create -n test_env_0 python=2.7` you can specify the version of python that you want to use here.
