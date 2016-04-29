@@ -572,6 +572,18 @@ Note that not all satellite packages may be listed here. You can directly [searc
      </td>
    </tr>
 
+   <tr>
+     <td><a href="https://github.com/bioidiap/bob.db.cuhk_cusf">bob.db.cuhk_cufs</a></td>
+     <td>
+       <a href="https://pypi.python.org/pypi/bob.db.cuhk_cufs"><img src="http://img.shields.io/pypi/v/bob.db.cuhk_cufs.png"/></a>
+       <a href="http://pythonhosted.org/bob.db.cuhk_cufs/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://travis-ci.org/bioidiap/bob.db.cuhl_cufs"><img src="https://travis-ci.org/bioidiap/bob.db.ijba.png?branch=master"/></a>
+       <a href='https://coveralls.io/r/bioidiap/bob.db.cuhk_cufs'><img src='https://coveralls.io/repos/bioidiap/bob.db.cuhk_cufs/badge.svg' alt='Coverage Status' /></a>
+     </td>
+   </tr>
+
+
+
 
    <tr>
      <th/><th> Anti-Spoofing Databases </th>
