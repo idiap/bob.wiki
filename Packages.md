@@ -588,6 +588,8 @@ Note that not all satellite packages may be listed here. You can directly [searc
      <td>
        <a href="https://pypi.python.org/pypi/bob.db.cbsr_nir_vis_2"><img src="http://img.shields.io/pypi/v/bob.db.cbsr_nir_vis_2.png"/></a>
        <a href="http://pythonhosted.org/bob.db.cbsr_nir_vis_2/index.html"><img src="http://img.shields.io/badge/docs-stable-yellow.png"/></a>
+       <a href="https://gitlab.idiap.ch/biometric/bob.db.cbsr_nir_vis_2/commits/master"><img src="https://gitlab.idiap.ch/biometric/bob.db.cbsr_nir_vis_2/badges/master/build.svg"/></a>
+
      </td>
    </tr>
 
