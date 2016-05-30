@@ -740,7 +740,7 @@ Note that not all satellite packages may be listed here. You can directly [searc
    </tr>
 
    <tr>
-     <td><a href="https://github.com/bioidiap/bob.example.faceverify">bob.example.cmake</a></td>
+     <td><a href="https://github.com/bioidiap/bob.example.cmake">bob.example.cmake</a></td>
      <td>
        <a href="https://travis-ci.org/bioidiap/bob.example.cmake"><img src="http://travis-ci.org/bioidiap/bob.example.cmake.svg?branch=master"/></a>
      </td>
