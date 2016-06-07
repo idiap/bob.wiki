@@ -24,7 +24,7 @@ $ source activate bob_env_py27
 For detailed instructions visit [Installation with conda](https://github.com/idiap/bob/wiki/Installation-with-conda-%5BExperimental%5D).
 
 
-## Ubuntu
+## Ubuntu [deprecated]
 
 We keep builds in our [PPA](https://launchpad.net/~biometrics/+archive/ubuntu/bob). To install
 Bob and all of its dependencies:
@@ -38,7 +38,7 @@ $ sudo apt-get install bob
 
 We support the two latest LTS distributions and the latest non-LTS distribution.
 
-## Mac OSX (via MacPorts)
+## Mac OSX (via MacPorts) [deprecated]
 
 Make sure you install MacPorts cleanly on your Mac following [their instructions](https://www.macports.org/install.php).
 Then, execute the following sequence of commands to install Bob:
