@@ -13,19 +13,21 @@ To get started install [Miniconda](http://conda.pydata.org/miniconda.html) (reco
 * Make sure that `conda` is in your path and get familiar with `conda` by reading the [docs](http://conda.pydata.org/docs/index.html):
     * `which conda`
     * `conda update -n root conda`
-* Add our channel(s):
-    * `conda config --add channels bobpkgs`
+* Add the `conda-forge` channel (a community led channel):
+    * `conda config --add channels conda-forge`
+        * Before we used to have a channel named `bobpkgs` but that is deprecated now and you need to remove it from your `~/.condarc` if you were using it.
 * Create a new environment and switch to that environment:
     * `conda create -n test_env_0 python=2.7` you can specify the version of python that you want to use here.
     * `source activate test_env_0`
+         * You **always** need to activate your environments using `source activate environment_name` before you start using them.
 * Install the packages that you want to use:
-    * `conda install bob.bio.gmm bob.bio.face bob.db.mobio`
+    * `conda install bob.ip.base bob.io.base bob.io.image`
 
 And now you are ready to run your programs. 
 
 ```
 $ python
- import bob.bio.gmm
+ import bob.io.base
  ...
 ```
 
@@ -43,15 +45,9 @@ Now that you have all the dependencies and required `bob` packages installed, it
 * `conda` provides `numpy`, `scipy`, and etc. packages built with Intel MKL.
 
 # Supported platforms for `bob` packages
-Currently our packages are being compiled for Python 2.7 and 3.5 on Linux 64bit.
-MacOSX 64bit builds are also on the way.
-However, you can compile our `conda` packages on your PC for your desired python version or operating system.
-
-# Compiling packages
-If some package does not exist for your desired package version or python version or operating system, you can compile `conda` packages on your computer. `conda` uses recipes to build packages. Our recipes are located at <https://github.com/bioidiap/bob.conda> and a general list of conda recipes is available at <https://github.com/conda/conda-recipes>.
-
-To learn more about `conda` packages refer to <http://conda.pydata.org/docs/building/build.html>.
+Currently our packages are being compiled for Python 2.7, 3.4, and 3.5 on Linux and MacOSX 64bit.
 
 # Missing packages
-If some packages are missing from `conda`, you can install them using your native package manager in your operating system or using `pip` if they are python libraries e.g. `pip install gridtk`.
+The best way is to add these packages in the `conda-forge` channel. Please refer to [conda-forge](https://conda-forge.github.io) for more information.
+To learn more about `conda` packages refer to <http://conda.pydata.org/docs/building/build.html>.
 
