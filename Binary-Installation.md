@@ -1,12 +1,8 @@
-For a few selected distributions, we offer pre-compiled binary installations of Bob (v2).
+We offer pre-compiled binary installations of Bob (v2) using conda.
 The sequence of commands below will get you started and will install all required dependencies.
 
-> If would like to contribute binary packages for the distribution of your choice,
-> contact us at [our mailing list](https://groups.google.com/forum/#!forum/bob-devel), so we can
-> add the relevant instructions here.
-
-
 ## Miniconda (Linux and MacOSX 64-bit)
+For detailed instructions please visit [Installation with conda](https://github.com/idiap/bob/wiki/Installation-with-conda-%5BExperimental%5D).
 ```sh
 $ # for linux
 $ wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda.sh
@@ -21,10 +17,13 @@ $ conda config --add channels conda-forge
 $ conda create -n bob_env_py27 python=2.7 bob
 $ source activate bob_env_py27
 ``` 
-For detailed instructions visit [Installation with conda](https://github.com/idiap/bob/wiki/Installation-with-conda-%5BExperimental%5D).
-
 
 ## Ubuntu [deprecated]
+
+> If would like to contribute binary packages for the distribution of your choice,
+> contact us at [our mailing list](https://groups.google.com/forum/#!forum/bob-devel), so we can
+> add the relevant instructions here.
+
 
 We keep builds in our [PPA](https://launchpad.net/~biometrics/+archive/ubuntu/bob). To install
 Bob and all of its dependencies:
