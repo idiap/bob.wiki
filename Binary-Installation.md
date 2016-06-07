@@ -6,14 +6,19 @@ The sequence of commands below will get you started and will install all require
 > add the relevant instructions here.
 
 
-## Miniconda (Linux 64-bit)
+## Miniconda (Linux and MacOSX 64-bit)
 ```sh
+$ # for linux
 $ wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda.sh
+
+$ # for mac
+$ wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh -O ~/miniconda.sh
+
 $ bash ~/miniconda.sh -b -p $HOME/miniconda
 $ export PATH="$HOME/miniconda/bin:$PATH"
 $ conda update -n root conda
-$ conda config --add channels bobpkgs
-$ conda create -n bob_env_py27 python=2.7 bob bob-devel
+$ conda config --add channels conda-forge
+$ conda create -n bob_env_py27 python=2.7 bob
 $ source activate bob_env_py27
 ``` 
 For detailed instructions visit [Installation with conda](https://github.com/idiap/bob/wiki/Installation-with-conda-%5BExperimental%5D).
