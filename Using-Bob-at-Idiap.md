@@ -1,24 +1,30 @@
-You're just one command away:
+First, you need to choose between one of the environments that we have available here:
 
 ```sh
-$ /idiap/group/torch5spro/releases/bob-stable/py27/bin/python
+$ ls /idiap/group/torch5spro/conda/envs/
+ bob-2.2.0-py27_0
+ bob-2.2.0-py35_0
+```
+Then, you would have to activate the environment that you want to use. For example:
+```sh
+$ source /idiap/group/torch5spro/conda/bin/activate bob-2.2.0-py27_0
 ```
 
-> Note: If you are compiling and working against `bob-stable` builds, please remember these builds "shift" on a 
-> release basis. You may be more confortable working against one of the releases marked by a date:
-> $ ls /idiap/group/torch5spro/releases/
+> Note: you need to activate the environment each time you have a new terminal open and you want to use this environment.
+
+Once you have activated your environment, you can start using this environment by typing `python`.
 
 You can also use `IPython` if you prefer (this is recommended for beginners). [IPython](http://ipython.org) offers automatic TAB completion and an interactive plotting environment (thanks to [Matplotlib](http://matplotlib.sourceforge.net/)): 
 
 ```sh
-$ /idiap/group/torch5spro/releases/bob-stable/py27/bin/ipython
+$ ipython
 ...
 ```
 
 You can create self configured python scripts with this simple framework:
 
 ```python
-#!/usr/bin/env /idiap/group/torch5spro/releases/bob-stable/py27/bin/python
+#!/usr/bin/env /idiap/group/torch5spro/conda/envs/bob-2.2.0-py27_0/bin/python
 
 import bob
 ```
