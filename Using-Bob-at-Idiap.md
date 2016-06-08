@@ -2,12 +2,12 @@ First, you need to choose between one of the environments that we have available
 
 ```sh
 $ ls /idiap/group/torch5spro/conda/envs/
- bob-2.2.0-py27
- bob-2.2.0-py35
+ bob-2.2.0-py27_0
+ bob-2.2.0-py35_0
 ```
 Then, you would have to activate the environment that you want to use. For example:
 ```sh
-$ source /idiap/group/torch5spro/conda/bin/activate bob-2.2.0-py27
+$ source /idiap/group/torch5spro/conda/bin/activate bob-2.2.0-py27_0
 ```
 
 > Note: you need to activate the environment each time you have a new terminal open and you want to use this environment.
