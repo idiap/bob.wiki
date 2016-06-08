@@ -45,7 +45,7 @@ If you have issues with your local buildout, bootstrapping from a conda environm
 
    In this case, don't forget to commit and push the new bootstrap file to your package so you (or others) don't incur in this issue any longer.
 
-2. You **need** `bob.buildout` version 2.0.10 or superior:
+2. Use `bob.buildout` version 2.0.10 or superior:
 
    ```sh
    $ ls -d eggs/bob.buildout*
