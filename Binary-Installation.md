@@ -2,7 +2,7 @@ We offer pre-compiled binary installations of Bob (v2) using conda.
 The sequence of commands below will get you started and will install all required dependencies.
 
 ## Conda (Linux and MacOSX 64-bit)
-For detailed instructions please visit [Installation with conda](https://github.com/idiap/bob/wiki/Installation-with-conda-%5BExperimental%5D).
+For detailed instructions please visit [Installation with conda](https://github.com/idiap/bob/wiki/Installation-with-conda).
 ```sh
 $ # for linux
 $ wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda.sh
