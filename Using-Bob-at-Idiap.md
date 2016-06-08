@@ -31,4 +31,25 @@ import bob
 
 Don't forget to make your new script executable (`chmod a+x myscript.py`) and you should be set to go.
 
-Proceed and read other detailed information in our [user guide](http://www.idiap.ch/software/bob/) from our website. In particular, you may find interesting to learn [how to package and distribute your own Bob extensions into "satellite packages"](https://pythonhosted.org/bob.extension/index.html).
+Proceed and read other detailed information in our [user guide](http://www.idiap.ch/software/bob/) from our website. In particular, you may find interesting to learn [how to package and distribute your own Bob extensions into extension packages](https://pythonhosted.org/bob.extension/index.html).
+
+### Issues with local buildouts
+
+If you have issues with your local buildout, bootstrapping from a conda environment, here are some things to be attentive at:
+
+1. You **need** to bootstrap using the very latest `bootstrap.py` from the `zc.buildout` package. If you aren't sure, update it with:
+
+   ```sh
+   $ wget https://raw.githubusercontent.com/buildout/buildout/master/bootstrap/bootstrap.py -O bootstrap-buildout.py
+   ```
+
+   In this case, don't forget to commit and push the new bootstrap file to your package so you (or others) don't incur in this issue any longer.
+
+2. You **need** `bob.buildout` version 2.0.10 or superior:
+
+   ```sh
+   $ ls -d eggs/bob.buildout*
+   eggs/bob.buildout-2.0.10-py2.7.egg
+   ```
+
+   If you find an earlier version, please clean-up your package (e.g. with `git clean -ffdx`) and re-start from scratch.
