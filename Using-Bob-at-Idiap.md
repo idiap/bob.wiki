@@ -33,10 +33,12 @@ Don't forget to make your new script executable (`chmod a+x myscript.py`) and yo
 
 Proceed and read other detailed information in our [user guide](http://www.idiap.ch/software/bob/) from our website. In particular, you may find interesting to learn [how to package and distribute your own Bob extensions into extension packages](https://pythonhosted.org/bob.extension/index.html).
 ## Cuda toolkit
-cuda toolkit (compatible with tensorflow) is installed. To use it
-Please make sure that
- -   `PATH` includes `/idiap/group/torch5spro/conda_idiap/cuda-7.5/bin`
- -   `LD_LIBRARY_PATH` includes `/idiap/group/torch5spro/conda_idiap/cuda-7.5/lib64`
+cuda toolkit (compatible with tensorflow) is installed. To use it you just have to make sure that you activated your environment. Activating the environment does this: (but you don't need to run this)
+```sh
+$ export PATH=/idiap/group/torch5spro/conda_idiap/cuda-7.5/bin:$PATH
+$ export LD_LIBRARY_PATH=/idiap/group/torch5spro/conda_idiap/cuda-7.5/lib64:$LD_LIBRARY_PATH
+$ export CUDA_HOME=/idiap/group/torch5spro/conda_idiap/cuda-7.5
+```
 
 ### Issues with local buildouts
 
