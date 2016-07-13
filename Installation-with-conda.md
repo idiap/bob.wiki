@@ -47,6 +47,17 @@ Now that you have all the dependencies and required `bob` packages installed, it
 # Supported platforms for `bob` packages
 Currently our packages are being compiled for Python 2.7, 3.4, and 3.5 on Linux and MacOSX 64bit.
 
+# Installation on Mac
+If any C/C++ code needs to be built using conda environment (e.g., with buildout), please make sure Clang compiler is used and the following flags are set:
+```
+export CXX=clang++
+export CC=clang
+export MACOSX_DEPLOYMENT_TARGET="10.9"
+export CFLAGS="${CFLAGS} -pthread"
+export LDFLAGS="${LDFLAGS} -lpthread"
+export CPPFLAGS="${CPPFLAGS} -DBOOST_NO_CXX11_RVALUE_REFERENCES"
+```
+
 # Missing packages
 The best way is to add these packages in the `conda-forge` channel. Please refer to [conda-forge](https://conda-forge.github.io) for more information.
 To learn more about `conda` packages refer to <http://conda.pydata.org/docs/building/build.html>.
