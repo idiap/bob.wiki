@@ -27,7 +27,6 @@ Std. C/C++ Libraries | any | Depends on the compiler | Required by all packages 
 [libtiff](http://www.remotesensing.org/libtiff/) | 3.9.2 | BSD-style | Required by all packages that do image I/O and manipulation (depend directly or indirectly on `bob.io.image`)
 [giflib](http://giflib.sourceforge.net/) | 4.1.6-9 | [MIT](http://www.opensource.org/licenses/MIT) | Required by all packages that do image I/O and manipulation (depend directly or indirectly on `bob.io.image`)
 [libjpeg](http://libjpeg.sourceforge.net/) | 6.2? | [GPL-2.0](http://www.opensource.org/licenses/GPL-2.0) or later (also commercial) | Required by all packages that do image I/O and manipulation (depend directly or indirectly on `bob.io.image`)
-[libnetpbm](http://netpbm.sourceforge.net/doc/libnetpbm.html) | 10.0? | [MIT](http://www.opensource.org/licenses/MIT) | Required by all packages that do image I/O and manipulation (depend directly or indirectly on `bob.io.image`)
 [FFMpeg](http://ffmpeg.org) or [libAV](http://libav.org) | 0.5 (ffmpeg) or 0.8 (libav) | [LGPL-2.1](http://www.opensource.org/licenses/LGPL-2.1) or later, or [GPL-2.0](http://www.opensource.org/licenses/GPL-2.0) or later | Required by all packages that do video I/O and manipulation (depend directly or indirectly on `bob.io.video`)
 [MatIO](http://matio.sourceforge.net) | 1.3.3? | [BSD-2-Clause](http://www.opensource.org/licenses/BSD-2-Clause) | Required by all packages that do Matlab I/O and manipulation (depend directly or indirectly on `bob.io.matlab`)
 [VLFeat](http://www.vlfeat.org/) | 0.9.14 | [BSD-2-Clause](http://www.opensource.org/licenses/BSD-2-Clause) | Required by `bob.ip.base` and all dependents
@@ -36,7 +35,7 @@ Std. C/C++ Libraries | any | Depends on the compiler | Required by all packages 
 [Dvipng](http://savannah.nongnu.org/projects/dvipng/) | 1.12? | [GPL-3.0](http://www.opensource.org/licenses/GPL-3.0) | Required by all packages (documentation generation)
 [LaTeX](http://www.latex-project.org/) | any | ? | Required by all packages (documentation generation). You will also need to install the Extra-Latex fonts package.
 [pkg-config](http://www.freedesktop.org/wiki/Software/pkg-config/) | any | [GPL-2.0](http://www.opensource.org/licenses/GPL-2.0) | Required to find dependencies while building bob packages.
-[OpenCV](http://opencv.org/) | 2.0 ? | [BSD-3-Clause](http://www.opensource.org/licenses/BSD-3-Clause) | Required by `bob.ip.flandmark`
+
 
 Here is a list of Python packages software that is also used by Bob. It is not
 required that such software be installed at the moment you compile Bob. It will
