@@ -18,7 +18,7 @@ $ conda create --override-channels -c defaults -c conda-forge -n bob_env_py27 py
 $ source activate bob_env_py27
 ``` 
 
-# OLD DEPRECATED DOCUMENTATION BELOW
+# Old Deprecated Documentation Below
 ## Ubuntu [deprecated]
 
 > If would like to contribute binary packages for the distribution of your choice,
