@@ -37,6 +37,28 @@ Now that you have all the dependencies and required `bob` packages installed, it
 **Note**: Our `zc.buildout` scripts usually pulls some extra python libraries such as `sphinx coverage nose`. You can install those with `conda` first to avoid their compilation on your pc.
 ***
 
+# Stable bob installations
+
+Since the `conda-forge` channel can become unstable at sometimes and break your environment, here is a set of instructions to create a very stable (but large) conda environment:
+```sh
+export PY_VER="2.7"
+export BOB_VER="2.3.4"
+export ANACONDA_VER="4.1.1"
+export ENV_NAME="bob-$BOB_VER-$PY_VER"
+conda create --yes -n $ENV_NAME --override-channels --channel defaults python=$PY_VER anaconda=$ANACONDA_VER
+source activate $ENV_NAME
+conda install --yes --override-channels -c defaults nomkl numpy scipy scikit-learn numexpr
+conda remove --yes mkl mkl-service
+conda install --yes --override-channels -c defaults -c conda-forge --no-update-deps bob=$BOB_VER
+```
+There is only one compatible `anaconda` version for each version of `bob`. For example bob `2.3.4` works only with anaconda `4.1.1` (as far as we know and have tested). Here is a table that lists compatible versions:
+
+| Bob version   | Anaconda version |
+| ------------- | ---------------- |
+| 2.2.0         | 4.0.0            |
+| 2.3.4         | 4.1.1            |
+
+
 # Advantages of using `conda`
 * `conda` is available for 32bit and 64bit of Linux, MacOSX, and Windows. This means all binary deployments are done using `conda`.
 * `conda` offers many packages by itself such as `gcc` or `opencv`. This means that you do need to install any dependency before installing `conda`.
