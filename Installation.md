@@ -1,3 +1,6 @@
+**NOTE**: The recommended way of installing bob is explained in this page: [Binary Installation](Binary-Installation).
+
+
 This wiki page generically describes how to install Bob packages on your
 machine. It assumes you have gone through our [list of
 dependencies](Dependencies) and that you have installed those packages
