@@ -15,7 +15,6 @@ To get started install [Miniconda](http://conda.pydata.org/miniconda.html) (reco
     * `conda update -n root conda`
 * Add the `conda-forge` channel (a community led channel):
     * `conda config --add channels conda-forge`
-        * Before we used to have a channel named `bobpkgs` but that is deprecated now and you need to remove it from your `~/.condarc` if you were using it.
 * Create a new environment and switch to that environment:
     * `conda create -n test_env_0 python=2.7` you can specify the version of python that you want to use here.
     * `source activate test_env_0`
@@ -47,15 +46,17 @@ export ANACONDA_VER="4.1.1"
 export ENV_NAME="bob-$BOB_VER-$PY_VER"
 conda create --yes -n $ENV_NAME --override-channels --channel defaults python=$PY_VER anaconda=$ANACONDA_VER
 source activate $ENV_NAME
+
+# optional: if you want to remove mkl and use openblas instead
 conda install --yes --override-channels -c defaults nomkl numpy scipy scikit-learn numexpr
 conda remove --yes mkl mkl-service
-conda install --yes --override-channels -c defaults -c conda-forge --no-update-deps bob=$BOB_VER
+
+conda install --yes --override-channels -c defaults -c bobpkgs --no-update-deps bob=$BOB_VER
 ```
 There is only one compatible `anaconda` version for each version of `bob`. For example bob `2.3.4` works only with anaconda `4.1.1` (as far as we know and have tested). Here is a table that lists compatible versions:
 
 | Bob version   | Anaconda version |
 | ------------- | ---------------- |
-| 2.2.0         | 4.0.0            |
 | 2.3.4         | 4.1.1            |
 
 
