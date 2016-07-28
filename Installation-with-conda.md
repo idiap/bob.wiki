@@ -46,12 +46,9 @@ export ANACONDA_VER="4.1.1"
 export ENV_NAME="bob-$BOB_VER-$PY_VER"
 conda create --yes -n $ENV_NAME --override-channels --channel defaults python=$PY_VER anaconda=$ANACONDA_VER
 source activate $ENV_NAME
-
-# optional: if you want to remove mkl and use openblas instead
 conda install --yes --override-channels -c defaults nomkl numpy scipy scikit-learn numexpr
 conda remove --yes mkl mkl-service
-
-conda install --yes --override-channels -c defaults -c bobpkgs --no-update-deps bob=$BOB_VER
+conda install --yes --override-channels -c defaults -c bobpkgs bob=$BOB_VER
 ```
 There is only one compatible `anaconda` version for each version of `bob`. For example bob `2.3.4` works only with anaconda `4.1.1` (as far as we know and have tested). Here is a table that lists compatible versions:
 
