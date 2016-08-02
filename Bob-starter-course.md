@@ -5,7 +5,7 @@ This is an introductory course on Python, Bob and Scientific Software Management
 The course is divided in 4 parts and all have some sort of interactive, "hands-on" experience:
 
 * Motivation - [Introduction to the Course](https://www.youtube.com/watch?v=mVOUIZFGdIA)
-* Part I - [Introduction to Python](hhttps://www.youtube.com/watch?v=JERpPeBZD6g)
+* Part I - [Introduction to Python](https://www.youtube.com/watch?v=JERpPeBZD6g)
 * Part II - [Introduction to Bob](https://www.youtube.com/watch?v=IvbwBhe3piA)
 * Part III - [Advanced Topics](https://www.youtube.com/watch?v=hykbPzOGEVQ)
 
